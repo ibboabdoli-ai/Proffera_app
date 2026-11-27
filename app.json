@@ -6,9 +6,9 @@
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "primaryColor": "#17452F",
-    "splash": {
-      "backgroundColor": "#F7F7F4"
-    },
+    "plugins": [
+      ["expo-splash-screen", { "backgroundColor": "#F7F7F4" }]
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "se.proffera.app"
