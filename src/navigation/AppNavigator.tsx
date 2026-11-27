@@ -61,7 +61,7 @@ const HomeStack = createNativeStackNavigator<HomeStackParamList>();
 function HomeStackNavigator() {
   return (
     <HomeStack.Navigator screenOptions={stackScreenOptions}>
-      <HomeStack.Screen name="Home" component={HomeScreen} options={{ title: 'Hem' }} />
+      <HomeStack.Screen name="Home" component={HomeScreen} options={{ headerShown: false }} />
       <HomeStack.Screen name="ServiceDetail" component={ServiceDetailScreen} options={{ title: 'Tjänst' }} />
       <HomeStack.Screen name="Booking" component={BookingScreen} options={{ title: 'Boka' }} />
       <HomeStack.Screen name="Confirmation" component={ConfirmationScreen} options={{ title: 'Bekräftelse' }} />

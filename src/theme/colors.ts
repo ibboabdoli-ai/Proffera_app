@@ -1,37 +1,36 @@
-// Proffera brand design tokens
-// Primary palette derived from the dark-navy + accent style on proffera.se
+// Marketplace palette from Proffera's web design system.
 
 export const colors = {
   // Backgrounds
-  background: '#0F172A',       // Deep navy — main screen background
-  surface: '#1E293B',          // Card / sheet background
-  surfaceAlt: '#162032',       // Slightly lighter surface for list items
+  background: '#F6F9FD',
+  surface: '#FFFFFF',
+  surfaceAlt: '#EAF2FC',
 
   // Brand
-  primary: '#3B82F6',          // Blue — CTA buttons, active states
-  primaryDark: '#1D4ED8',      // Pressed / darker blue
-  primaryMuted: '#1E3A5F',     // Blue tint for highlights
+  primary: '#1469D8',
+  primaryDark: '#0A2E63',
+  primaryMuted: '#EAF2FC',
 
   // Text
-  text: '#F1F5F9',             // Main body text (near-white)
-  textMuted: '#94A3B8',        // Secondary / caption text
-  textPlaceholder: '#475569',  // Input placeholders
+  text: '#11213B',
+  textMuted: '#617085',
+  textPlaceholder: '#617085',
 
   // Border / dividers
-  cardBorder: '#334155',       // Card border
-  divider: '#1E293B',          // Row separators
+  cardBorder: '#DCE4EE',
+  divider: '#DCE4EE',
 
   // Status
-  success: '#22C55E',
-  warning: '#F59E0B',
-  error: '#EF4444',
-  locked: '#475569',           // Låst module color
+  success: '#087557',
+  warning: '#8A5109',
+  error: '#B42318',
+  locked: '#475569',
 
   // Tab bar
-  tabBar: '#0F172A',
-  tabBarBorder: '#1E293B',
-  tabActive: '#3B82F6',
-  tabInactive: '#64748B',
+  tabBar: '#FFFFFF',
+  tabBarBorder: '#DCE4EE',
+  tabActive: '#1469D8',
+  tabInactive: '#617085',
 } as const;
 
 export type ColorKey = keyof typeof colors;
