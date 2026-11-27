@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, Image, Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
@@ -13,7 +13,6 @@ import AppButton from '../components/AppButton';
 type Nav = NativeStackNavigationProp<HomeStackParamList, 'Home'>;
 type IconName = keyof typeof Ionicons.glyphMap;
 
-const directoryUrl = 'https://www.proffera.se/foretag/listad';
 const categories = [
   { label: 'Elektriker', service: 'elinstallation', icon: 'flash-outline' },
   { label: 'VVS & rörmokare', service: 'vvs', icon: 'water-outline' },
@@ -30,12 +29,6 @@ const modules = [
   { id: 'automatiska-mejl', name: 'Automatiska mejl', status: 'Planerad', icon: 'mail-outline' },
   { id: 'qr-bokning', name: 'QR-bokning', status: 'Låst', icon: 'qr-code-outline' },
 ] as const satisfies readonly { id: string; name: string; status: string; icon: IconName }[];
-
-function openDirectory(url: string) {
-  void Linking.openURL(url).catch(() => {
-    Alert.alert('Kunde inte öppna företagslistan', 'Öppna proffera.se i webbläsaren och försök igen.');
-  });
-}
 
 export default function HomeScreen() {
   const navigation = useNavigation<Nav>();
@@ -58,9 +51,8 @@ export default function HomeScreen() {
           <Text style={styles.heroLead}>Hitta företag, boka tid eller få offerter – gratis.</Text>
 
           <Pressable
-            accessibilityRole="link"
-            accessibilityHint="Öppnar i webbläsaren"
-            onPress={() => openDirectory(directoryUrl)}
+            accessibilityRole="button"
+            onPress={() => navigation.navigate('CompanyDirectory')}
             style={({ pressed }) => [styles.searchCard, pressed && styles.pressed]}
           >
             <View style={styles.searchIcon}>
@@ -68,9 +60,9 @@ export default function HomeScreen() {
             </View>
             <View style={styles.searchCopy}>
               <Text style={styles.searchTitle}>Hitta företag</Text>
-              <Text style={styles.searchDetail}>Sök på proffera.se</Text>
+              <Text style={styles.searchDetail}>Sök efter tjänst och plats</Text>
             </View>
-            <Ionicons name="open-outline" size={18} color={colors.primaryDark} />
+            <Ionicons name="chevron-forward-outline" size={18} color={colors.primaryDark} />
           </Pressable>
         </View>
         <Image
@@ -85,9 +77,8 @@ export default function HomeScreen() {
             {categories.map((category) => (
               <Pressable
                 key={category.service}
-                accessibilityRole="link"
-                accessibilityHint="Öppnar företagslistan i webbläsaren"
-                onPress={() => openDirectory(directoryUrl + '?service=' + category.service)}
+                accessibilityRole="button"
+                onPress={() => navigation.navigate('CompanyDirectory', { service: category.service })}
                 style={({ pressed }) => [styles.category, pressed && styles.pressed]}
               >
                 <View style={styles.categoryIcon}>

@@ -7,6 +7,7 @@ import { colors } from '../theme/colors';
 
 // ── Screens ──────────────────────────────────────────────────────────────────
 import HomeScreen from '../screens/HomeScreen';
+import CompanyDirectoryScreen from '../screens/CompanyDirectoryScreen';
 import ServicesScreen from '../screens/ServicesScreen';
 import ServiceDetailScreen from '../screens/ServiceDetailScreen';
 import PriceScreen from '../screens/PriceScreen';
@@ -20,6 +21,7 @@ import SettingsScreen from '../screens/SettingsScreen';
 // ── Param lists ───────────────────────────────────────────────────────────────
 export type HomeStackParamList = {
   Home: undefined;
+  CompanyDirectory: { service?: string } | undefined;
   ServiceDetail: { serviceId: string; serviceName: string };
   Booking: { serviceId: string; serviceName: string };
   Confirmation: undefined;
@@ -62,6 +64,7 @@ function HomeStackNavigator() {
   return (
     <HomeStack.Navigator screenOptions={stackScreenOptions}>
       <HomeStack.Screen name="Home" component={HomeScreen} options={{ headerShown: false }} />
+      <HomeStack.Screen name="CompanyDirectory" component={CompanyDirectoryScreen} options={{ title: 'Hitta företag' }} />
       <HomeStack.Screen name="ServiceDetail" component={ServiceDetailScreen} options={{ title: 'Tjänst' }} />
       <HomeStack.Screen name="Booking" component={BookingScreen} options={{ title: 'Boka' }} />
       <HomeStack.Screen name="Confirmation" component={ConfirmationScreen} options={{ title: 'Bekräftelse' }} />
