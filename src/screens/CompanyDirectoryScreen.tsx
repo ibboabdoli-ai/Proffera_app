@@ -22,6 +22,8 @@ const keepDirectoryLinksInApp = [
   '    if (allowed.test(link.href)) { link.target = "_self"; return; }',
   '    event.preventDefault();',
   '    event.stopImmediatePropagation();',
+  '    var english = document.documentElement.lang.toLowerCase().startsWith("en");',
+  '    window.alert(english ? "This link is outside the company directory." : "Den här länken ligger utanför företagslistan.");',
   '  }, true);',
   '})();',
   'true;',
@@ -56,22 +58,27 @@ export default function CompanyDirectoryScreen({ route }: Props) {
       injectedJavaScriptBeforeContentLoaded={keepDirectoryLinksInApp}
       injectedJavaScript={keepDirectoryLinksInApp}
       onNavigationStateChange={(state) => setCanGoBack(state.canGoBack)}
+      onError={() => setCanGoBack(false)}
       startInLoadingState
       renderLoading={() => (
         <View style={styles.state}>
-          <ActivityIndicator accessibilityLabel="Laddar företagslistan" color={colors.primary} />
+          <ActivityIndicator accessible={false} size="large" color={colors.primary} />
+          <Text accessibilityLiveRegion="polite" style={styles.description}>Laddar företagslistan…</Text>
         </View>
       )}
       renderError={() => (
         <View style={styles.state}>
-          <Text accessibilityRole="alert" style={styles.message}>Företagslistan kunde inte laddas.</Text>
-          <AppButton
-            label="Försök igen"
-            onPress={() => {
-              setCanGoBack(false);
-              setAttempt((value) => value + 1);
-            }}
-          />
+          <View style={styles.errorCard}>
+            <Text accessibilityRole="alert" style={styles.errorTitle}>Företagslistan kunde inte laddas</Text>
+            <Text style={styles.description}>Kontrollera din internetanslutning och försök igen.</Text>
+            <AppButton
+              label="Försök igen"
+              onPress={() => {
+                setCanGoBack(false);
+                setAttempt((value) => value + 1);
+              }}
+            />
+          </View>
         </View>
       )}
     />
@@ -81,11 +88,23 @@ export default function CompanyDirectoryScreen({ route }: Props) {
 const styles = StyleSheet.create({
   webview: { flex: 1, backgroundColor: colors.background },
   state: {
-    flex: 1,
+    ...StyleSheet.absoluteFill,
+    alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: colors.background,
     padding: 24,
     gap: 16,
   },
-  message: { color: colors.text, textAlign: 'center' },
+  errorCard: {
+    width: '100%',
+    maxWidth: 360,
+    padding: 18,
+    gap: 12,
+    borderWidth: 1,
+    borderColor: colors.cardBorder,
+    borderRadius: 16,
+    backgroundColor: colors.surface,
+  },
+  errorTitle: { color: colors.text, fontSize: 20, fontWeight: '700', textAlign: 'center' },
+  description: { color: colors.textMuted, fontSize: 15, lineHeight: 21, textAlign: 'center' },
 });

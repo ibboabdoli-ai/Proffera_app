@@ -29,6 +29,9 @@ export default function AppButton({
 
   return (
     <TouchableOpacity
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ disabled: isDisabled, busy: loading }}
       style={[styles.base, styles[variant], style]}
       onPress={onPress}
       disabled={isDisabled}
