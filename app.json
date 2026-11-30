@@ -6,9 +6,9 @@
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "primaryColor": "#17452F",
-    "splash": {
-      "backgroundColor": "#F7F7F4"
-    },
+    "plugins": [
+      ["expo-splash-screen", { "backgroundColor": "#F7F7F4" }]
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "se.proffera.app"
@@ -19,6 +19,12 @@
     "web": {
       "bundler": "metro"
     },
-    "scheme": "proffera"
+    "scheme": "proffera",
+    "extra": {
+      "eas": {
+        "projectId": "4c577d1e-49fe-4677-a52b-c00788a73131"
+      }
+    },
+    "owner": "ibbo"
   }
 }

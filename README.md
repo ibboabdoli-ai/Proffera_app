@@ -6,7 +6,7 @@ Built with React Native, Expo, and TypeScript.
 
 ## Safety Notice
 
-No API is connected.
+Company search loads the public Proffera directory in the app.
 No real bookings, orders, transactions, emails, or notifications are created.
 The booking submit button is intentionally disabled.
 Auth is not implemented.
@@ -14,11 +14,11 @@ This is a UI prototype only.
 
 ## Current Baseline
 
-- Expo SDK 54 is installed.
-- Expo Go device test has passed on iPhone.
+- The app uses Expo SDK 58.
+- Company search was tested on an iPhone using Expo Go.
 - Main branch is the stable branch.
-- Booking submit remains disabled.
-- No backend, API, auth, payment, or email functionality is enabled from the mobile app.
+- Booking submit remains disabled; the separate demo confirmation is reachable without sending data.
+- Authentication and transactions are outside the preview scope.
 
 ## Project Paths
 
@@ -58,12 +58,26 @@ Tunnel can fail because of ngrok or network issues. That is not automatically a 
 
 More details: docs/mobile-run-guide.md
 
+## Installable internal previews
+
+Run these commands from the app repository after signing in to the Expo account that owns the project:
+
+```sh
+npx eas-cli@latest build --platform android --profile preview
+npx eas-cli@latest device:create
+npx eas-cli@latest build --platform ios --profile preview
+```
+
+The Android build produces an APK. The iOS build requires an Apple Developer team and a provisioning profile for the registered iPhones. Each successful build provides an Expo install link and runs independently of the local Expo Go server.
+
 ## Validation
 
 Run:
 npm.cmd ci
 npx.cmd expo install --check
-npx.cmd tsc --noEmit
+npm.cmd run typecheck
+npm.cmd run lint
+npx.cmd expo-doctor
 
 Expected: 0 TypeScript errors.
 
@@ -120,7 +134,7 @@ Main flows:
 |---|---|
 | Booking submit | Disabled |
 | Auth / login | Not implemented |
-| API calls | None |
+| Company search | Public Proffera directory in the app |
 | Real email | None |
 | Payment | None |
 | Push notifications | None |
