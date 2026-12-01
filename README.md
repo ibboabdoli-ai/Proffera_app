@@ -18,7 +18,15 @@ This is a UI prototype only.
 - Company search was tested on an iPhone using Expo Go.
 - Main branch is the stable branch.
 - Booking submit remains disabled; the separate demo confirmation is reachable without sending data.
-- Authentication and transactions are outside the preview scope.
+- Native authentication and payments are outside the preview scope.
+
+### Booking workflow development
+
+- **Konto → Mina bokningar** opens a customer's existing Proffera booking link inside the app. The web portal still verifies the link and applies the company's booking policy. The app does not save the link.
+- Set `EXPO_PUBLIC_PROFFERA_PREVIEW_ORIGIN` to the HTTPS origin of a verified isolated Proffera Vercel Preview for testing. This enables **Företagets bokningar** and restricts both workflows to that Preview. A normal build excludes the company preview entry. Use a disposable workspace and synthetic bookings.
+- The company Preview reuses web sign-in, bookings and calendar. Test the session on a device before relying on it after switching tabs or leaving the app.
+- Directory links to a public company booking page and its verification page stay inside the app in Preview. The website decides which companies and services can accept a booking.
+- Run the focused navigation rules tests with `node --test tests/customerBookingPortal.test.mjs` on Node 24.
 
 ## Project Paths
 

@@ -16,6 +16,9 @@ import ConfirmationScreen from '../screens/ConfirmationScreen';
 import ContactScreen from '../screens/ContactScreen';
 import InfoScreen from '../screens/InfoScreen';
 import MyAccountScreen from '../screens/MyAccountScreen';
+import CustomerBookingsScreen from '../screens/CustomerBookingsScreen';
+import CompanyDashboardScreen from '../screens/CompanyDashboardScreen';
+import { profferaPreviewOrigin } from './profferaPreview';
 import SettingsScreen from '../screens/SettingsScreen';
 
 // ── Param lists ───────────────────────────────────────────────────────────────
@@ -47,6 +50,8 @@ export type InfoStackParamList = {
 
 export type AccountStackParamList = {
   MyAccount: undefined;
+  CustomerBookings: undefined;
+  CompanyDashboard: undefined;
   Settings: undefined;
 };
 
@@ -110,6 +115,10 @@ function AccountStackNavigator() {
   return (
     <AccountStack.Navigator screenOptions={stackScreenOptions}>
       <AccountStack.Screen name="MyAccount" component={MyAccountScreen} options={{ title: 'Mitt konto' }} />
+      <AccountStack.Screen name="CustomerBookings" component={CustomerBookingsScreen} options={{ title: 'Mina bokningar' }} />
+      {profferaPreviewOrigin && (
+        <AccountStack.Screen name="CompanyDashboard" component={CompanyDashboardScreen} options={{ title: 'Företagets bokningar' }} />
+      )}
       <AccountStack.Screen name="Settings" component={SettingsScreen} options={{ title: 'Inställningar' }} />
     </AccountStack.Navigator>
   );

@@ -3,6 +3,7 @@ import { View, Text, StyleSheet } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { AccountStackParamList } from '../navigation/AppNavigator';
+import { profferaPreviewOrigin } from '../navigation/profferaPreview';
 import { colors } from '../theme/colors';
 import Screen from '../components/Screen';
 import Card from '../components/Card';
@@ -21,6 +22,20 @@ export default function MyAccountScreen() {
 
   return (
     <Screen title="Mitt konto">
+      <AppButton
+        label="Mina bokningar"
+        onPress={() => navigation.navigate('CustomerBookings')}
+        style={{ marginBottom: 14 }}
+      />
+      {profferaPreviewOrigin && (
+        <AppButton
+          label="Företagets bokningar"
+          variant="outline"
+          onPress={() => navigation.navigate('CompanyDashboard')}
+          style={{ marginBottom: 14 }}
+        />
+      )}
+
       {/* Profile card */}
       <Card style={styles.profileCard}>
         <View style={styles.avatarRow}>
