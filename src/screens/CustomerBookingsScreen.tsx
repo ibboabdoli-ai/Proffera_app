@@ -106,7 +106,7 @@ function CustomerBookings() {
   }
 
   return (
-    <Screen title="Mina bokningar" subtitle="Öppna länken Mina bokningar från din bokningsbekräftelse.">
+    <Screen title="Mina bokningar" subtitle="Klistra in länken till dina bokningar eller till ombokning från Proffera.">
       <Text style={styles.label}>Din bokningslänk</Text>
       <TextInput
         value={input}

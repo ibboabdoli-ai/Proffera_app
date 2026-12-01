@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { runInNewContext } from 'node:vm';
 import { createCompanyDashboardPreview } from '../src/navigation/companyDashboard.ts';
 import { createDirectoryPreview, directoryPagePattern } from '../src/navigation/companyDirectory.ts';
+import { restrictManagedPortalLinks } from '../src/navigation/managedPortalLinks.ts';
 import {
   allowsCustomerBookingNavigation,
   parseCustomerBookingLink,
@@ -9,12 +11,20 @@ import {
 
 const sampleToken = `synthetic-customer.${'x'.repeat(43)}`;
 const portalPath = `/mina-bokningar/${sampleToken}`;
+const bookingId = '00000000-0000-0000-0000-000000000001';
 const profferaOrigin = 'https://www.proffera.se';
 const previewOrigin = 'https://proffera-jhap-synthetic-wzardmn.vercel.app';
 
 test('opens the supplied booking link on the canonical HTTPS origin', () => {
   const portal = parseCustomerBookingLink(` https://proffera.se${portalPath}/?lang=ar `);
   assert.equal(portal?.uri, `${profferaOrigin}${portalPath}?lang=ar`);
+});
+
+test('opens the same direct reschedule link that a booking reminder sends', () => {
+  const reschedule = `${portalPath}/${bookingId}/boka-om?lang=sv`;
+  const portal = parseCustomerBookingLink(`https://proffera.se${reschedule}`);
+  assert.equal(portal?.uri, `${profferaOrigin}${reschedule}`);
+  assert.equal(allowsCustomerBookingNavigation(`${profferaOrigin}${portalPath}?changed=1&lang=sv`, portal), true);
 });
 
 test('a preview build accepts customer links only from its configured test origin', () => {
@@ -54,12 +64,13 @@ test('only Preview directory navigation follows company booking and verification
   assert.equal(preview.pattern.test(`${profferaOrigin}/boka/test-business`), false);
 });
 
-test('rejects non-Proffera links and direct entry to booking actions', () => {
+test('rejects non-Proffera links and booking actions with unsupported paths or IDs', () => {
   for (const url of [
     `https://example.org${portalPath}`,
     `http://www.proffera.se${portalPath}`,
     `${profferaOrigin}/mina-bokningar/unsigned`,
     `${profferaOrigin}${portalPath}/sample-booking/boka-om`,
+    `${profferaOrigin}${portalPath}/${bookingId}/cancel`,
     `${profferaOrigin}${portalPath}?lang=en&next=other`,
   ]) {
     assert.equal(parseCustomerBookingLink(url), null);
@@ -70,9 +81,57 @@ test('allows booking actions only under the active customer link', () => {
   const portal = parseCustomerBookingLink(`${profferaOrigin}${portalPath}`);
   assert.ok(portal);
   assert.equal(allowsCustomerBookingNavigation(`${profferaOrigin}${portalPath}?cancelled=1&lang=sv`, portal), true);
-  assert.equal(allowsCustomerBookingNavigation(`${profferaOrigin}${portalPath}/sample-booking/boka-om?date=2027-01-03&lang=en`, portal), true);
+  assert.equal(allowsCustomerBookingNavigation(`${profferaOrigin}${portalPath}/${bookingId}/boka-om?date=2027-01-03&lang=en`, portal), true);
   assert.equal(allowsCustomerBookingNavigation(`${profferaOrigin}${portalPath}/another-route`, portal), false);
   assert.equal(allowsCustomerBookingNavigation(`${profferaOrigin}${portalPath.replace('synthetic-customer', 'another-customer')}`, portal), false);
   assert.equal(allowsCustomerBookingNavigation(`${profferaOrigin}/dashboard/bokningar`, portal), false);
   assert.equal(allowsCustomerBookingNavigation(`https://example.org${portalPath}`, portal), false);
+});
+
+test('the in-page booking link handler keeps the customer in the same portal', () => {
+  const portal = parseCustomerBookingLink(`${profferaOrigin}${portalPath}`);
+  assert.ok(portal);
+  let handleClick;
+
+  class BookingLink {
+    constructor(href) {
+      this.href = href;
+      this.target = '_blank';
+    }
+
+    closest() {
+      return this;
+    }
+  }
+
+  runInNewContext(restrictManagedPortalLinks(portal.navigationPattern), {
+    window: {},
+    Element: BookingLink,
+    document: {
+      addEventListener(type, listener, capture) {
+        assert.equal(type, 'click');
+        assert.equal(capture, true);
+        handleClick = listener;
+      },
+    },
+  });
+
+  function click(href) {
+    const target = new BookingLink(href);
+    let prevented = false;
+    let stopped = false;
+    handleClick({
+      target,
+      preventDefault: () => { prevented = true; },
+      stopImmediatePropagation: () => { stopped = true; },
+    });
+    return { target: target.target, prevented, stopped };
+  }
+
+  assert.deepEqual(click(`${profferaOrigin}${portalPath}/${bookingId}/boka-om`), {
+    target: '_self', prevented: false, stopped: false,
+  });
+  assert.deepEqual(click(`${profferaOrigin}${portalPath.replace('synthetic-customer', 'another-customer')}`), {
+    target: '_blank', prevented: true, stopped: true,
+  });
 });
