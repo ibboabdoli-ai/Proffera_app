@@ -12,6 +12,7 @@ on:
       - src/screens/CustomerBookingsScreen.tsx
       - src/screens/MyAccountScreen.tsx
       - tests/customerBookingPortal.test.mjs
+      - tests/booking-engine/**
       - package.json
       - package-lock.json
       - tsconfig.json
@@ -43,10 +44,28 @@ jobs:
     name: Booking engine on disposable PostgreSQL
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    services:
+      postgres:
+        image: postgis/postgis:16-3.5-alpine
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: proffera_mobile_qa
+        ports:
+          - 127.0.0.1:55432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d proffera_mobile_qa"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
     defaults:
       run:
         working-directory: booking-engine
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          path: mobile-app
+          persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: ibboabdoli-ai/Proffera
@@ -60,8 +79,12 @@ jobs:
           cache: npm
           cache-dependency-path: booking-engine/package-lock.json
       - run: npm ci --no-audit --no-fund
+      - run: cp ../mobile-app/tests/booking-engine/booking-tenant-isolation.integration.test.mts tests/
       # The existing suites use their own local PostGIS containers and mock delivery.
       - run: >-
           npm test --
           tests/maria-production-booking-lifecycle-postgres.integration.test.ts
           tests/maria-customer-lifecycle-schema-postgres.integration.test.ts
+          tests/booking-tenant-isolation.integration.test.mts
+        env:
+          PROFFERA_MOBILE_FIXTURE_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:55432/proffera_mobile_qa
