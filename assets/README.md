@@ -1,1 +1,1 @@
-Placeholder assets needed
+`proffera-app-icon.png` is the opaque 1024 × 1024 native app icon. It is rendered from the website's `public/brand/proffera-app-icon.svg` using the original navy background. Expo reads it from `app.json`.
