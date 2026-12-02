@@ -1,5 +1,13 @@
 # Phase 0 audit — Proffera mobile app
 
+## Company account update, 2026-12-03
+
+The default app now opens the official company dashboard from **Konto → Öppna företagskonto**. Company operators use their existing Proffera business credentials. The app opens the website in the system browser sheet and leaves sign-in, session cookies, workspace selection, settings and sign-out with the website. A signed customer booking link still opens in the separate private customer view. The optional Preview continues to support its scoped booking WebView.
+
+The public directory now supports the Swedish and English marketplace menu and footer. Its sign-in action opens the company account. The old hardcoded company identity and inactive notification switches have been replaced with entry points to the business dashboard and settings. Native push notifications remain unimplemented.
+
+The mobile checks cover the account destination, directory links and customer portal boundaries. An integration test now exercises wrong-password rejection, successful sign-in, restoring the session cookie and sign-out against the website's Better Auth handler on disposable PostgreSQL. Device acceptance includes opening the browser sheet, signing in, viewing the correct workspace and returning to the app on both platforms.
+
 ## Mobile booking update, 2026-12-01
 
 [Draft PR #22](https://github.com/ibboabdoli-ai/Proffera_app/pull/22) adds booking workflows to the Expo SDK 58 branch that contains the in-app company directory. The five native tabs remain in place. The original ten-screen inventory below describes the earlier prototype. The directory and the customer and company booking screens were added afterward.

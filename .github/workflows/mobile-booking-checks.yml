@@ -8,9 +8,11 @@ on:
     paths:
       - .github/workflows/mobile-booking-checks.yml
       - src/navigation/**
+      - src/screens/CompanyDirectoryScreen.tsx
       - src/screens/CompanyDashboardScreen.tsx
       - src/screens/CustomerBookingsScreen.tsx
       - src/screens/MyAccountScreen.tsx
+      - src/screens/SettingsScreen.tsx
       - tests/customerBookingPortal.test.mjs
       - tests/booking-engine/**
       - package.json
