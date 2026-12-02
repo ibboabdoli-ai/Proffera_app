@@ -1,36 +1,54 @@
 import React, { useRef, useState } from 'react';
 import { ActivityIndicator, StyleSheet, View } from 'react-native';
-import { useIsFocused, usePreventRemove } from '@react-navigation/native';
+import { useIsFocused, useNavigation, usePreventRemove, type RouteProp } from '@react-navigation/native';
 import { WebView } from 'react-native-webview';
 import AppButton from '../components/AppButton';
 import Screen from '../components/Screen';
 import { createCompanyDashboardPreview } from '../navigation/companyDashboard';
+import { createCompanyPortal } from '../navigation/companyAccount';
+import type { AccountStackParamList } from '../navigation/AppNavigator';
 import { restrictManagedPortalLinks } from '../navigation/managedPortalLinks';
-import { profferaPreviewOrigin } from '../navigation/profferaPreview';
+import { profferaPreviewMisconfigured, profferaPreviewOrigin } from '../navigation/profferaPreview';
 import { colors } from '../theme/colors';
 
-const dashboard = createCompanyDashboardPreview(profferaPreviewOrigin ?? undefined);
 const allOrigins = ['*'];
 
-export default function CompanyDashboardScreen() {
+type Props = { route: RouteProp<AccountStackParamList, 'CompanyDashboard'> };
+export default function CompanyDashboardScreen({ route }: Props) {
   const isFocused = useIsFocused();
-
-  return isFocused && dashboard ? <CompanyDashboard preview={dashboard} /> : null;
+  const navigation = useNavigation();
+  const page = route.params?.page;
+  const origin = profferaPreviewOrigin ?? undefined;
+  const portal = page ? createCompanyPortal(page, origin) : createCompanyDashboardPreview(origin);
+  if (!portal || profferaPreviewMisconfigured) {
+    return (
+      <Screen title="Företagskontot kan inte öppnas" subtitle="Kontrollera appens testmiljö.">
+        <AppButton label="Tillbaka" onPress={() => navigation.goBack()} />
+      </Screen>
+    );
+  }
+  return isFocused ? <CompanyDashboard key={portal.uri} portal={portal} scopedPreview={!page} settings={page === 'settings'} /> : null;
 }
 
-type DashboardPreview = NonNullable<typeof dashboard>;
-
-function CompanyDashboard({ preview }: { preview: DashboardPreview }) {
+function CompanyDashboard({ portal, scopedPreview, settings }: {
+  portal: NonNullable<ReturnType<typeof createCompanyPortal>>;
+  scopedPreview: boolean;
+  settings: boolean;
+}) {
   const webView = useRef<WebView<unknown>>(null);
+  const [uri, setUri] = useState(portal.uri);
+  const [attempt, setAttempt] = useState(0);
+  const resumeSettings = useRef(false);
+  const settingsResumed = useRef(false);
   const [canGoBack, setCanGoBack] = useState(false);
   const [loadFailed, setLoadFailed] = useState(false);
-  const restrictLinks = restrictManagedPortalLinks(preview.pattern);
+  const restrictLinks = restrictManagedPortalLinks(portal.pattern);
 
-  usePreventRemove(canGoBack, () => webView.current?.goBack());
+  usePreventRemove(scopedPreview && canGoBack, () => webView.current?.goBack());
 
   if (loadFailed) {
     return (
-      <Screen title="Företagets bokningar kunde inte öppnas" subtitle="Kontrollera internetanslutningen och försök igen.">
+      <Screen title="Företagskontot kunde inte öppnas" subtitle="Kontrollera internetanslutningen och försök igen.">
         <AppButton label="Försök igen" onPress={() => setLoadFailed(false)} />
       </Screen>
     );
@@ -39,18 +57,31 @@ function CompanyDashboard({ preview }: { preview: DashboardPreview }) {
   return (
     <WebView<unknown>
       ref={webView}
-      source={{ uri: preview.uri }}
-      incognito
+      key={attempt}
+      source={{ uri }}
+      incognito={scopedPreview}
+      cacheEnabled={false}
       sharedCookiesEnabled={false}
       thirdPartyCookiesEnabled={false}
       allowFileAccess={false}
       mixedContentMode="never"
       originWhitelist={allOrigins}
-      onShouldStartLoadWithRequest={({ url }) => preview.allowsNavigation(url)}
+      onShouldStartLoadWithRequest={({ url }) => portal.allowsNavigation(url)}
       onOpenWindow={() => undefined}
       injectedJavaScriptBeforeContentLoaded={restrictLinks}
       injectedJavaScript={restrictLinks}
-      onNavigationStateChange={({ canGoBack: previousPage }) => setCanGoBack(previousPage)}
+      onNavigationStateChange={({ canGoBack: previousPage, url, loading }) => {
+        setCanGoBack(previousPage);
+        if (!settings || settingsResumed.current || !portal.allowsNavigation(url)) return;
+        const { pathname, searchParams } = new URL(url);
+        if (pathname === '/logga-in') resumeSettings.current = true;
+        if (!loading && resumeSettings.current && pathname === '/dashboard') {
+          // The website lands on the overview after sign-in, even when settings was requested.
+          settingsResumed.current = true;
+          setUri(portal.uri + (searchParams.get('lang') === 'en' ? '?lang=en' : ''));
+          setAttempt(value => value + 1);
+        }
+      }}
       onError={() => {
         setCanGoBack(false);
         setLoadFailed(true);

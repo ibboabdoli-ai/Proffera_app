@@ -1,4 +1,4 @@
-﻿# Proffera App
+# Proffera App
 
 Mobile prototype for Proffera, a Swedish SaaS platform for service businesses.
 
@@ -6,7 +6,7 @@ Built with React Native, Expo, and TypeScript.
 
 ## Safety Notice
 
-Company search and the public marketplace menu open in the app. **Konto → Öppna företagskonto** opens the official Proffera dashboard in a system browser sheet. Use an existing company account to sign in and the dashboard menu to manage bookings, settings or sign out. The website handles the session and workspace permissions. Actions taken in the live dashboard affect the real workspace.
+Company search and the public marketplace menu open in the app. **Konto → Öppna företagskonto** opens the official Proffera dashboard in an embedded app screen. Use an existing company account to sign in and the dashboard menu to manage bookings, settings or sign out. The website handles the session and workspace permissions. Actions taken in the live dashboard affect the real workspace.
 
 The separate “Boka demo” form is a local demonstration. Use an isolated Preview with simulated delivery for tests that change bookings.
 

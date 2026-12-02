@@ -3,7 +3,7 @@ import test from 'node:test';
 import { runInNewContext } from 'node:vm';
 import { createCompanyDashboardPreview } from '../src/navigation/companyDashboard.ts';
 import { createDirectoryPreview, directoryPagePattern, directorySignInPattern } from '../src/navigation/companyDirectory.ts';
-import { companyPageUrl } from '../src/navigation/companyAccount.ts';
+import { companyPageUrl, createCompanyPortal } from '../src/navigation/companyAccount.ts';
 import { restrictManagedPortalLinks } from '../src/navigation/managedPortalLinks.ts';
 import {
   allowsCustomerBookingNavigation,
@@ -22,6 +22,23 @@ test('company account and settings open on the configured website', () => {
     assert.equal(companyPageUrl(page, previewOrigin), previewOrigin + path);
     assert.equal(companyPageUrl(page, 'https://example.org'), null);
   }
+});
+
+test('embedded company navigation follows login, dashboard, settings and signout on its own host', () => {
+  for (const [preview, origin] of [[undefined, profferaOrigin], [previewOrigin, previewOrigin]]) {
+    const portal = createCompanyPortal('settings', preview);
+    assert.equal(portal.uri, origin + '/dashboard/installningar');
+    for (const path of ['/logga-in', '/glomt-losenord?lang=en', '/dashboard?lang=sv',
+      '/dashboard/bokningar/abc-123', '/dashboard/installningar/paminnelser', '/logga-in?lang=en']) {
+      assert.ok(portal.allowsNavigation(origin + path), path);
+    }
+    for (const url of [origin + '/admin', origin + '/mina-bokningar/other', origin + '.example.org/logga-in',
+      'http://www.proffera.se/dashboard', 'https://example.org/dashboard',
+      (preview ? profferaOrigin : previewOrigin) + '/logga-in']) {
+      assert.equal(portal.allowsNavigation(url), false);
+    }
+  }
+  assert.equal(createCompanyPortal('dashboard', 'https://example.org'), null);
 });
 
 test('Swedish and English marketplace menu and footer destinations stay in the directory view', () => {
