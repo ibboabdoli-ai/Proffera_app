@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { runInNewContext } from 'node:vm';
 import { createCompanyDashboardPreview } from '../src/navigation/companyDashboard.ts';
-import { createDirectoryPreview, directoryPagePattern } from '../src/navigation/companyDirectory.ts';
+import { createDirectoryPreview, directoryPagePattern, directorySignInPattern } from '../src/navigation/companyDirectory.ts';
+import { companyPageUrl } from '../src/navigation/companyAccount.ts';
 import { restrictManagedPortalLinks } from '../src/navigation/managedPortalLinks.ts';
 import {
   allowsCustomerBookingNavigation,
@@ -14,6 +15,30 @@ const portalPath = `/mina-bokningar/${sampleToken}`;
 const bookingId = '00000000-0000-0000-0000-000000000001';
 const profferaOrigin = 'https://www.proffera.se';
 const previewOrigin = 'https://proffera-jhap-synthetic-wzardmn.vercel.app';
+
+test('company account and settings open on the configured website', () => {
+  for (const [page, path] of [['dashboard', '/dashboard'], ['settings', '/dashboard/installningar']]) {
+    assert.equal(companyPageUrl(page, undefined), profferaOrigin + path);
+    assert.equal(companyPageUrl(page, previewOrigin), previewOrigin + path);
+    assert.equal(companyPageUrl(page, 'https://example.org'), null);
+  }
+});
+
+test('Swedish and English marketplace menu and footer destinations stay in the directory view', () => {
+  const preview = createDirectoryPreview(previewOrigin);
+  for (const path of ['/', '/en', '/#populara-tjanster', '/en#sa-fungerar', '/om', '/en/about',
+    '/for-foretag', '/en/for-business', '/cookies', '/en/cookies', '/integritetspolicy',
+    '/en/privacy', '/villkor', '/en/terms']) {
+    assert.ok(directoryPagePattern.test(profferaOrigin + path), path);
+    assert.ok(preview.pattern.test(previewOrigin + path), path);
+  }
+  for (const path of ['/dashboard', '/logga-in', '/api/auth/get-session', '/boka/test-business']) {
+    assert.equal(directoryPagePattern.test(profferaOrigin + path), false);
+  }
+  assert.ok(directorySignInPattern.test(profferaOrigin + '/logga-in?lang=en'));
+  assert.equal(directorySignInPattern.test('https://example.org/logga-in'), false);
+  assert.equal(directorySignInPattern.test(profferaOrigin + '/logga-in?next=offsite'), false);
+});
 
 test('opens the supplied booking link on the canonical HTTPS origin', () => {
   const portal = parseCustomerBookingLink(` https://proffera.se${portalPath}/?lang=ar `);

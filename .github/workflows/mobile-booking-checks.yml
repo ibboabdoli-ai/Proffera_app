@@ -80,6 +80,10 @@ jobs:
           cache-dependency-path: booking-engine/package-lock.json
       - run: npm ci --no-audit --no-fund
       - run: cp ../mobile-app/tests/booking-engine/booking-tenant-isolation.integration.test.mts tests/
+      - run: cp ../mobile-app/tests/booking-engine/company-session.integration.test.mts tests/
+      - run: npm test -- tests/company-session.integration.test.mts
+        env:
+          PROFFERA_MOBILE_FIXTURE_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:55432/proffera_mobile_qa
       # The existing suites use their own local PostGIS containers and mock delivery.
       - run: >-
           npm test --
