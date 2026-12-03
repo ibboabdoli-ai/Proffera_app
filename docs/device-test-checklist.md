@@ -2,6 +2,21 @@
 
 Use this checklist when testing on a real phone with Expo Go or a simulator.
 
+## Booking acceptance on iPhone and Android
+
+Run the booking scenarios on the `codex/mobile-booking-workflows` branch against a dedicated Proffera Preview configured for a disposable database and simulated email and SMS. Use two synthetic companies, an owner for each, and two synthetic customers. Set `EXPO_PUBLIC_PROFFERA_PREVIEW_ORIGIN` to that deployment's HTTPS origin before starting Expo. Use the verification code and signed link produced by the simulated delivery system.
+
+1. From **Hem**, open **Hitta företag** and select a service that the first synthetic company accepts. On the directory, focus the service and address fields and check that typing leaves the viewport at its original scale.
+2. Open that company's available time inside the app. Submit and verify a synthetic reservation. Check that the confirmation screen and **Konto → Mina bokningar** show the same appointment and initial status.
+3. Open **Konto → Företagets bokningar** without a session and check that sign-in is required. Sign in as the first company owner. Find the appointment in bookings and the calendar, then confirm it.
+4. Reopen the original customer's link and verify that it shows the confirmed time. Check that the other customer's link and the other company's dashboard show only their own bookings. Try a signed link after expiry and check that the portal rejects it.
+5. Use the direct reschedule link from a simulated reminder. Check that the revised time appears in the company calendar and the customer's booking, then cancel according to the test company's policy. Verify the final status from both views.
+6. Sign out from the company view and verify that protected routes require sign-in. Repeat with an expired company session. Record the OS version, build commit, and result for each platform without retaining customer links or credentials.
+
+The disposable PostgreSQL checks in GitHub Actions exercise the booking engine and data isolation. Record device acceptance separately.
+
+## Prototype navigation checks
+
 ---
 
 ## Setup
@@ -93,21 +108,12 @@ Expected: 0 errors.
 
 ---
 
-## What Is NOT Connected
+## Prototype demo forms
 
 | Feature           | Status          |
 |-------------------|-----------------|
-| Booking submit    | Disabled        |
-| Auth / login      | Not implemented |
-| API calls         | None            |
-| Real email        | None            |
-| Payment           | None            |
+| Demo booking submit | Disabled      |
+| Demo confirmation | Display only    |
+| Contact form      | Local demo state |
 
 ---
-
-## Phase
-
-Phase 3 -- device test readiness.
-
-Next phase: API contract definition and BookingScreen submit connection.
-Requires explicit approval before starting.

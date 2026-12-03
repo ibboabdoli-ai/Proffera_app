@@ -16,12 +16,16 @@ import ConfirmationScreen from '../screens/ConfirmationScreen';
 import ContactScreen from '../screens/ContactScreen';
 import InfoScreen from '../screens/InfoScreen';
 import MyAccountScreen from '../screens/MyAccountScreen';
+import CustomerBookingsScreen from '../screens/CustomerBookingsScreen';
+import CompanyDashboardScreen from '../screens/CompanyDashboardScreen';
+import type { CompanyPage } from './companyAccount';
 import SettingsScreen from '../screens/SettingsScreen';
 
 // ── Param lists ───────────────────────────────────────────────────────────────
 export type HomeStackParamList = {
   Home: undefined;
   CompanyDirectory: { service?: string } | undefined;
+  CompanyDashboard: { page: CompanyPage };
   ServiceDetail: { serviceId: string; serviceName: string };
   Booking: { serviceId: string; serviceName: string };
   Confirmation: undefined;
@@ -47,6 +51,8 @@ export type InfoStackParamList = {
 
 export type AccountStackParamList = {
   MyAccount: undefined;
+  CustomerBookings: undefined;
+  CompanyDashboard: { page: CompanyPage } | undefined;
   Settings: undefined;
 };
 
@@ -65,6 +71,7 @@ function HomeStackNavigator() {
     <HomeStack.Navigator screenOptions={stackScreenOptions}>
       <HomeStack.Screen name="Home" component={HomeScreen} options={{ headerShown: false }} />
       <HomeStack.Screen name="CompanyDirectory" component={CompanyDirectoryScreen} options={{ title: 'Hitta företag' }} />
+      <HomeStack.Screen name="CompanyDashboard" component={CompanyDashboardScreen} options={{ title: 'Företagskonto' }} />
       <HomeStack.Screen name="ServiceDetail" component={ServiceDetailScreen} options={{ title: 'Tjänst' }} />
       <HomeStack.Screen name="Booking" component={BookingScreen} options={{ title: 'Boka' }} />
       <HomeStack.Screen name="Confirmation" component={ConfirmationScreen} options={{ title: 'Bekräftelse' }} />
@@ -110,6 +117,8 @@ function AccountStackNavigator() {
   return (
     <AccountStack.Navigator screenOptions={stackScreenOptions}>
       <AccountStack.Screen name="MyAccount" component={MyAccountScreen} options={{ title: 'Mitt konto' }} />
+      <AccountStack.Screen name="CustomerBookings" component={CustomerBookingsScreen} options={{ title: 'Mina bokningar' }} />
+      <AccountStack.Screen name="CompanyDashboard" component={CompanyDashboardScreen} options={{ title: 'Företagskonto' }} />
       <AccountStack.Screen name="Settings" component={SettingsScreen} options={{ title: 'Inställningar' }} />
     </AccountStack.Navigator>
   );

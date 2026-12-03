@@ -5,7 +5,8 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { WebView } from 'react-native-webview';
 import AppButton from '../components/AppButton';
 import type { HomeStackParamList } from '../navigation/AppNavigator';
-import { directoryPagePattern, getDirectoryUrl } from '../navigation/companyDirectory';
+import { directoryPagePattern, directorySignInPattern, getDirectoryUrl } from '../navigation/companyDirectory';
+import { useCompanyAccount } from '../navigation/useCompanyAccount';
 import { colors } from '../theme/colors';
 
 type Props = NativeStackScreenProps<HomeStackParamList, 'CompanyDirectory'>;
@@ -16,12 +17,14 @@ const keepDirectoryLinksInApp = [
   '  if (window.profferaDirectoryLinksBound) return;',
   '  window.profferaDirectoryLinksBound = true;',
   '  var allowed = ' + directoryPagePattern.toString() + ';',
+  '  var login = ' + directorySignInPattern.toString() + ';',
   '  document.addEventListener("click", function (event) {',
   '    var link = event.target instanceof Element && event.target.closest("a[href]");',
   '    if (!link) return;',
   '    if (allowed.test(link.href)) { link.target = "_self"; return; }',
   '    event.preventDefault();',
   '    event.stopImmediatePropagation();',
+  '    if (login.test(link.href)) { window.ReactNativeWebView.postMessage("company-account"); return; }',
   '    var english = document.documentElement.lang.toLowerCase().startsWith("en");',
   '    window.alert(english ? "This link is outside the company directory." : "Den här länken ligger utanför företagslistan.");',
   '  }, true);',
@@ -32,6 +35,7 @@ const keepDirectoryLinksInApp = [
 const allowedOrigins = ['*'];
 
 export default function CompanyDirectoryScreen({ route }: Props) {
+  const openCompanyPage = useCompanyAccount();
   const view = useRef<WebView<unknown>>(null);
   const [canGoBack, setCanGoBack] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -54,6 +58,11 @@ export default function CompanyDirectoryScreen({ route }: Props) {
       // Send every navigation to our check. Unmatched origins otherwise go to the OS.
       originWhitelist={allowedOrigins}
       onShouldStartLoadWithRequest={({ url }) => directoryPagePattern.test(url)}
+      onMessage={({ nativeEvent }) => {
+        if (nativeEvent.data === 'company-account' && directoryPagePattern.test(nativeEvent.url)) {
+          void openCompanyPage('dashboard');
+        }
+      }}
       onOpenWindow={() => undefined}
       injectedJavaScriptBeforeContentLoaded={keepDirectoryLinksInApp}
       injectedJavaScript={keepDirectoryLinksInApp}

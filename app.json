@@ -2,7 +2,8 @@
   "expo": {
     "name": "Proffera",
     "slug": "proffera-app",
-    "version": "1.0.0",
+    "version": "1.0.1",
+    "icon": "./assets/proffera-app-icon.png",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "primaryColor": "#17452F",
@@ -14,7 +15,8 @@
       "bundleIdentifier": "se.proffera.app"
     },
     "android": {
-      "package": "se.proffera.app"
+      "package": "se.proffera.app",
+      "versionCode": 3
     },
     "web": {
       "bundler": "metro"

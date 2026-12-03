@@ -1,4 +1,4 @@
-﻿# Proffera App
+# Proffera App
 
 Mobile prototype for Proffera, a Swedish SaaS platform for service businesses.
 
@@ -6,11 +6,9 @@ Built with React Native, Expo, and TypeScript.
 
 ## Safety Notice
 
-Company search loads the public Proffera directory in the app.
-No real bookings, orders, transactions, emails, or notifications are created.
-The booking submit button is intentionally disabled.
-Auth is not implemented.
-This is a UI prototype only.
+Company search and the public marketplace menu open in the app. **Konto → Öppna företagskonto** opens the official Proffera dashboard in an embedded app screen. Use an existing company account to sign in and the dashboard menu to manage bookings, settings or sign out. The website handles the session and workspace permissions. Actions taken in the live dashboard affect the real workspace.
+
+The separate “Boka demo” form is a local demonstration. Use an isolated Preview with simulated delivery for tests that change bookings.
 
 ## Current Baseline
 
@@ -18,7 +16,15 @@ This is a UI prototype only.
 - Company search was tested on an iPhone using Expo Go.
 - Main branch is the stable branch.
 - Booking submit remains disabled; the separate demo confirmation is reachable without sending data.
-- Authentication and transactions are outside the preview scope.
+- Native authentication and payments are outside the preview scope.
+
+### Booking workflow development
+
+- **Konto → Mina bokningar** opens a customer's existing Proffera booking link inside the app. The web portal still verifies the link and applies the company's booking policy. The app does not save the link.
+- Set `EXPO_PUBLIC_PROFFERA_PREVIEW_ORIGIN` to the HTTPS origin of a verified isolated Proffera Vercel Preview for testing. The company account, settings, directory and customer booking links then use that Preview. This also enables the **Företagets bokningar** preview WebView. Use a disposable workspace and synthetic bookings.
+- The company Preview reuses web sign-in, bookings and calendar. Test the session on a device before relying on it after switching tabs or leaving the app.
+- Directory links to a public company booking page and its verification page stay inside the app in Preview. The website decides which companies and services can accept a booking.
+- Run the focused navigation rules tests with `node --test tests/customerBookingPortal.test.mjs` on Node 24.
 
 ## Project Paths
 
