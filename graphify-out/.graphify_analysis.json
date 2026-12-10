@@ -134,6 +134,139 @@
       "tests_play_review_booking_postgres_integration_test_manager"
     ],
     "1": [
+      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test",
+      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_collectelements",
+      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_detail",
+      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_getstatusaction",
+      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_getstatusretryaction",
+      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_nodeprops",
+      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_runtime",
+      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_statusform",
+      "src_app_dashboard_bokningar_id_page",
+      "src_app_dashboard_bokningar_id_page_bookingdetailpage",
+      "src_app_dashboard_bokningar_id_page_bookingdetailpageprops",
+      "src_app_dashboard_bokningar_id_page_bookingstatuslabels",
+      "src_app_dashboard_bokningar_id_page_bookingstatusoptions",
+      "src_app_dashboard_bokningar_id_page_customerstatuslabels",
+      "src_app_dashboard_bokningar_id_page_dynamic",
+      "src_app_dashboard_bokningar_id_page_errorkey",
+      "src_app_dashboard_bokningar_id_page_errormessages",
+      "src_app_dashboard_bokningar_id_page_eventtypelabels",
+      "src_app_dashboard_bokningar_id_page_getformtext",
+      "src_app_dashboard_bokningar_id_page_locale",
+      "src_app_dashboard_bokningar_id_page_parsebookingnotes",
+      "src_app_dashboard_bokningar_id_page_parsedbookingnotes",
+      "src_app_dashboard_bokningar_id_page_redirectwitherror",
+      "src_app_dashboard_bokningar_id_page_requirebookingmanager",
+      "src_app_dashboard_bokningar_id_page_reschedulebookingaction",
+      "src_app_dashboard_bokningar_id_page_resendmariareschedulenoticeaction",
+      "src_app_dashboard_bokningar_id_page_resendmariastatusemailaction",
+      "src_app_dashboard_bokningar_id_page_structuredlabels",
+      "src_app_dashboard_bokningar_id_page_updatebookingstatusaction",
+      "src_app_dashboard_bokningar_id_page_withlang",
+      "src_components_dashboard_maria_reschedule_email_retry_button",
+      "src_components_dashboard_maria_reschedule_email_retry_button_mariarescheduleemailretrybutton",
+      "src_components_dashboard_maria_status_email_retry_button",
+      "src_components_dashboard_maria_status_email_retry_button_mariastatusemailretrybutton",
+      "src_features_email_booking_change_email",
+      "src_features_email_booking_change_email_bookingchangeemailinput",
+      "src_features_email_booking_change_email_escapehtml",
+      "src_features_email_booking_change_email_formattime",
+      "src_features_email_booking_change_email_parsesender",
+      "src_features_email_booking_change_email_send",
+      "src_features_email_booking_change_email_sendbookingchangeemails",
+      "src_features_email_booking_change_email_test",
+      "src_features_email_booking_reschedule_email",
+      "src_features_email_booking_reschedule_email_brevoresponse",
+      "src_features_email_booking_reschedule_email_escapehtml",
+      "src_features_email_booking_reschedule_email_formatbookingdate",
+      "src_features_email_booking_reschedule_email_parsesender",
+      "src_features_email_booking_reschedule_email_sendbookingrescheduleemail",
+      "src_features_email_booking_reschedule_email_sendbookingrescheduleemailinput",
+      "src_features_email_booking_reschedule_email_test",
+      "src_features_email_booking_reschedule_email_test_booking",
+      "src_features_email_booking_reschedule_email_test_guards",
+      "src_features_email_booking_verification_email",
+      "src_features_email_booking_verification_email_bookingverificationemailinput",
+      "src_features_email_booking_verification_email_brevoresponse",
+      "src_features_email_booking_verification_email_escapehtml",
+      "src_features_email_booking_verification_email_parsesender",
+      "src_features_email_booking_verification_email_resolvebookingreplyto",
+      "src_features_email_booking_verification_email_resolvebookingsender",
+      "src_features_email_booking_verification_email_sendbookingverificationemail",
+      "src_features_email_booking_verification_email_test",
+      "src_features_email_booking_verification_email_test_emailpayload",
+      "src_features_email_booking_verification_email_test_fixture",
+      "src_features_email_maria_arabic_booking_emails_test",
+      "src_features_email_maria_deposit_email_sendmariabookingstatusemail",
+      "src_features_email_maria_email_logo_flow_test",
+      "src_features_email_maria_email_logo_flow_test_base",
+      "src_features_email_maria_preview_email_credential_isolation_test",
+      "src_features_email_maria_preview_email_credential_isolation_test_qa",
+      "src_features_email_maria_preview_email_credential_isolation_test_senders",
+      "src_lib_dashboard_booking_status",
+      "src_lib_dashboard_booking_status_allowedbookingstatuses",
+      "src_lib_dashboard_booking_status_connectionstring",
+      "src_lib_dashboard_booking_status_dashboardbookingstatus",
+      "src_lib_dashboard_booking_status_dashboardbookingstatusupdateresult",
+      "src_lib_dashboard_booking_status_getsqlclient",
+      "src_lib_dashboard_booking_status_isdashboardbookingstatus",
+      "src_lib_dashboard_booking_status_updatedashboardbookingstatus",
+      "src_lib_email_runtime_config",
+      "src_lib_email_runtime_config_emailrecipient",
+      "src_lib_email_runtime_config_isvalidemail",
+      "src_lib_email_runtime_config_resolvebrevoapikey",
+      "src_lib_email_runtime_config_resolveemailrecipient",
+      "src_lib_email_runtime_config_resolvepreviewemailrecipient",
+      "src_lib_email_runtime_config_test",
+      "src_lib_email_runtime_config_trimmed",
+      "src_lib_maria_booking_notification_lock",
+      "src_lib_maria_booking_notification_lock_withmariabookingnotificationlock",
+      "src_lib_maria_customer_reschedule",
+      "src_lib_maria_customer_reschedule_abort_test",
+      "src_lib_maria_customer_reschedule_abort_test_fixture",
+      "src_lib_maria_customer_reschedule_mariachangeinput",
+      "src_lib_maria_customer_reschedule_reschedulemariacustomerbooking",
+      "src_lib_maria_email_logo",
+      "src_lib_maria_email_logo_mariaemaillogohtml",
+      "src_lib_maria_email_logo_test",
+      "src_lib_maria_preview_customer_safety",
+      "src_lib_maria_preview_customer_safety_getmariabookingportalbase",
+      "src_lib_maria_preview_customer_safety_getmariaexistingbookingportalbase",
+      "src_lib_maria_preview_customer_safety_getmariapreviewportalbase",
+      "src_lib_maria_preview_customer_safety_ismariabookingrecipientallowed",
+      "src_lib_maria_preview_customer_safety_ismariaexistingbookingrecipientallowed",
+      "src_lib_maria_preview_customer_safety_mariapreviewstatuschangepreflight",
+      "src_lib_maria_preview_customer_safety_test",
+      "src_lib_maria_production_activation_policy_ismariaproductionexistingbookinglifecycleauthorized",
+      "src_lib_maria_production_activation_policy_ismariaproductionswishauthorized",
+      "src_lib_maria_reschedule_notice_retry",
+      "src_lib_maria_reschedule_notice_retry_currentnotice",
+      "src_lib_maria_reschedule_notice_retry_haspendingmariareschedulenotice",
+      "src_lib_maria_reschedule_notice_retry_meta",
+      "src_lib_maria_reschedule_notice_retry_metadata",
+      "src_lib_maria_reschedule_notice_retry_notice",
+      "src_lib_maria_reschedule_notice_retry_retryable",
+      "src_lib_maria_reschedule_notice_retry_retrymariareschedulenotice",
+      "src_lib_maria_reschedule_notice_retry_targets",
+      "src_lib_maria_reschedule_notice_retry_test",
+      "src_lib_maria_reschedule_notice_retry_test_m",
+      "src_lib_maria_reschedule_notice_retry_test_row",
+      "src_lib_maria_status_retry_journal",
+      "src_lib_maria_status_retry_journal_claimmariastatusretry",
+      "src_lib_maria_status_retry_journal_finishmariastatusretry",
+      "src_lib_maria_status_retry_journal_getmariastatusretrygate",
+      "src_lib_maria_status_retry_journal_recordmariastatusretryaudit",
+      "tests_maria_production_booking_lifecycle_postgres_integration_test",
+      "tests_maria_production_booking_lifecycle_postgres_integration_test_compilesql",
+      "tests_maria_production_booking_lifecycle_postgres_integration_test_docker",
+      "tests_maria_production_booking_lifecycle_postgres_integration_test_makeisolatedretrybooking",
+      "tests_maria_production_booking_lifecycle_postgres_integration_test_ownersmsmock",
+      "tests_maria_production_booking_lifecycle_postgres_integration_test_query",
+      "tests_maria_production_booking_lifecycle_postgres_integration_test_runtime",
+      "tests_maria_production_booking_lifecycle_postgres_integration_test_withparallelsql"
+    ],
+    "2": [
       "src_app_api_dashboard_calendar_move_route",
       "src_app_api_dashboard_calendar_move_route_dynamic",
       "src_app_api_dashboard_calendar_move_route_post",
@@ -259,125 +392,6 @@
       "tests_public_booking_availability_test",
       "tests_public_booking_availability_test_hours",
       "tests_public_booking_availability_test_service"
-    ],
-    "2": [
-      "src_app_dashboard_bokningar_id_page",
-      "src_app_dashboard_bokningar_id_page_bookingdetailpageprops",
-      "src_app_dashboard_bokningar_id_page_bookingstatuslabels",
-      "src_app_dashboard_bokningar_id_page_bookingstatusoptions",
-      "src_app_dashboard_bokningar_id_page_customerstatuslabels",
-      "src_app_dashboard_bokningar_id_page_dynamic",
-      "src_app_dashboard_bokningar_id_page_errorkey",
-      "src_app_dashboard_bokningar_id_page_errormessages",
-      "src_app_dashboard_bokningar_id_page_eventtypelabels",
-      "src_app_dashboard_bokningar_id_page_getformtext",
-      "src_app_dashboard_bokningar_id_page_locale",
-      "src_app_dashboard_bokningar_id_page_parsedbookingnotes",
-      "src_app_dashboard_bokningar_id_page_redirectwitherror",
-      "src_app_dashboard_bokningar_id_page_requirebookingmanager",
-      "src_app_dashboard_bokningar_id_page_reschedulebookingaction",
-      "src_app_dashboard_bokningar_id_page_resendmariareschedulenoticeaction",
-      "src_app_dashboard_bokningar_id_page_resendmariastatusemailaction",
-      "src_app_dashboard_bokningar_id_page_structuredlabels",
-      "src_app_dashboard_bokningar_id_page_updatebookingstatusaction",
-      "src_app_dashboard_bokningar_id_page_withlang",
-      "src_features_email_booking_change_email",
-      "src_features_email_booking_change_email_bookingchangeemailinput",
-      "src_features_email_booking_change_email_escapehtml",
-      "src_features_email_booking_change_email_formattime",
-      "src_features_email_booking_change_email_parsesender",
-      "src_features_email_booking_change_email_send",
-      "src_features_email_booking_change_email_sendbookingchangeemails",
-      "src_features_email_booking_change_email_test",
-      "src_features_email_booking_reschedule_email",
-      "src_features_email_booking_reschedule_email_brevoresponse",
-      "src_features_email_booking_reschedule_email_escapehtml",
-      "src_features_email_booking_reschedule_email_formatbookingdate",
-      "src_features_email_booking_reschedule_email_parsesender",
-      "src_features_email_booking_reschedule_email_sendbookingrescheduleemail",
-      "src_features_email_booking_reschedule_email_sendbookingrescheduleemailinput",
-      "src_features_email_booking_reschedule_email_test",
-      "src_features_email_booking_reschedule_email_test_booking",
-      "src_features_email_booking_reschedule_email_test_guards",
-      "src_features_email_booking_verification_email",
-      "src_features_email_booking_verification_email_bookingverificationemailinput",
-      "src_features_email_booking_verification_email_brevoresponse",
-      "src_features_email_booking_verification_email_escapehtml",
-      "src_features_email_booking_verification_email_parsesender",
-      "src_features_email_booking_verification_email_resolvebookingreplyto",
-      "src_features_email_booking_verification_email_resolvebookingsender",
-      "src_features_email_booking_verification_email_sendbookingverificationemail",
-      "src_features_email_booking_verification_email_test",
-      "src_features_email_booking_verification_email_test_emailpayload",
-      "src_features_email_booking_verification_email_test_fixture",
-      "src_features_email_maria_arabic_booking_emails_test",
-      "src_features_email_maria_deposit_email_sendmariabookingstatusemail",
-      "src_features_email_maria_email_logo_flow_test",
-      "src_features_email_maria_email_logo_flow_test_base",
-      "src_features_email_maria_preview_email_credential_isolation_test",
-      "src_features_email_maria_preview_email_credential_isolation_test_qa",
-      "src_features_email_maria_preview_email_credential_isolation_test_senders",
-      "src_lib_dashboard_booking_status",
-      "src_lib_dashboard_booking_status_allowedbookingstatuses",
-      "src_lib_dashboard_booking_status_connectionstring",
-      "src_lib_dashboard_booking_status_dashboardbookingstatus",
-      "src_lib_dashboard_booking_status_dashboardbookingstatusupdateresult",
-      "src_lib_dashboard_booking_status_getsqlclient",
-      "src_lib_dashboard_booking_status_isdashboardbookingstatus",
-      "src_lib_dashboard_booking_status_updatedashboardbookingstatus",
-      "src_lib_email_runtime_config",
-      "src_lib_email_runtime_config_emailrecipient",
-      "src_lib_email_runtime_config_isvalidemail",
-      "src_lib_email_runtime_config_resolvebrevoapikey",
-      "src_lib_email_runtime_config_resolveemailrecipient",
-      "src_lib_email_runtime_config_resolvepreviewemailrecipient",
-      "src_lib_email_runtime_config_test",
-      "src_lib_email_runtime_config_trimmed",
-      "src_lib_maria_booking_notification_lock",
-      "src_lib_maria_booking_notification_lock_withmariabookingnotificationlock",
-      "src_lib_maria_customer_reschedule",
-      "src_lib_maria_customer_reschedule_abort_test",
-      "src_lib_maria_customer_reschedule_abort_test_fixture",
-      "src_lib_maria_customer_reschedule_mariachangeinput",
-      "src_lib_maria_customer_reschedule_reschedulemariacustomerbooking",
-      "src_lib_maria_email_logo",
-      "src_lib_maria_email_logo_mariaemaillogohtml",
-      "src_lib_maria_email_logo_test",
-      "src_lib_maria_preview_customer_safety",
-      "src_lib_maria_preview_customer_safety_getmariabookingportalbase",
-      "src_lib_maria_preview_customer_safety_getmariaexistingbookingportalbase",
-      "src_lib_maria_preview_customer_safety_getmariapreviewportalbase",
-      "src_lib_maria_preview_customer_safety_ismariabookingrecipientallowed",
-      "src_lib_maria_preview_customer_safety_ismariaexistingbookingrecipientallowed",
-      "src_lib_maria_preview_customer_safety_ismariapreviewtestrecipient",
-      "src_lib_maria_preview_customer_safety_mariapreviewstatuschangepreflight",
-      "src_lib_maria_preview_customer_safety_test",
-      "src_lib_maria_production_activation_policy_ismariaproductionexistingbookinglifecycleauthorized",
-      "src_lib_maria_reschedule_notice_retry",
-      "src_lib_maria_reschedule_notice_retry_currentnotice",
-      "src_lib_maria_reschedule_notice_retry_haspendingmariareschedulenotice",
-      "src_lib_maria_reschedule_notice_retry_meta",
-      "src_lib_maria_reschedule_notice_retry_metadata",
-      "src_lib_maria_reschedule_notice_retry_notice",
-      "src_lib_maria_reschedule_notice_retry_retryable",
-      "src_lib_maria_reschedule_notice_retry_retrymariareschedulenotice",
-      "src_lib_maria_reschedule_notice_retry_targets",
-      "src_lib_maria_reschedule_notice_retry_test",
-      "src_lib_maria_reschedule_notice_retry_test_m",
-      "src_lib_maria_reschedule_notice_retry_test_row",
-      "src_lib_maria_status_retry_journal",
-      "src_lib_maria_status_retry_journal_claimmariastatusretry",
-      "src_lib_maria_status_retry_journal_finishmariastatusretry",
-      "src_lib_maria_status_retry_journal_getmariastatusretrygate",
-      "src_lib_maria_status_retry_journal_recordmariastatusretryaudit",
-      "tests_maria_production_booking_lifecycle_postgres_integration_test",
-      "tests_maria_production_booking_lifecycle_postgres_integration_test_compilesql",
-      "tests_maria_production_booking_lifecycle_postgres_integration_test_docker",
-      "tests_maria_production_booking_lifecycle_postgres_integration_test_makeisolatedretrybooking",
-      "tests_maria_production_booking_lifecycle_postgres_integration_test_ownersmsmock",
-      "tests_maria_production_booking_lifecycle_postgres_integration_test_query",
-      "tests_maria_production_booking_lifecycle_postgres_integration_test_runtime",
-      "tests_maria_production_booking_lifecycle_postgres_integration_test_withparallelsql"
     ],
     "3": [
       "src_app_dashboard_restaurang_actions",
@@ -721,8 +735,6 @@
       "src_app_api_makeup_by_maria_swish_qr_id_route_test_params",
       "src_app_api_makeup_by_maria_swish_qr_id_route_test_request",
       "src_app_api_makeup_by_maria_swish_qr_id_route_unavailable",
-      "src_app_dashboard_bokningar_id_page_bookingdetailpage",
-      "src_app_dashboard_bokningar_id_page_parsebookingnotes",
       "src_app_dashboard_maria_payment_actions",
       "src_app_dashboard_maria_payment_actions_recordmariaswishpaymentaction",
       "src_app_dashboard_maria_payment_actions_safetarget",
@@ -775,7 +787,7 @@
       "src_lib_maria_manual_swish_readmariamanualswishstatuses",
       "src_lib_maria_manual_swish_requiremariamanager",
       "src_lib_maria_manual_swish_setmariamanualswishstatus",
-      "src_lib_maria_production_activation_policy_ismariaproductionswishauthorized",
+      "src_lib_maria_preview_customer_safety_ismariapreviewtestrecipient",
       "src_lib_maria_swish_qr_eligibility_readmariaswishqreligibility",
       "src_lib_workspace_module_access_hasdashboardmoduleaccess",
       "tests_maria_manager_saves_postgres_integration_test",
@@ -1751,6 +1763,68 @@
       "src_lib_workspace_service_job_policy_workspaceservicejobstatus"
     ],
     "20": [
+      "scripts_supervisor_failure_memory",
+      "scripts_supervisor_failure_memory_acceptance",
+      "scripts_supervisor_failure_memory_base",
+      "scripts_supervisor_failure_memory_base_fields",
+      "scripts_supervisor_failure_memory_canonical",
+      "scripts_supervisor_failure_memory_checkedcurrent",
+      "scripts_supervisor_failure_memory_cmp",
+      "scripts_supervisor_failure_memory_condition",
+      "scripts_supervisor_failure_memory_decideretryrecovery",
+      "scripts_supervisor_failure_memory_fail",
+      "scripts_supervisor_failure_memory_finaljob",
+      "scripts_supervisor_failure_memory_fingerprintevidence",
+      "scripts_supervisor_failure_memory_fingerprintstrategy",
+      "scripts_supervisor_failure_memory_hash",
+      "scripts_supervisor_failure_memory_hex",
+      "scripts_supervisor_failure_memory_identifier",
+      "scripts_supervisor_failure_memory_integer",
+      "scripts_supervisor_failure_memory_intent_states",
+      "scripts_supervisor_failure_memory_intentbase",
+      "scripts_supervisor_failure_memory_intentbinding",
+      "scripts_supervisor_failure_memory_isrecord",
+      "scripts_supervisor_failure_memory_keys",
+      "scripts_supervisor_failure_memory_makerecord",
+      "scripts_supervisor_failure_memory_materialintentid",
+      "scripts_supervisor_failure_memory_member",
+      "scripts_supervisor_failure_memory_memorymarker",
+      "scripts_supervisor_failure_memory_mergeobservations",
+      "scripts_supervisor_failure_memory_newest",
+      "scripts_supervisor_failure_memory_normalizeevidence",
+      "scripts_supervisor_failure_memory_observation",
+      "scripts_supervisor_failure_memory_observationid",
+      "scripts_supervisor_failure_memory_outcomes",
+      "scripts_supervisor_failure_memory_path",
+      "scripts_supervisor_failure_memory_prepareretryintent",
+      "scripts_supervisor_failure_memory_readtrustedmemories",
+      "scripts_supervisor_failure_memory_recordid",
+      "scripts_supervisor_failure_memory_recovery",
+      "scripts_supervisor_failure_memory_recoveryevidence",
+      "scripts_supervisor_failure_memory_reentries",
+      "scripts_supervisor_failure_memory_releasepreparedretryintent",
+      "scripts_supervisor_failure_memory_replacement",
+      "scripts_supervisor_failure_memory_repository",
+      "scripts_supervisor_failure_memory_retrysource",
+      "scripts_supervisor_failure_memory_retrytarget",
+      "scripts_supervisor_failure_memory_scope",
+      "scripts_supervisor_failure_memory_serializevalidatedmemory",
+      "scripts_supervisor_failure_memory_snapshot",
+      "scripts_supervisor_failure_memory_source",
+      "scripts_supervisor_failure_memory_stops",
+      "scripts_supervisor_failure_memory_strategies",
+      "scripts_supervisor_failure_memory_strategy",
+      "scripts_supervisor_failure_memory_taskid",
+      "scripts_supervisor_failure_memory_timestamp",
+      "scripts_supervisor_failure_memory_timestampfloorsecond",
+      "scripts_supervisor_failure_memory_transitionretryintent",
+      "scripts_supervisor_failure_memory_uncertainty",
+      "scripts_supervisor_failure_memory_validateintent",
+      "scripts_supervisor_failure_memory_validateintents",
+      "scripts_supervisor_failure_memory_validatememory",
+      "scripts_supervisor_failure_memory_validaterecord"
+    ],
+    "21": [
       "src_app_dashboard_installningar_workspace_market_fields",
       "src_app_dashboard_installningar_workspace_market_fields_workspacemarketfields",
       "src_app_dashboard_installningar_workspace_market_fields_workspacemarketfieldsprops",
@@ -1812,7 +1886,7 @@
       "tests_booking_reminder_workspace_join_test_mocks",
       "tests_booking_reminder_workspace_join_test_state"
     ],
-    "21": [
+    "22": [
       "node_child_process",
       "scripts_supervisor_ci_autofix_strategy_memory",
       "scripts_supervisor_ci_autofix_strategy_memory_activeciautofixstarts",
@@ -1873,7 +1947,7 @@
       "tests_supervisor_ci_autofix_strategy_history_test_workflowjob",
       "tests_supervisor_ci_autofix_strategy_history_test_workflowstep"
     ],
-    "22": [
+    "23": [
       "scripts_supervisor_review_repair_strategy_memory",
       "scripts_supervisor_review_repair_strategy_memory_activereviewrepairstarts",
       "scripts_supervisor_review_repair_strategy_memory_canonical",
@@ -1932,7 +2006,7 @@
       "tests_supervisor_review_repair_strategy_history_test_trustedcomment",
       "tests_supervisor_review_repair_strategy_history_test_workflowstep"
     ],
-    "23": [
+    "24": [
       "src_app_api_public_booking_slug_staff_route",
       "src_app_api_public_booking_slug_staff_route_dynamic",
       "src_app_api_public_booking_slug_staff_route_get",
@@ -1991,7 +2065,7 @@
       "tests_company_directory_full_revalidation_inactive_scb_test_sqlcall",
       "tests_company_directory_full_revalidation_inactive_scb_test_sqlcalls"
     ],
-    "24": [
+    "25": [
       "src_app_areas_page",
       "src_app_areas_page_bluectatext",
       "src_app_areas_page_metadata",
@@ -2050,7 +2124,7 @@
       "tests_primeview_seo_test",
       "tests_primeview_service_areas_test"
     ],
-    "25": [
+    "26": [
       "src_features_matching_directory_guest_directoryguestleadmatch",
       "src_features_matching_marketplace_auto_queue",
       "src_features_matching_marketplace_auto_queue_boundedlimit",
@@ -2109,65 +2183,62 @@
       "tests_marketplace_rematch_worker_test_querytext",
       "tests_marketplace_rematch_worker_test_sqlresponses"
     ],
-    "26": [
-      "scripts_supervisor_failure_memory",
-      "scripts_supervisor_failure_memory_acceptance",
-      "scripts_supervisor_failure_memory_base",
-      "scripts_supervisor_failure_memory_base_fields",
-      "scripts_supervisor_failure_memory_canonical",
-      "scripts_supervisor_failure_memory_cmp",
-      "scripts_supervisor_failure_memory_condition",
-      "scripts_supervisor_failure_memory_fail",
-      "scripts_supervisor_failure_memory_finaljob",
-      "scripts_supervisor_failure_memory_fingerprintevidence",
-      "scripts_supervisor_failure_memory_fingerprintstrategy",
-      "scripts_supervisor_failure_memory_hash",
-      "scripts_supervisor_failure_memory_hex",
-      "scripts_supervisor_failure_memory_identifier",
-      "scripts_supervisor_failure_memory_integer",
-      "scripts_supervisor_failure_memory_intent_states",
-      "scripts_supervisor_failure_memory_intentbase",
-      "scripts_supervisor_failure_memory_intentbinding",
-      "scripts_supervisor_failure_memory_isrecord",
-      "scripts_supervisor_failure_memory_keys",
-      "scripts_supervisor_failure_memory_makerecord",
-      "scripts_supervisor_failure_memory_materialintentid",
-      "scripts_supervisor_failure_memory_member",
-      "scripts_supervisor_failure_memory_memorymarker",
-      "scripts_supervisor_failure_memory_mergeobservations",
-      "scripts_supervisor_failure_memory_newest",
-      "scripts_supervisor_failure_memory_normalizeevidence",
-      "scripts_supervisor_failure_memory_observation",
-      "scripts_supervisor_failure_memory_observationid",
-      "scripts_supervisor_failure_memory_outcomes",
-      "scripts_supervisor_failure_memory_path",
-      "scripts_supervisor_failure_memory_prepareretryintent",
-      "scripts_supervisor_failure_memory_readtrustedmemories",
-      "scripts_supervisor_failure_memory_recordid",
-      "scripts_supervisor_failure_memory_recovery",
-      "scripts_supervisor_failure_memory_recoveryevidence",
-      "scripts_supervisor_failure_memory_reentries",
-      "scripts_supervisor_failure_memory_repository",
-      "scripts_supervisor_failure_memory_retrysource",
-      "scripts_supervisor_failure_memory_retrytarget",
-      "scripts_supervisor_failure_memory_scope",
-      "scripts_supervisor_failure_memory_serializevalidatedmemory",
-      "scripts_supervisor_failure_memory_snapshot",
-      "scripts_supervisor_failure_memory_source",
-      "scripts_supervisor_failure_memory_stops",
-      "scripts_supervisor_failure_memory_strategies",
-      "scripts_supervisor_failure_memory_strategy",
-      "scripts_supervisor_failure_memory_taskid",
-      "scripts_supervisor_failure_memory_timestamp",
-      "scripts_supervisor_failure_memory_timestampfloorsecond",
-      "scripts_supervisor_failure_memory_uncertainty",
-      "scripts_supervisor_failure_memory_validateintent",
-      "scripts_supervisor_failure_memory_validateintents",
-      "scripts_supervisor_failure_memory_validatememory",
-      "scripts_supervisor_failure_memory_validaterecord",
-      "tests_supervisor_failure_memory_test_readall"
-    ],
     "27": [
+      "scripts_supervisor_failure_memory_memoryidentity",
+      "scripts_supervisor_failure_memory_serializememory",
+      "scripts_supervisor_failure_memory_upgradememory",
+      "scripts_supervisor_final_gate_live",
+      "scripts_supervisor_final_gate_live_coderabbitstillclean",
+      "scripts_supervisor_final_gate_live_comments",
+      "scripts_supervisor_final_gate_live_ensurev2",
+      "scripts_supervisor_final_gate_live_failbeforepost",
+      "scripts_supervisor_final_gate_live_fetchjob",
+      "scripts_supervisor_final_gate_live_fetchprhead",
+      "scripts_supervisor_final_gate_live_fetchrecovery",
+      "scripts_supervisor_final_gate_live_fetchrecoveryfortarget",
+      "scripts_supervisor_final_gate_live_fetchrun",
+      "scripts_supervisor_final_gate_live_fetchsource",
+      "scripts_supervisor_final_gate_live_gh",
+      "scripts_supervisor_final_gate_live_ghjson",
+      "scripts_supervisor_final_gate_live_historicalrun",
+      "scripts_supervisor_final_gate_live_includedresponse",
+      "scripts_supervisor_final_gate_live_isonow",
+      "scripts_supervisor_final_gate_live_jobfromrun",
+      "scripts_supervisor_final_gate_live_main",
+      "scripts_supervisor_final_gate_live_markuncertain",
+      "scripts_supervisor_final_gate_live_memoryinput",
+      "scripts_supervisor_final_gate_live_pages",
+      "scripts_supervisor_final_gate_live_persist",
+      "scripts_supervisor_final_gate_live_postrerun",
+      "scripts_supervisor_final_gate_live_recoveracceptedintents",
+      "scripts_supervisor_final_gate_live_runlivefinalgate",
+      "scripts_supervisor_final_gate_live_samesource",
+      "scripts_supervisor_final_gate_live_validatedsource",
+      "scripts_supervisor_final_gate_live_verifyidentity",
+      "scripts_supervisor_final_gate_live_verifypreparedcomment",
+      "scripts_supervisor_final_gate_memory",
+      "scripts_supervisor_final_gate_memory_acceptfinalgateretry",
+      "scripts_supervisor_final_gate_memory_cleancoderabbitcomment",
+      "scripts_supervisor_final_gate_memory_cleancodexcomment",
+      "scripts_supervisor_final_gate_memory_decidefinalgateretry",
+      "scripts_supervisor_final_gate_memory_ensurefinalgatememory",
+      "scripts_supervisor_final_gate_memory_finalgatememoryidentity",
+      "scripts_supervisor_final_gate_memory_listfinalgateretryintents",
+      "scripts_supervisor_final_gate_memory_main",
+      "scripts_supervisor_final_gate_memory_markfinalgateuncertain",
+      "scripts_supervisor_final_gate_memory_materialtext",
+      "scripts_supervisor_final_gate_memory_normalizefinalgateevidence",
+      "scripts_supervisor_final_gate_memory_persistence",
+      "scripts_supervisor_final_gate_memory_providerunavailable",
+      "scripts_supervisor_final_gate_memory_readmemory",
+      "scripts_supervisor_final_gate_memory_recoveracceptedfinalgateintent",
+      "scripts_supervisor_final_gate_memory_releasefinalgatepreparedintent",
+      "scripts_supervisor_final_gate_memory_retrysource",
+      "scripts_supervisor_final_gate_memory_sha256",
+      "scripts_supervisor_final_gate_memory_strategy",
+      "tests_supervisor_failure_memory_test_v2"
+    ],
+    "28": [
       "src_lib_company_directory_geocoding",
       "src_lib_company_directory_geocoding_addresscomponents",
       "src_lib_company_directory_geocoding_addressdetaildiagnostic",
@@ -2222,7 +2293,7 @@
       "src_lib_company_directory_geocoding_swerefpoint",
       "src_lib_company_directory_geocoding_test"
     ],
-    "28": [
+    "29": [
       "src_app_dashboard_installningar_actions",
       "src_app_dashboard_installningar_actions_getformtext",
       "src_app_dashboard_installningar_actions_isemaillike",
@@ -2276,7 +2347,7 @@
       "src_lib_workspace_settings_db_updatedashboardworkspacesettings",
       "src_lib_workspace_settings_db_updatedashboardworkspacesettingsinput"
     ],
-    "29": [
+    "30": [
       "src_lib_company_directory_authority_cache",
       "src_lib_company_directory_authority_cache_invalidatecompanydirectoryauthoritycachesbesteffort",
       "src_lib_company_directory_engine_invalidatepersistedpublicprojectionbesteffort",
@@ -2330,7 +2401,7 @@
       "tests_company_directory_routing_miss_cache_test_memoryentry",
       "tests_company_directory_routing_miss_cache_test_mocks"
     ],
-    "30": [
+    "31": [
       "src_app_foretag_listad_page",
       "src_app_foretag_listad_page_dynamic",
       "src_app_foretag_listad_page_listeddirectorysearchpage",
@@ -2383,7 +2454,7 @@
       "tests_public_directory_nearby_privacy_test",
       "tests_public_directory_nearby_privacy_test_mocks"
     ],
-    "31": [
+    "32": [
       "src_lib_business_profile_policy",
       "src_lib_business_profile_policy_businessprofileconversionmode",
       "src_lib_business_profile_policy_businessprofiledirectoryservicesource",
@@ -2436,7 +2507,7 @@
       "tests_business_profile_public_test_mocks",
       "tests_business_profile_public_test_publicbusiness"
     ],
-    "32": [
+    "33": [
       "src_app_admin_foretag_directory_actions",
       "src_app_admin_foretag_directory_actions_directory_status_filters",
       "src_app_admin_foretag_directory_actions_formtext",
@@ -2487,7 +2558,58 @@
       "tests_company_directory_publication_scb_reuse_test_scbworkplace",
       "tests_company_directory_publication_scb_reuse_test_stalerefreshsql"
     ],
-    "33": [
+    "34": [
+      "src_app_admin_saas_page",
+      "src_app_admin_saas_page_adminsaaspage",
+      "src_app_admin_saas_page_metriccard",
+      "src_app_admin_saas_page_workspacewarnings",
+      "src_app_admin_support_sessionid_actions",
+      "src_app_admin_support_sessionid_actions_updateworkspacecontactaction",
+      "src_app_admin_support_sessionid_contact_edit_form",
+      "src_app_admin_support_sessionid_contact_edit_form_contacteditform",
+      "src_app_admin_support_sessionid_page",
+      "src_app_admin_support_sessionid_page_adminsupportpage",
+      "src_app_admin_workspaces_actions",
+      "src_app_admin_workspaces_actions_downgradesupportsessionaction",
+      "src_app_admin_workspaces_actions_elevatesupportsessionaction",
+      "src_app_admin_workspaces_actions_endsupportsessionaction",
+      "src_app_admin_workspaces_actions_startsupportsessionaction",
+      "src_app_admin_workspaces_page",
+      "src_app_admin_workspaces_page_adminworkspacespage",
+      "src_app_admin_workspaces_page_healthbadges",
+      "src_app_api_admin_marketplace_guest_invite_test_route",
+      "src_app_api_admin_marketplace_guest_invite_test_route_post",
+      "src_app_api_admin_marketplace_guest_invite_test_route_redirecttotestresult",
+      "src_app_api_admin_marketplace_guest_invite_test_route_sameorigin",
+      "src_app_api_platform_admin_workspace_features_route",
+      "src_app_api_platform_admin_workspace_features_route_allowedmodes",
+      "src_app_api_platform_admin_workspace_features_route_post",
+      "src_app_api_platform_admin_workspace_features_route_redirecttoworkspace",
+      "src_lib_admin_saas_dashboard",
+      "src_lib_admin_saas_dashboard_getadminsaasdashboard",
+      "src_lib_admin_workspace_directory",
+      "src_lib_admin_workspace_directory_adminworkspacedirectoryfilters",
+      "src_lib_admin_workspace_directory_listadminworkspacedirectory",
+      "src_lib_admin_workspace_directory_safetext",
+      "src_lib_admin_workspace_mutations",
+      "src_lib_admin_workspace_mutations_cleanoptional",
+      "src_lib_admin_workspace_mutations_updateworkspacecontactineditsession",
+      "src_lib_platform_admin",
+      "src_lib_platform_admin_downgradesupportsession",
+      "src_lib_platform_admin_elevatesupportsession",
+      "src_lib_platform_admin_endsupportsession",
+      "src_lib_platform_admin_getplatformadmin",
+      "src_lib_platform_admin_getsupportsession",
+      "src_lib_platform_admin_listactivesupportsessions",
+      "src_lib_platform_admin_listadminauditlogs",
+      "src_lib_platform_admin_listadminworkspaces",
+      "src_lib_platform_admin_startreadonlysupportsession",
+      "tests_marketplace_guest_test_invite_route_test",
+      "tests_marketplace_guest_test_invite_route_test_mocks",
+      "tests_marketplace_guest_test_invite_route_test_testrequest",
+      "tests_marketplace_guest_test_invite_route_test_teststatus"
+    ],
+    "35": [
       "node_crypto",
       "src_app_offert_jamfor_token_actions",
       "src_app_offert_jamfor_token_actions_localefrom",
@@ -2537,7 +2659,7 @@
       "tests_marketplace_customer_comparison_token_persistence_test_queryvalues",
       "tests_marketplace_customer_comparison_token_persistence_test_sqlresponses"
     ],
-    "34": [
+    "36": [
       "src_app_admin_marketplace_page",
       "src_app_admin_marketplace_page_dynamic",
       "src_app_admin_marketplace_page_invitemessage",
@@ -2587,7 +2709,7 @@
       "tests_marketplace_invitation_state_test_mocks",
       "tests_marketplace_invitation_state_test_querytext"
     ],
-    "35": [
+    "37": [
       "src_app_dashboard_omdomen_page",
       "src_app_dashboard_omdomen_page_deletereviewaction",
       "src_app_dashboard_omdomen_page_dynamic",
@@ -2637,7 +2759,7 @@
       "tests_website_review_presentation_test_source",
       "tests_website_review_presentation_test_sqlmock"
     ],
-    "36": [
+    "38": [
       "src_lib_bolagsverket_api_policy_requirebolagsverkethttpsurl",
       "src_lib_company_directory_sole_trader_owner",
       "src_lib_company_directory_sole_trader_owner_acceptance2_person_identity_fingerprints",
@@ -2687,7 +2809,7 @@
       "src_lib_company_directory_sole_trader_owner_transient_sole_trader_source_error_types",
       "src_lib_company_directory_sole_trader_owner_verifyofficialsoletrader"
     ],
-    "37": [
+    "39": [
       "tests_supervisor_worker_handoff_test",
       "tests_supervisor_worker_handoff_test_basecontext",
       "tests_supervisor_worker_handoff_test_ciplan",
@@ -2737,56 +2859,7 @@
       "tests_supervisor_worker_handoff_test_workerpr",
       "tests_supervisor_worker_handoff_test_workflowrunstep"
     ],
-    "38": [
-      "src_app_admin_foretag_claims_sole_trader_page",
-      "src_app_admin_foretag_claims_sole_trader_page_date",
-      "src_app_admin_foretag_claims_sole_trader_page_dynamic",
-      "src_app_admin_foretag_claims_sole_trader_page_soletraderclaimspage",
-      "src_app_admin_saas_page",
-      "src_app_admin_saas_page_adminsaaspage",
-      "src_app_admin_saas_page_metriccard",
-      "src_app_admin_saas_page_workspacewarnings",
-      "src_app_admin_support_sessionid_actions",
-      "src_app_admin_support_sessionid_actions_updateworkspacecontactaction",
-      "src_app_admin_support_sessionid_contact_edit_form",
-      "src_app_admin_support_sessionid_contact_edit_form_contacteditform",
-      "src_app_admin_support_sessionid_page",
-      "src_app_admin_support_sessionid_page_adminsupportpage",
-      "src_app_admin_workspaces_actions",
-      "src_app_admin_workspaces_actions_downgradesupportsessionaction",
-      "src_app_admin_workspaces_actions_elevatesupportsessionaction",
-      "src_app_admin_workspaces_actions_endsupportsessionaction",
-      "src_app_admin_workspaces_actions_startsupportsessionaction",
-      "src_app_admin_workspaces_page",
-      "src_app_admin_workspaces_page_adminworkspacespage",
-      "src_app_admin_workspaces_page_healthbadges",
-      "src_app_api_platform_admin_workspace_features_route",
-      "src_app_api_platform_admin_workspace_features_route_allowedmodes",
-      "src_app_api_platform_admin_workspace_features_route_post",
-      "src_app_api_platform_admin_workspace_features_route_redirecttoworkspace",
-      "src_lib_admin_saas_dashboard",
-      "src_lib_admin_saas_dashboard_getadminsaasdashboard",
-      "src_lib_admin_workspace_directory",
-      "src_lib_admin_workspace_directory_adminworkspacedirectoryfilters",
-      "src_lib_admin_workspace_directory_listadminworkspacedirectory",
-      "src_lib_admin_workspace_directory_safetext",
-      "src_lib_admin_workspace_mutations",
-      "src_lib_admin_workspace_mutations_cleanoptional",
-      "src_lib_admin_workspace_mutations_updateworkspacecontactineditsession",
-      "src_lib_company_directory_sole_trader_admin",
-      "src_lib_company_directory_sole_trader_admin_listpendingsoletraderdirectoryclaims",
-      "src_lib_platform_admin",
-      "src_lib_platform_admin_downgradesupportsession",
-      "src_lib_platform_admin_elevatesupportsession",
-      "src_lib_platform_admin_endsupportsession",
-      "src_lib_platform_admin_getplatformadmin",
-      "src_lib_platform_admin_getsupportsession",
-      "src_lib_platform_admin_listactivesupportsessions",
-      "src_lib_platform_admin_listadminauditlogs",
-      "src_lib_platform_admin_listadminworkspaces",
-      "src_lib_platform_admin_startreadonlysupportsession"
-    ],
-    "39": [
+    "40": [
       "scripts_supervisor_worker_handoff",
       "scripts_supervisor_worker_handoff_active_reservation_states",
       "scripts_supervisor_worker_handoff_active_task_states",
@@ -2833,7 +2906,7 @@
       "scripts_supervisor_worker_handoff_workerpridentity",
       "scripts_supervisor_worker_handoff_writable_task_states"
     ],
-    "40": [
+    "41": [
       "src_components_layout_app_shell",
       "src_components_layout_app_shell_appshell",
       "src_components_layout_footer",
@@ -2880,7 +2953,7 @@
       "tests_mobile_pwa_auth_language_test_navigationstate",
       "tests_mobile_pwa_auth_language_test_source"
     ],
-    "41": [
+    "42": [
       "tests_company_directory_marketplace_claim_authority_race_integration_test",
       "tests_company_directory_marketplace_claim_authority_race_integration_test_docker",
       "tests_company_directory_marketplace_claim_authority_race_integration_test_mocks",
@@ -2927,7 +3000,7 @@
       "tests_workspace_sms_quota_postgres_integration_test_reserve",
       "tests_workspace_sms_quota_postgres_integration_test_setup"
     ],
-    "42": [
+    "43": [
       "src_app_dashboard_salon_page",
       "src_app_dashboard_salon_page_metadata",
       "src_app_dashboard_salon_page_salondashboardpage",
@@ -2973,7 +3046,7 @@
       "tests_salon_demo_contact_links_test",
       "tests_salon_demo_contact_links_test_renderstoredcontactlinks"
     ],
-    "43": [
+    "44": [
       "src_app_hitta_service_location_page",
       "src_app_hitta_service_location_page_directoryservicelocationpage",
       "src_app_hitta_service_location_page_dynamic",
@@ -3019,7 +3092,7 @@
       "tests_marketplace_home_contract_test",
       "tests_marketplace_home_contract_test_source"
     ],
-    "44": [
+    "45": [
       "src_features_matching_policy",
       "src_features_matching_policy_buildworkspaceleadsuggestions",
       "src_features_matching_policy_georeason",
@@ -3065,7 +3138,53 @@
       "tests_workspace_feature_policy_test",
       "tests_workspace_feature_policy_test_now"
     ],
-    "45": [
+    "46": [
+      "src_lib_company_directory_category_confidence",
+      "src_lib_company_directory_category_confidence_array",
+      "src_lib_company_directory_category_confidence_assesscompanydirectorycategoryconfidence",
+      "src_lib_company_directory_category_confidence_categorieswithkeywords",
+      "src_lib_company_directory_category_confidence_categorykeywords",
+      "src_lib_company_directory_category_confidence_company_directory_category_confidence_policy_version",
+      "src_lib_company_directory_category_confidence_companydirectorycategoryconfidence",
+      "src_lib_company_directory_category_confidence_companydirectorycategoryconfidenceinput",
+      "src_lib_company_directory_category_confidence_companydirectorycategoryconfidencelevel",
+      "src_lib_company_directory_category_confidence_fold",
+      "src_lib_company_directory_category_confidence_hasboundedelectricianservicesequence",
+      "src_lib_company_directory_category_confidence_hascategorykeyword",
+      "src_lib_company_directory_category_confidence_hascleaningswedishsignal",
+      "src_lib_company_directory_category_confidence_haselectriciancompanynamecontext",
+      "src_lib_company_directory_category_confidence_haselectricianelectricalcontext",
+      "src_lib_company_directory_category_confidence_haselectricianfacilityservicecontext",
+      "src_lib_company_directory_category_confidence_haselectriciansalescontext",
+      "src_lib_company_directory_category_confidence_hasexactswedishtoken",
+      "src_lib_company_directory_category_confidence_hashairdresserhaircontext",
+      "src_lib_company_directory_category_confidence_hasswedishtokenfragment",
+      "src_lib_company_directory_category_confidence_hasswedishtokenprefix",
+      "src_lib_company_directory_category_confidence_hasswedishtokensequence",
+      "src_lib_company_directory_category_confidence_iselectriciansalestoken",
+      "src_lib_company_directory_category_confidence_levelfor",
+      "src_lib_company_directory_category_confidence_maleri_accented_token_fragments",
+      "src_lib_company_directory_category_confidence_maleri_unaccented_token_prefixes",
+      "src_lib_company_directory_category_confidence_object",
+      "src_lib_company_directory_category_confidence_registerednamefact",
+      "src_lib_company_directory_category_confidence_registerednamefacts",
+      "src_lib_company_directory_category_confidence_snifact",
+      "src_lib_company_directory_category_confidence_snifacts",
+      "src_lib_company_directory_category_confidence_stadning_accented_token_prefixes",
+      "src_lib_company_directory_category_confidence_swedishtokens",
+      "src_lib_company_directory_category_confidence_test",
+      "src_lib_company_directory_category_confidence_test_base",
+      "src_lib_company_directory_category_confidence_text",
+      "src_lib_company_directory_category_confidence_unknownrecord",
+      "tests_company_directory_category_confidence_electrician_regression_test",
+      "tests_company_directory_category_confidence_electrician_regression_test_assess",
+      "tests_company_directory_category_confidence_maleri_regression_test",
+      "tests_company_directory_category_confidence_production_variants_test",
+      "tests_company_directory_category_confidence_production_variants_test_assess",
+      "tests_company_directory_category_confidence_test",
+      "tests_company_directory_category_confidence_test_assess"
+    ],
+    "47": [
       "src_app_api_cron_company_directory_sync_route",
       "src_app_api_cron_company_directory_sync_route_authorizedschedulerrequest",
       "src_app_api_cron_company_directory_sync_route_automaticqueueerrorsummary",
@@ -3110,7 +3229,7 @@
       "tests_company_directory_pilot_guard_test",
       "tests_company_directory_pilot_guard_test_source"
     ],
-    "46": [
+    "48": [
       "src_app_api_foretag_route",
       "src_app_api_foretag_route_post",
       "src_app_api_foretag_route_registrationerror",
@@ -3155,7 +3274,7 @@
       "src_lib_public_form_rate_limit_secret_resolvepublicformratelimitsecret",
       "tests_public_form_rate_limit_secret_test"
     ],
-    "47": [
+    "49": [
       "src_lib_company_directory_detail_cache",
       "src_lib_company_directory_detail_cache_anyrecord",
       "src_lib_company_directory_detail_cache_cacheddetail",
@@ -3200,7 +3319,7 @@
       "tests_company_directory_full_revalidation_org_not_found_backoff_test_sqlresponder",
       "tests_company_directory_full_revalidation_org_not_found_backoff_test_transport"
     ],
-    "48": [
+    "50": [
       "src_app_dashboard_installningar_workspace_billing_card",
       "src_app_dashboard_installningar_workspace_billing_card_statuslabels",
       "src_app_dashboard_installningar_workspace_billing_card_workspacebillingcardprops",
@@ -3244,7 +3363,7 @@
       "tests_marketing_features_pricing_contract_test",
       "tests_marketing_features_pricing_contract_test_source"
     ],
-    "49": [
+    "51": [
       "src_app_dashboard_maria_kalender_maria_calendar_confirm_button",
       "src_app_dashboard_maria_kalender_maria_calendar_confirm_button_behavior_test",
       "src_app_dashboard_maria_kalender_maria_calendar_confirm_button_behavior_test_buttonprops",
@@ -3288,7 +3407,7 @@
       "tests_readability_contrast_hardening_test",
       "tests_readability_contrast_hardening_test_source"
     ],
-    "50": [
+    "52": [
       "src_components_company_directory_public_directory_results",
       "src_components_company_directory_public_directory_results_marketplacelinks",
       "src_components_company_directory_public_directory_results_pagehref",
@@ -3332,51 +3451,7 @@
       "tests_marketplace_results_ui_contract_test_response",
       "tests_marketplace_results_ui_contract_test_source"
     ],
-    "51": [
-      "src_lib_company_directory_category_confidence",
-      "src_lib_company_directory_category_confidence_array",
-      "src_lib_company_directory_category_confidence_assesscompanydirectorycategoryconfidence",
-      "src_lib_company_directory_category_confidence_categorieswithkeywords",
-      "src_lib_company_directory_category_confidence_categorykeywords",
-      "src_lib_company_directory_category_confidence_companydirectorycategoryconfidence",
-      "src_lib_company_directory_category_confidence_companydirectorycategoryconfidenceinput",
-      "src_lib_company_directory_category_confidence_companydirectorycategoryconfidencelevel",
-      "src_lib_company_directory_category_confidence_fold",
-      "src_lib_company_directory_category_confidence_hasboundedelectricianservicesequence",
-      "src_lib_company_directory_category_confidence_hascategorykeyword",
-      "src_lib_company_directory_category_confidence_hascleaningswedishsignal",
-      "src_lib_company_directory_category_confidence_haselectriciancompanynamecontext",
-      "src_lib_company_directory_category_confidence_haselectricianelectricalcontext",
-      "src_lib_company_directory_category_confidence_haselectricianfacilityservicecontext",
-      "src_lib_company_directory_category_confidence_haselectriciansalescontext",
-      "src_lib_company_directory_category_confidence_hasexactswedishtoken",
-      "src_lib_company_directory_category_confidence_hashairdresserhaircontext",
-      "src_lib_company_directory_category_confidence_hasswedishtokenfragment",
-      "src_lib_company_directory_category_confidence_hasswedishtokenprefix",
-      "src_lib_company_directory_category_confidence_hasswedishtokensequence",
-      "src_lib_company_directory_category_confidence_iselectriciansalestoken",
-      "src_lib_company_directory_category_confidence_levelfor",
-      "src_lib_company_directory_category_confidence_maleri_accented_token_fragments",
-      "src_lib_company_directory_category_confidence_maleri_unaccented_token_prefixes",
-      "src_lib_company_directory_category_confidence_object",
-      "src_lib_company_directory_category_confidence_registerednamefact",
-      "src_lib_company_directory_category_confidence_registerednamefacts",
-      "src_lib_company_directory_category_confidence_snifact",
-      "src_lib_company_directory_category_confidence_snifacts",
-      "src_lib_company_directory_category_confidence_stadning_accented_token_prefixes",
-      "src_lib_company_directory_category_confidence_swedishtokens",
-      "src_lib_company_directory_category_confidence_test",
-      "src_lib_company_directory_category_confidence_test_base",
-      "src_lib_company_directory_category_confidence_text",
-      "src_lib_company_directory_category_confidence_unknownrecord",
-      "tests_company_directory_category_confidence_electrician_regression_test",
-      "tests_company_directory_category_confidence_electrician_regression_test_assess",
-      "tests_company_directory_category_confidence_production_variants_test",
-      "tests_company_directory_category_confidence_production_variants_test_assess",
-      "tests_company_directory_category_confidence_test",
-      "tests_company_directory_category_confidence_test_assess"
-    ],
-    "52": [
+    "53": [
       "src_lib_company_directory_contact_entitlement",
       "src_lib_company_directory_contact_entitlement_clean",
       "src_lib_company_directory_contact_entitlement_directorydirectcontact",
@@ -3420,7 +3495,7 @@
       "tests_company_directory_public_data_location_test_sqlforpublished",
       "tests_company_directory_sole_trader_privacy_contract_test"
     ],
-    "53": [
+    "54": [
       "scripts_supervisor_metrics",
       "scripts_supervisor_metrics_addstate",
       "scripts_supervisor_metrics_aggregatemetrics",
@@ -3463,7 +3538,7 @@
       "tests_supervisor_metrics_test_sevenattempts",
       "tests_supervisor_metrics_test_step"
     ],
-    "54": [
+    "55": [
       "src_app_admin_foretag_directory_search_preview_actions",
       "src_app_admin_foretag_directory_search_preview_actions_adminnearbycookieoptions",
       "src_app_admin_foretag_directory_search_preview_actions_geocodedirectoryproviderpointsaction",
@@ -3506,7 +3581,7 @@
       "tests_company_directory_admin_nearby_search_contract_test",
       "tests_company_directory_admin_nearby_search_contract_test_test_server_action"
     ],
-    "55": [
+    "56": [
       "src_lib_company_directory_detail_cache_takecompletebolagsverketorganizationrecord",
       "src_lib_company_directory_official_facts",
       "src_lib_company_directory_official_facts_advertisingblockedfromrecord",
@@ -3549,7 +3624,7 @@
       "tests_company_directory_official_facts_repair_cooldown_integration_test_seedprofile",
       "tests_company_directory_official_facts_repair_cooldown_integration_test_waitforpostgres"
     ],
-    "56": [
+    "57": [
       "any",
       "bufferedreader",
       "connection",
@@ -3591,7 +3666,7 @@
       "src_lib_company_directory_source_path",
       "zipextfile"
     ],
-    "57": [
+    "58": [
       "src_app_api_cron_company_directory_batch_pilot_route",
       "src_app_api_cron_company_directory_batch_pilot_route_dynamic",
       "src_app_api_cron_company_directory_batch_pilot_route_get",
@@ -3633,7 +3708,7 @@
       "tests_company_directory_discovery_not_found_backoff_test_mocks",
       "tests_company_directory_discovery_not_found_backoff_test_sqlcall"
     ],
-    "58": [
+    "59": [
       "src_app_api_dashboard_gallery_upload_route",
       "src_app_api_dashboard_gallery_upload_route_allowedimagetypes",
       "src_app_api_dashboard_gallery_upload_route_allowedvideotypes",
@@ -3675,7 +3750,7 @@
       "src_lib_website_gallery_db_updategalleryitem",
       "src_lib_website_gallery_db_updategallerymediastorage"
     ],
-    "59": [
+    "60": [
       "src_app_api_public_directory_claim_route",
       "src_app_api_public_directory_claim_route_post",
       "src_app_api_public_directory_claim_route_safereturnpath",
@@ -3717,7 +3792,7 @@
       "src_lib_workspace_role_policy_test",
       "src_lib_workspace_role_policy_workspaceroles"
     ],
-    "60": [
+    "61": [
       "src_app_aterstall_losenord_page",
       "src_app_aterstall_losenord_page_copy",
       "src_app_aterstall_losenord_page_first",
@@ -3759,7 +3834,7 @@
       "tests_password_reset_ui_contract_test",
       "tests_password_reset_ui_contract_test_source"
     ],
-    "61": [
+    "62": [
       "src_components_analytics_marketplace_funnel_signal_emitmarketplacefunnelevent",
       "src_features_quote_request_actions_submitquoterequest",
       "src_features_quote_request_localized_quote_request_form",
@@ -3801,7 +3876,7 @@
       "tests_quote_request_language_switch_guard_test_resethooks",
       "tests_quote_request_language_switch_guard_test_runtime"
     ],
-    "62": [
+    "63": [
       "src_components_company_directory_public_directory_copy_directorycategorylabels",
       "src_features_quote_request_form_copy",
       "src_features_quote_request_form_copy_quoteformcopy",
@@ -3843,7 +3918,7 @@
       "tests_service_catalog_test",
       "tests_service_catalog_test_expecteddirectoryslugs"
     ],
-    "63": [
+    "64": [
       "src_app_dashboard_uppdrag_id_page",
       "src_app_dashboard_uppdrag_id_page_copy",
       "src_app_dashboard_uppdrag_id_page_dynamic",
@@ -3884,7 +3959,47 @@
       "src_lib_workspace_service_jobs_maria_production_test",
       "src_lib_workspace_service_jobs_maria_production_test_fixture"
     ],
-    "64": [
+    "65": [
+      "scripts_supervisor_failure_memory_creatememory",
+      "scripts_supervisor_failure_memory_failure_categories",
+      "scripts_supervisor_failure_memory_limits",
+      "scripts_supervisor_failure_memory_readtrustedmemory",
+      "scripts_supervisor_failure_memory_retry_integration",
+      "tests_supervisor_failure_memory_test",
+      "tests_supervisor_failure_memory_test_accepted",
+      "tests_supervisor_failure_memory_test_add",
+      "tests_supervisor_failure_memory_test_at",
+      "tests_supervisor_failure_memory_test_bot",
+      "tests_supervisor_failure_memory_test_consume",
+      "tests_supervisor_failure_memory_test_digest",
+      "tests_supervisor_failure_memory_test_empty",
+      "tests_supervisor_failure_memory_test_evidence",
+      "tests_supervisor_failure_memory_test_fill",
+      "tests_supervisor_failure_memory_test_intentinput",
+      "tests_supervisor_failure_memory_test_jobevidence",
+      "tests_supervisor_failure_memory_test_observation",
+      "tests_supervisor_failure_memory_test_prepare",
+      "tests_supervisor_failure_memory_test_read",
+      "tests_supervisor_failure_memory_test_readall",
+      "tests_supervisor_failure_memory_test_receipt",
+      "tests_supervisor_failure_memory_test_savedintent",
+      "tests_supervisor_failure_memory_test_scope",
+      "tests_supervisor_failure_memory_test_signal",
+      "tests_supervisor_failure_memory_test_strategy",
+      "tests_supervisor_failure_memory_test_target",
+      "tests_supervisor_failure_memory_test_transition",
+      "tests_supervisor_failure_memory_workflow_transport_test",
+      "tests_supervisor_failure_memory_workflow_transport_test_canonicalbody",
+      "tests_supervisor_failure_memory_workflow_transport_test_expectcanonicaldirecttransport",
+      "tests_supervisor_failure_memory_workflow_transport_test_scope",
+      "tests_supervisor_failure_memory_workflow_transport_test_step",
+      "tests_supervisor_failure_memory_workflow_transport_test_trustedcomment",
+      "tests_supervisor_failure_memory_workflow_transport_test_workflow",
+      "tests_supervisor_failure_memory_workflow_transport_test_workflowrun",
+      "tests_supervisor_failure_memory_workflow_transport_test_yamlload",
+      "tests_supervisor_review_repair_strategy_history_test_failurerecord"
+    ],
+    "66": [
       "src_app_admin_leverans_page",
       "src_app_admin_leverans_page_dynamic",
       "src_app_admin_leverans_page_maillink",
@@ -3924,7 +4039,7 @@
       "tests_company_directory_claimed_provider_origin_test_source",
       "tests_company_directory_claimed_provider_origin_test_verifiedservicebase"
     ],
-    "65": [
+    "67": [
       "src_lib_company_directory_distance",
       "src_lib_company_directory_distance_calculatedirectorydistancekm",
       "src_lib_company_directory_distance_directorycoordinates",
@@ -3964,7 +4079,7 @@
       "tests_confirmed_service_area_marketplace_contract_test",
       "tests_confirmed_service_area_marketplace_contract_test_source"
     ],
-    "66": [
+    "68": [
       "src_app_api_stripe_webhook_route",
       "src_app_api_stripe_webhook_route_post",
       "src_app_api_stripe_webhook_route_runtime",
@@ -4003,7 +4118,7 @@
       "src_lib_workspace_subscription_refund_test_fixture",
       "src_lib_workspace_subscription_refund_test_mocks"
     ],
-    "67": [
+    "69": [
       "src_app_boka_slug_booking_media_guard",
       "src_app_boka_slug_booking_media_guard_bookingmediaguard",
       "src_app_boka_slug_layout",
@@ -4042,7 +4157,7 @@
       "src_lib_website_reviews_db_getpublishedwebsitereviews",
       "src_lib_workspace_experience_getpublicworkspaceexperiencesettings"
     ],
-    "68": [
+    "70": [
       "src_app_dashboard_offerter_id_actions",
       "src_app_dashboard_offerter_id_actions_sendworkspacequoteofferaction",
       "src_app_dashboard_offerter_id_actions_sendworkspacequoteofferstate",
@@ -4081,7 +4196,7 @@
       "src_lib_workspace_quote_offer_pdf_wraptext",
       "src_lib_workspace_quote_offers_db_completedashboardworkspacequoteofferemaildelivery"
     ],
-    "69": [
+    "71": [
       "src_lib_company_directory_scb_transport",
       "src_lib_company_directory_scb_transport_certificatefrombase64",
       "src_lib_company_directory_scb_transport_createscbcompanyregistrytransportfromenv",
@@ -4120,45 +4235,7 @@
       "tests_company_directory_revalidation_reliability_test_outcome",
       "tests_company_directory_revalidation_reliability_test_previousenv"
     ],
-    "70": [
-      "scripts_supervisor_failure_memory_creatememory",
-      "scripts_supervisor_failure_memory_failure_categories",
-      "scripts_supervisor_failure_memory_limits",
-      "scripts_supervisor_failure_memory_readtrustedmemory",
-      "scripts_supervisor_failure_memory_retry_integration",
-      "tests_supervisor_failure_memory_test",
-      "tests_supervisor_failure_memory_test_accepted",
-      "tests_supervisor_failure_memory_test_add",
-      "tests_supervisor_failure_memory_test_at",
-      "tests_supervisor_failure_memory_test_bot",
-      "tests_supervisor_failure_memory_test_consume",
-      "tests_supervisor_failure_memory_test_digest",
-      "tests_supervisor_failure_memory_test_empty",
-      "tests_supervisor_failure_memory_test_evidence",
-      "tests_supervisor_failure_memory_test_fill",
-      "tests_supervisor_failure_memory_test_intentinput",
-      "tests_supervisor_failure_memory_test_jobevidence",
-      "tests_supervisor_failure_memory_test_observation",
-      "tests_supervisor_failure_memory_test_prepare",
-      "tests_supervisor_failure_memory_test_read",
-      "tests_supervisor_failure_memory_test_receipt",
-      "tests_supervisor_failure_memory_test_savedintent",
-      "tests_supervisor_failure_memory_test_scope",
-      "tests_supervisor_failure_memory_test_signal",
-      "tests_supervisor_failure_memory_test_strategy",
-      "tests_supervisor_failure_memory_test_target",
-      "tests_supervisor_failure_memory_workflow_transport_test",
-      "tests_supervisor_failure_memory_workflow_transport_test_canonicalbody",
-      "tests_supervisor_failure_memory_workflow_transport_test_expectcanonicaldirecttransport",
-      "tests_supervisor_failure_memory_workflow_transport_test_scope",
-      "tests_supervisor_failure_memory_workflow_transport_test_step",
-      "tests_supervisor_failure_memory_workflow_transport_test_trustedcomment",
-      "tests_supervisor_failure_memory_workflow_transport_test_workflow",
-      "tests_supervisor_failure_memory_workflow_transport_test_workflowrun",
-      "tests_supervisor_failure_memory_workflow_transport_test_yamlload",
-      "tests_supervisor_review_repair_strategy_history_test_failurerecord"
-    ],
-    "71": [
+    "72": [
       "src_app_admin_foretag_directory_marketplace_readiness_page",
       "src_app_admin_foretag_directory_marketplace_readiness_page_addresstext",
       "src_app_admin_foretag_directory_marketplace_readiness_page_directorymarketplacereadinesspage",
@@ -4196,7 +4273,7 @@
       "src_lib_company_directory_marketplace_readiness_uniqueaddresses",
       "src_lib_company_directory_marketplace_readiness_workplacecandidate"
     ],
-    "72": [
+    "73": [
       "src_app_api_cron_company_directory_published_revalidation_route",
       "src_app_api_cron_company_directory_published_revalidation_route_dynamic",
       "src_app_api_cron_company_directory_published_revalidation_route_get",
@@ -4234,7 +4311,7 @@
       "tests_company_directory_published_revalidation_contract_test_transport",
       "tests_company_directory_published_revalidation_contract_test_workplace"
     ],
-    "73": [
+    "74": [
       "src_app_api_primeview_quote_route",
       "src_app_api_primeview_quote_route_dynamic",
       "src_app_api_primeview_quote_route_post",
@@ -4272,7 +4349,7 @@
       "tests_primeview_quote_email_test",
       "tests_primeview_quote_email_test_quote"
     ],
-    "74": [
+    "75": [
       "src_app_dashboard_installningar_account_security_card",
       "src_app_dashboard_installningar_account_security_card_accountsecuritycard",
       "src_app_dashboard_installningar_booking_hours_actions",
@@ -4310,7 +4387,7 @@
       "src_lib_workspace_booking_hours_db_totime",
       "src_lib_workspace_booking_hours_db_workspacebookinghour"
     ],
-    "75": [
+    "76": [
       "src_features_quote_request_actions",
       "src_features_quote_request_actions_cancontinuewithoutverifiedaddress",
       "src_features_quote_request_actions_quoterequestsubmission",
@@ -4348,7 +4425,7 @@
       "tests_quote_request_verified_address_persistence_test_mocks",
       "tests_quote_request_verified_address_persistence_test_verified"
     ],
-    "76": [
+    "77": [
       "src_app_api_public_directory_claim_email_send_route",
       "src_app_api_public_directory_claim_email_send_route_compacttext",
       "src_app_api_public_directory_claim_email_send_route_post",
@@ -4385,7 +4462,7 @@
       "tests_company_directory_claim_email_concurrency_test_verifyrequest",
       "tests_company_directory_claim_email_concurrency_test_wrongcodefor"
     ],
-    "77": [
+    "78": [
       "src_lib_company_directory_scb_provider",
       "src_lib_company_directory_scb_provider_addressfromrecord",
       "src_lib_company_directory_scb_provider_coordinatesfromrecord",
@@ -4421,42 +4498,6 @@
       "src_lib_company_directory_scb_provider_textfor",
       "src_lib_company_directory_scb_provider_unknownrecord",
       "src_lib_company_directory_scb_provider_valuefor"
-    ],
-    "78": [
-      "scripts_supervisor_final_gate_live",
-      "scripts_supervisor_final_gate_live_coderabbitstillclean",
-      "scripts_supervisor_final_gate_live_comments",
-      "scripts_supervisor_final_gate_live_ensurev2",
-      "scripts_supervisor_final_gate_live_failbeforepost",
-      "scripts_supervisor_final_gate_live_fetchjob",
-      "scripts_supervisor_final_gate_live_fetchprhead",
-      "scripts_supervisor_final_gate_live_fetchrecovery",
-      "scripts_supervisor_final_gate_live_fetchrecoveryfortarget",
-      "scripts_supervisor_final_gate_live_fetchrun",
-      "scripts_supervisor_final_gate_live_fetchsource",
-      "scripts_supervisor_final_gate_live_gh",
-      "scripts_supervisor_final_gate_live_ghjson",
-      "scripts_supervisor_final_gate_live_historicalrun",
-      "scripts_supervisor_final_gate_live_includedresponse",
-      "scripts_supervisor_final_gate_live_isonow",
-      "scripts_supervisor_final_gate_live_jobfromrun",
-      "scripts_supervisor_final_gate_live_main",
-      "scripts_supervisor_final_gate_live_markuncertain",
-      "scripts_supervisor_final_gate_live_memoryinput",
-      "scripts_supervisor_final_gate_live_pages",
-      "scripts_supervisor_final_gate_live_persist",
-      "scripts_supervisor_final_gate_live_postrerun",
-      "scripts_supervisor_final_gate_live_recoveracceptedintents",
-      "scripts_supervisor_final_gate_live_runlivefinalgate",
-      "scripts_supervisor_final_gate_live_samesource",
-      "scripts_supervisor_final_gate_live_validatedsource",
-      "scripts_supervisor_final_gate_live_verifyidentity",
-      "scripts_supervisor_final_gate_live_verifypreparedcomment",
-      "scripts_supervisor_final_gate_memory_cleancoderabbitcomment",
-      "scripts_supervisor_final_gate_memory_cleancodexcomment",
-      "scripts_supervisor_final_gate_memory_materialtext",
-      "scripts_supervisor_final_gate_memory_normalizefinalgateevidence",
-      "scripts_supervisor_final_gate_memory_providerunavailable"
     ],
     "79": [
       "src_app_admin_billing_actions",
@@ -5709,33 +5750,6 @@
       "tests_company_directory_scb_address_test_profile"
     ],
     "119": [
-      "scripts_supervisor_failure_memory_checkedcurrent",
-      "scripts_supervisor_failure_memory_decideretryrecovery",
-      "scripts_supervisor_failure_memory_memoryidentity",
-      "scripts_supervisor_failure_memory_releasepreparedretryintent",
-      "scripts_supervisor_failure_memory_replacement",
-      "scripts_supervisor_failure_memory_serializememory",
-      "scripts_supervisor_failure_memory_transitionretryintent",
-      "scripts_supervisor_failure_memory_upgradememory",
-      "scripts_supervisor_final_gate_memory",
-      "scripts_supervisor_final_gate_memory_acceptfinalgateretry",
-      "scripts_supervisor_final_gate_memory_decidefinalgateretry",
-      "scripts_supervisor_final_gate_memory_ensurefinalgatememory",
-      "scripts_supervisor_final_gate_memory_finalgatememoryidentity",
-      "scripts_supervisor_final_gate_memory_listfinalgateretryintents",
-      "scripts_supervisor_final_gate_memory_main",
-      "scripts_supervisor_final_gate_memory_markfinalgateuncertain",
-      "scripts_supervisor_final_gate_memory_persistence",
-      "scripts_supervisor_final_gate_memory_readmemory",
-      "scripts_supervisor_final_gate_memory_recoveracceptedfinalgateintent",
-      "scripts_supervisor_final_gate_memory_releasefinalgatepreparedintent",
-      "scripts_supervisor_final_gate_memory_retrysource",
-      "scripts_supervisor_final_gate_memory_sha256",
-      "scripts_supervisor_final_gate_memory_strategy",
-      "tests_supervisor_failure_memory_test_transition",
-      "tests_supervisor_failure_memory_test_v2"
-    ],
-    "120": [
       "src_app_admin_foretag_directory_page",
       "src_app_admin_foretag_directory_page_categorylabels",
       "src_app_admin_foretag_directory_page_confidencestyle",
@@ -5762,7 +5776,7 @@
       "tests_company_directory_admin_queue_card_render_test",
       "tests_company_directory_admin_queue_card_render_test_mocks"
     ],
-    "121": [
+    "120": [
       "src_app_api_dashboard_service_jobs_attachments_route",
       "src_app_api_dashboard_service_jobs_attachments_route_get",
       "src_app_api_dashboard_service_jobs_attachments_route_jobredirect",
@@ -5789,7 +5803,7 @@
       "src_lib_workspace_service_job_attachments_db_getsqlclient",
       "src_lib_workspace_service_job_attachments_db_getworkspaceaccess"
     ],
-    "122": [
+    "121": [
       "scripts_supervisor_decision_router",
       "scripts_supervisor_decision_router_action_default_model",
       "scripts_supervisor_decision_router_canonical",
@@ -5815,7 +5829,7 @@
       "tests_supervisor_decision_router_test",
       "tests_supervisor_decision_router_test_decision"
     ],
-    "123": [
+    "122": [
       "src_app_aktivera_token_activation_form",
       "src_app_aktivera_token_activation_form_activationform",
       "src_app_aktivera_token_activation_form_activationformprops",
@@ -5841,7 +5855,7 @@
       "tests_auth_signup_human_ux_contract_test_memberinvitationform",
       "tests_auth_signup_human_ux_contract_test_source"
     ],
-    "124": [
+    "123": [
       "src_app_api_cron_production_health_route",
       "src_app_api_cron_production_health_route_authorizedschedulerrequest",
       "src_app_api_cron_production_health_route_bearermatches",
@@ -5867,7 +5881,7 @@
       "tests_production_schema_health_test",
       "tests_production_schema_health_test_contractrows"
     ],
-    "125": [
+    "124": [
       "src_app_dashboard_installningar_foretagssida_platser_actions",
       "src_app_dashboard_installningar_foretagssida_platser_actions_createlocationaction",
       "src_app_dashboard_installningar_foretagssida_platser_actions_deactivatelocationaction",
@@ -5893,7 +5907,7 @@
       "tests_business_profile_location_settings_test_source",
       "tests_business_profile_location_settings_test_updateform"
     ],
-    "126": [
+    "125": [
       "src_lib_analytics_posthog_privacy",
       "src_lib_analytics_posthog_privacy_allowedanalyticssources",
       "src_lib_analytics_posthog_privacy_allowedanonymousidentityproperties",
@@ -5919,7 +5933,7 @@
       "tests_posthog_analytics_final_review_test",
       "tests_posthog_analytics_final_review_test_source"
     ],
-    "127": [
+    "126": [
       "src_lib_business_profile_policy_businessprofilereputationsource",
       "src_lib_business_profile_search",
       "src_lib_business_profile_search_applybusinessprofilesearchcard",
@@ -5945,7 +5959,7 @@
       "tests_business_profile_search_test_result",
       "tests_business_profile_search_test_unclaimedresult"
     ],
-    "128": [
+    "127": [
       "src_lib_company_directory_public_cache_public_directory_location_suggestions_cache_tag",
       "src_lib_public_business_seo",
       "src_lib_public_business_seo_isindexablepublicbusinessworkspace",
@@ -5971,7 +5985,7 @@
       "tests_public_read_cache_contract_test_mocks",
       "tests_public_read_cache_contract_test_source"
     ],
-    "129": [
+    "128": [
       "src_lib_vercel_custom_domain_policy",
       "src_lib_vercel_custom_domain_policy_boundedtext",
       "src_lib_vercel_custom_domain_policy_createunconfiguredvercelcustomdomainstatus",
@@ -5997,7 +6011,7 @@
       "tests_vercel_custom_domain_automation_test",
       "tests_vercel_custom_domain_automation_test_source"
     ],
-    "130": [
+    "129": [
       "eslint",
       "eslint_config_next",
       "eslint_eslintrc",
@@ -6022,7 +6036,7 @@
       "types_react_dom",
       "vitest"
     ],
-    "131": [
+    "130": [
       "src_app_admin_layout",
       "src_app_admin_layout_adminlayout",
       "src_components_admin_admin_navigation",
@@ -6047,7 +6061,7 @@
       "tests_admin_ui_auth_boundary_test_requestheaders",
       "tests_admin_ui_auth_boundary_test_source"
     ],
-    "132": [
+    "131": [
       "src_app_api_dashboard_bokningar_soft_delete_route",
       "src_app_api_dashboard_bokningar_soft_delete_route_post",
       "src_app_api_dashboard_bokningar_soft_delete_route_runtime",
@@ -6072,7 +6086,7 @@
       "tests_maria_booking_soft_delete_postgres_integration_test_docker",
       "tests_maria_booking_soft_delete_postgres_integration_test_runtime"
     ],
-    "133": [
+    "132": [
       "src_app_boka_verifiera_id_page",
       "src_app_boka_verifiera_id_page_channelsuffix",
       "src_app_boka_verifiera_id_page_dynamic",
@@ -6097,7 +6111,7 @@
       "src_lib_public_booking_success_redirect_publicbookingsuccessredirect",
       "src_lib_public_booking_success_redirect_test"
     ],
-    "134": [
+    "133": [
       "src_lib_company_directory_geocoding_directory_provider_geocoding_max_batch",
       "src_lib_company_directory_geocoding_geocodedirectorypilotfromadmin",
       "src_lib_company_directory_geocoding_geocodedirectoryproviderpoints",
@@ -6122,7 +6136,7 @@
       "tests_company_directory_provider_geocoding_stale_point_integration_test_mocks",
       "tests_company_directory_provider_geocoding_stale_point_integration_test_postgressql"
     ],
-    "135": [
+    "134": [
       "src_app_admin_foretag_directory_logotyper_actions",
       "src_app_admin_foretag_directory_logotyper_actions_finddirectorylogosaction",
       "src_app_admin_foretag_directory_logotyper_actions_reviewdirectorylogoaction",
@@ -6146,7 +6160,7 @@
       "tests_company_directory_logo_admin_test_profile",
       "tests_company_directory_logo_admin_test_reviewform"
     ],
-    "136": [
+    "135": [
       "src_app_api_e2e_marketplace_email_route",
       "src_app_api_e2e_marketplace_email_route_boundedretrydelayms",
       "src_app_api_e2e_marketplace_email_route_brevoemailcontent",
@@ -6170,7 +6184,7 @@
       "src_app_api_e2e_marketplace_email_route_reviewdeliverystate",
       "src_app_api_e2e_marketplace_email_route_unavailable"
     ],
-    "137": [
+    "136": [
       "src_app_api_maria_db_target_check_route",
       "src_app_api_maria_db_target_check_route_denied",
       "src_app_api_maria_db_target_check_route_dynamic",
@@ -6194,7 +6208,7 @@
       "src_lib_maria_db_target_proof_test",
       "src_lib_maria_db_target_proof_test_row"
     ],
-    "138": [
+    "137": [
       "src_app_dashboard_offerter_id_page",
       "src_app_dashboard_offerter_id_page_copy",
       "src_app_dashboard_offerter_id_page_dashboardlocale",
@@ -6218,7 +6232,7 @@
       "src_lib_workspace_quote_policy_workspacequotestatus",
       "src_lib_workspace_quote_policy_workspacequotestatuses"
     ],
-    "139": [
+    "138": [
       "src_components_analytics_marketplace_funnel_signal",
       "src_components_analytics_marketplace_funnel_signal_marketplacefunnelsignal",
       "src_components_analytics_marketplace_funnel_signal_stripsearchparameters",
@@ -6242,7 +6256,7 @@
       "src_lib_analytics_marketplace_funnel_events_sanitizeallowedproperties",
       "src_lib_analytics_marketplace_funnel_events_sanitizemarketplacefunneleventinput"
     ],
-    "140": [
+    "139": [
       "src_features_matching_directory_guest",
       "src_features_matching_directory_guest_candidaterow",
       "src_features_matching_directory_guest_directoryguestmatchradius",
@@ -6266,7 +6280,7 @@
       "src_features_matching_directory_guest_test_lead",
       "src_features_matching_directory_guest_text"
     ],
-    "141": [
+    "140": [
       "src_features_matching_directory_guest_directoryguestoffer",
       "src_features_matching_directory_guest_single",
       "src_features_matching_directory_guest_single_candidaterows",
@@ -6290,7 +6304,7 @@
       "src_features_matching_directory_guest_single_readiness_test_workplace",
       "src_features_matching_directory_guest_single_text"
     ],
-    "142": [
+    "141": [
       "src_lib_preview_marketplace_e2e",
       "src_lib_preview_marketplace_e2e_audiencematches",
       "src_lib_preview_marketplace_e2e_fetchlike",
@@ -6314,7 +6328,7 @@
       "src_lib_preview_marketplace_e2e_resolvepreviewmarketplacee2erunid",
       "src_lib_preview_marketplace_e2e_validgithubactionsoidctoken"
     ],
-    "143": [
+    "142": [
       "better_auth",
       "neondatabase_serverless",
       "package_dependencies",
@@ -6337,7 +6351,7 @@
       "vercel_blob",
       "zod"
     ],
-    "144": [
+    "143": [
       "src_app_admin_foretag_directory_details_page",
       "src_app_admin_foretag_directory_details_page_address",
       "src_app_admin_foretag_directory_details_page_detailhref",
@@ -6360,7 +6374,7 @@
       "tests_company_directory_admin_details_contract_test_normalize",
       "tests_company_directory_admin_details_contract_test_offsetlog"
     ],
-    "145": [
+    "144": [
       "src_app_admin_platform_admins_actions",
       "src_app_admin_platform_admins_actions_saveplatformadminaction",
       "src_app_admin_platform_admins_page",
@@ -6383,7 +6397,7 @@
       "tests_platform_admin_workspace_guard_test",
       "tests_platform_admin_workspace_guard_test_source"
     ],
-    "146": [
+    "145": [
       "src_app_api_e2e_marketplace_email_route_markerfor",
       "src_app_api_e2e_marketplace_email_route_originalrecipient",
       "src_app_api_e2e_marketplace_fixture_route",
@@ -6406,7 +6420,7 @@
       "src_lib_preview_marketplace_e2e_previewmarketplacee2euuid",
       "src_lib_preview_marketplace_e2e_resolveauthorizedpreviewmarketplacee2erunid"
     ],
-    "147": [
+    "146": [
       "src_app_dashboard_installningar_layout",
       "src_app_dashboard_installningar_layout_isactive",
       "src_app_dashboard_installningar_layout_settingslayout",
@@ -6429,7 +6443,7 @@
       "tests_navigation_prefetch_contract_test_dashboardshellfortest",
       "tests_navigation_prefetch_contract_test_fakestorage"
     ],
-    "148": [
+    "147": [
       "src_lib_company_directory_scb_provider_scbcompanyregistrymatchcounterror",
       "src_lib_company_directory_scb_provider_scbcompanyregistrymatchcounterror_constructor",
       "tests_company_directory_full_revalidation_hard_block_scb_integration_test",
@@ -6452,7 +6466,7 @@
       "tests_company_directory_full_revalidation_hard_block_scb_test_sqlresponder",
       "tests_company_directory_full_revalidation_hard_block_scb_test_transport"
     ],
-    "149": [
+    "148": [
       "tests_company_directory_claim_email_concurrency_integration_test",
       "tests_company_directory_claim_email_concurrency_integration_test_currentclaim",
       "tests_company_directory_claim_email_concurrency_integration_test_deferred",
@@ -6475,7 +6489,7 @@
       "tests_company_directory_claim_email_concurrency_integration_test_withsql",
       "tests_company_directory_claim_email_concurrency_integration_test_wrongcodefor"
     ],
-    "150": [
+    "149": [
       "tests_company_directory_discovery_queue_contract_test",
       "tests_company_directory_discovery_queue_contract_test_source",
       "tests_github_workflow_yaml",
@@ -6498,7 +6512,7 @@
       "tests_neon_cost_reset_scheduler_contract_test_originalenv",
       "tests_neon_cost_reset_scheduler_contract_test_read"
     ],
-    "151": [
+    "150": [
       "scripts_supervisor_worker_handoff_acquirereservationmutex",
       "scripts_supervisor_worker_handoff_assertcontrolidentity",
       "scripts_supervisor_worker_handoff_assertreservationmutex",
@@ -6520,7 +6534,7 @@
       "scripts_supervisor_worker_handoff_workerreservationio",
       "scripts_supervisor_worker_handoff_workersuccessfulmergeheads"
     ],
-    "152": [
+    "151": [
       "src_app_api_signup_provision_route",
       "src_app_api_signup_provision_route_isallowedorigin",
       "src_app_api_signup_provision_route_post",
@@ -6542,7 +6556,7 @@
       "src_lib_company_directory_marketplace_claim_releaseownreservation",
       "src_lib_company_directory_marketplace_claim_tryautoprovisionmarketplacecompanyclaim"
     ],
-    "153": [
+    "152": [
       "src_app_en_companies_claim_slug_page",
       "src_app_en_companies_claim_slug_page_englishclaimcompanypage",
       "src_app_en_companies_claim_slug_page_metadata",
@@ -6564,7 +6578,7 @@
       "tests_company_directory_claim_auth_boundary_test_mocks",
       "tests_company_directory_claim_auth_boundary_test_redirecterror"
     ],
-    "154": [
+    "153": [
       "src_lib_bolagsverket_api_policy",
       "src_lib_bolagsverket_api_policy_bolagsverketminimumintervalms",
       "src_lib_bolagsverket_api_policy_canquerybolagsverketcompanydetail",
@@ -6586,7 +6600,7 @@
       "tests_official_data_source_compliance_test_env_keys",
       "tests_official_data_source_compliance_test_originalenv"
     ],
-    "155": [
+    "154": [
       "src_lib_company_directory_admin",
       "src_lib_company_directory_admin_boundedinteger",
       "src_lib_company_directory_admin_category_search_aliases",
@@ -6608,7 +6622,7 @@
       "tests_company_directory_admin_safety_test_profilerow",
       "tests_company_directory_admin_safety_test_querytext"
     ],
-    "156": [
+    "155": [
       "src_lib_company_directory_logo_discovery",
       "src_lib_company_directory_logo_discovery_brandtext",
       "src_lib_company_directory_logo_discovery_companybrandmatches",
@@ -6630,7 +6644,7 @@
       "tests_company_directory_logo_discovery_test_fetchmock",
       "tests_company_directory_logo_discovery_test_homepage"
     ],
-    "157": [
+    "156": [
       "tests_proffera_standing_automerge_test",
       "tests_proffera_standing_automerge_test_aireviewfixture",
       "tests_proffera_standing_automerge_test_aireviewshellblock",
@@ -6652,7 +6666,7 @@
       "tests_proffera_standing_automerge_test_workflow",
       "tests_proffera_standing_automerge_test_workflowrungateshellblock"
     ],
-    "158": [
+    "157": [
       "tests_supervisor_final_gate_memory_test",
       "tests_supervisor_final_gate_memory_test_at",
       "tests_supervisor_final_gate_memory_test_baseinput",
@@ -6674,7 +6688,7 @@
       "tests_supervisor_final_gate_memory_test_source",
       "tests_supervisor_final_gate_memory_test_target"
     ],
-    "159": [
+    "158": [
       "src_app_admin_foretag_claims_actions",
       "src_app_admin_foretag_claims_actions_approvedirectoryclaimaction",
       "src_app_admin_foretag_claims_actions_rejectdirectoryclaimaction",
@@ -6695,7 +6709,7 @@
       "src_lib_company_directory_existing_workspace_claim",
       "src_lib_company_directory_existing_workspace_claim_finalizecompanydirectoryclaimintoexistingworkspace"
     ],
-    "160": [
+    "159": [
       "src_app_api_reviews_token_route",
       "src_app_api_reviews_token_route_dynamic",
       "src_app_api_reviews_token_route_post",
@@ -6716,7 +6730,7 @@
       "tests_marketplace_verified_review_route_test_mocks",
       "tests_marketplace_verified_review_route_test_submission"
     ],
-    "161": [
+    "160": [
       "src_app_dashboard_installningar_booking_link_card",
       "src_app_dashboard_installningar_booking_link_card_bookinglinkcard",
       "src_app_dashboard_installningar_booking_link_card_bookinglinkcardprops",
@@ -6737,7 +6751,7 @@
       "tests_preview_billing_safety_contract_test_renderbilling",
       "tests_preview_billing_safety_contract_test_starterplan"
     ],
-    "162": [
+    "161": [
       "src_app_review_token_verified_review_form",
       "src_app_review_token_verified_review_form_copy",
       "src_app_review_token_verified_review_form_submissionmessage",
@@ -6758,7 +6772,7 @@
       "tests_verified_review_form_interaction_test_renderreviewform",
       "tests_verified_review_form_interaction_test_textcontent"
     ],
-    "163": [
+    "162": [
       "src_features_email_review_invitation_email",
       "src_features_email_review_invitation_email_brevoresponse",
       "src_features_email_review_invitation_email_buildprimeviewreviewinvitationemail",
@@ -6779,7 +6793,7 @@
       "tests_verified_review_preview_email_isolation_test",
       "tests_verified_review_preview_email_isolation_test_invitation"
     ],
-    "164": [
+    "163": [
       "src_app_admin_billing_alerts_page",
       "src_app_admin_billing_alerts_page_adminbillingalertspage",
       "src_app_admin_billing_alerts_page_alertlabels",
@@ -6799,7 +6813,7 @@
       "tests_admin_billing_alerts_test_indays",
       "tests_admin_billing_alerts_test_now"
     ],
-    "165": [
+    "164": [
       "src_app_api_dashboard_calendar_export_route",
       "src_app_api_dashboard_calendar_export_route_dynamic",
       "src_app_api_dashboard_calendar_export_route_escapeics",
@@ -6819,7 +6833,7 @@
       "src_lib_dashboard_calendar_text",
       "src_lib_dashboard_calendar_timeofflabels"
     ],
-    "166": [
+    "165": [
       "src_app_dashboard_bokningar_blockera_page",
       "src_app_dashboard_bokningar_blockera_page_availabilityblockpage",
       "src_app_dashboard_bokningar_blockera_page_createavailabilityblockaction",
@@ -6839,7 +6853,7 @@
       "src_lib_dashboard_availability_blocks_availabilityblockvalidationerror",
       "src_lib_dashboard_availability_blocks_availabilityblockvalidationerror_constructor"
     ],
-    "167": [
+    "166": [
       "src_app_dashboard_kunder_id_page",
       "src_app_dashboard_kunder_id_page_bookingstatuslabels",
       "src_app_dashboard_kunder_id_page_connectionstring",
@@ -6859,7 +6873,7 @@
       "src_app_dashboard_kunder_id_page_redirectwithnoteerror",
       "src_app_dashboard_kunder_id_page_withlang"
     ],
-    "168": [
+    "167": [
       "src_app_en_companies_slug_page",
       "src_app_en_companies_slug_page_dynamic",
       "src_app_en_companies_slug_page_englishlistedbusinesspage",
@@ -6879,7 +6893,7 @@
       "src_lib_business_profile_policy_projectbusinessprofileseo",
       "src_lib_business_profile_public_getseobusinessprojection"
     ],
-    "169": [
+    "168": [
       "src_components_analytics_posthog_analytics",
       "src_components_analytics_posthog_analytics_capturemarketplaceevent",
       "src_components_analytics_posthog_analytics_loadposthog",
@@ -6899,7 +6913,7 @@
       "tests_posthog_analytics_privacy_test_memorystorage",
       "tests_posthog_analytics_privacy_test_source"
     ],
-    "170": [
+    "169": [
       "src_components_company_directory_public_directory_copy_directoryservicelabel",
       "src_components_company_directory_public_directory_profile",
       "src_components_company_directory_public_directory_profile_absoluteurl",
@@ -6919,7 +6933,7 @@
       "tests_company_directory_bilingual_public_contract_test_source",
       "tests_company_directory_bilingual_public_contract_test_walkreacttree"
     ],
-    "171": [
+    "170": [
       "tests_codex_review_receipt_gate_test",
       "tests_codex_review_receipt_gate_test_automerge",
       "tests_codex_review_receipt_gate_test_ci",
@@ -6939,7 +6953,7 @@
       "tests_codex_review_receipt_gate_test_wakefilter",
       "tests_codex_review_receipt_gate_test_wakeup"
     ],
-    "172": [
+    "171": [
       "tests_test_company_directory_discovery_worker",
       "tests_test_company_directory_discovery_worker_companydirectorydiscoveryworkertests",
       "tests_test_company_directory_discovery_worker_companydirectorydiscoveryworkertests_test_accepts_only_official_bolagsverket_https_sources",
@@ -6959,7 +6973,7 @@
       "tests_test_company_directory_discovery_worker_companydirectorydiscoveryworkertests_test_scb_secondary_sni_does_not_make_company_discoverable",
       "tests_test_company_directory_discovery_worker_companydirectorydiscoveryworkertests_test_supported_sni_scope_is_explicit"
     ],
-    "173": [
+    "172": [
       "tests_tooling_safety_contract_test",
       "tests_tooling_safety_contract_test_cireviewfixture",
       "tests_tooling_safety_contract_test_cireviewgateshellblock",
@@ -6979,7 +6993,7 @@
       "tests_tooling_safety_contract_test_tondjson",
       "tests_tooling_safety_contract_test_trustedcodexrequestcomment"
     ],
-    "174": [
+    "173": [
       "src_app_admin_foretag_claims_sole_trader_actions",
       "src_app_admin_foretag_claims_sole_trader_actions_approvesoletraderclaimaction",
       "src_app_admin_foretag_claims_sole_trader_actions_rejectsoletraderclaimaction",
@@ -6998,7 +7012,7 @@
       "tests_company_directory_sole_trader_owner_test_mocks",
       "tests_company_directory_sole_trader_owner_test_officialrecord"
     ],
-    "175": [
+    "174": [
       "src_lib_analytics_google_ads",
       "src_lib_analytics_google_ads_buildprimeviewgoogleadspageview",
       "src_lib_analytics_google_ads_isprimeviewbookingconversionpage",
@@ -7017,7 +7031,7 @@
       "tests_primeview_google_ads_analytics_test_pageviewcommands",
       "tests_primeview_google_ads_analytics_test_scriptrecord"
     ],
-    "176": [
+    "175": [
       "src_app_api_cron_company_directory_discovery_ingest_route",
       "src_app_api_cron_company_directory_discovery_ingest_route_allowedofficialsourceurl",
       "src_app_api_cron_company_directory_discovery_ingest_route_authorized",
@@ -7035,7 +7049,7 @@
       "src_app_api_cron_company_directory_discovery_ingest_route_post",
       "src_app_api_cron_company_directory_discovery_ingest_route_probeofficialsourcechange"
     ],
-    "177": [
+    "176": [
       "src_app_api_cron_marketplace_auto_worker_route",
       "src_app_api_cron_marketplace_auto_worker_route_authorizedschedulerrequest",
       "src_app_api_cron_marketplace_auto_worker_route_bearermatches",
@@ -7053,7 +7067,7 @@
       "tests_marketplace_auto_worker_route_test_originalenv",
       "tests_marketplace_auto_worker_route_test_request"
     ],
-    "178": [
+    "177": [
       "src_app_api_dashboard_review_invitations_route",
       "src_app_api_dashboard_review_invitations_route_dynamic",
       "src_app_api_dashboard_review_invitations_route_invitationerror",
@@ -7071,7 +7085,7 @@
       "src_lib_verified_review_email_delivery_verifiedreviewemaildeliveryresult",
       "src_lib_verified_review_invitations_issuereviewinvitationresult"
     ],
-    "179": [
+    "178": [
       "src_app_cookies_page",
       "src_app_cookies_page_cookiespage",
       "src_app_cookies_page_metadata",
@@ -7089,7 +7103,7 @@
       "src_components_marketing_swedish_legal_page_swedishlegalpage",
       "src_components_marketing_swedish_legal_page_swedishlegalpageprops"
     ],
-    "180": [
+    "179": [
       "src_features_email_maria_booking_confirmation_email_test",
       "src_features_email_maria_booking_confirmation_email_test_booking",
       "src_features_email_unified_booking_confirmation_email",
@@ -7107,7 +7121,7 @@
       "tests_maria_client_logo_contract_test_root",
       "tests_primeview_booking_email_address_test"
     ],
-    "181": [
+    "180": [
       "src_features_email_password_reset_email_passwordresetlocalefromgeneratedurl",
       "src_lib_auth",
       "src_lib_auth_authintegrationstatus",
@@ -7125,7 +7139,7 @@
       "tests_password_reset_auth_contract_test_constructor",
       "tests_password_reset_auth_contract_test_mocks"
     ],
-    "182": [
+    "181": [
       "scripts_supervisor_worker_handoff_applyunifieddiffsection",
       "scripts_supervisor_worker_handoff_assertsafescope",
       "scripts_supervisor_worker_handoff_buildpublicationartifact",
@@ -7142,7 +7156,7 @@
       "scripts_supervisor_worker_handoff_samepathset",
       "scripts_supervisor_worker_handoff_validatepublicationartifact"
     ],
-    "183": [
+    "182": [
       "src_app_admin_marketplace_reviews_page",
       "src_app_admin_marketplace_reviews_page_allowedstatusvalues",
       "src_app_admin_marketplace_reviews_page_dynamic",
@@ -7159,24 +7173,7 @@
       "src_lib_marketplace_review_moderation_moderatemarketplaceverifiedreview",
       "src_lib_marketplace_review_moderation_text"
     ],
-    "184": [
-      "src_app_api_cron_company_directory_revalidation_route",
-      "src_app_api_cron_company_directory_revalidation_route_dynamic",
-      "src_app_api_cron_company_directory_revalidation_route_failedpolicyevaluation",
-      "src_app_api_cron_company_directory_revalidation_route_get",
-      "src_app_api_cron_company_directory_revalidation_route_invalidatemarketplacecachebesteffort",
-      "src_app_api_cron_company_directory_revalidation_route_invalidatepublicdirectorycachesbesteffort",
-      "src_app_api_cron_company_directory_revalidation_route_maxduration",
-      "src_lib_company_directory_category_confidence_company_directory_category_confidence_policy_version",
-      "tests_company_directory_category_confidence_maleri_regression_test",
-      "tests_company_directory_revalidation_scheduling_test",
-      "tests_company_directory_revalidation_scheduling_test_env_keys",
-      "tests_company_directory_revalidation_scheduling_test_envkey",
-      "tests_company_directory_revalidation_scheduling_test_loadroute",
-      "tests_company_directory_revalidation_scheduling_test_mocks",
-      "tests_company_directory_revalidation_scheduling_test_restoreenv"
-    ],
-    "185": [
+    "183": [
       "src_features_email_password_reset_email",
       "src_features_email_password_reset_email_brevoresponse",
       "src_features_email_password_reset_email_buildpasswordresetbrowserurl",
@@ -7193,7 +7190,7 @@
       "tests_password_reset_email_test",
       "tests_password_reset_email_test_mocks"
     ],
-    "186": [
+    "184": [
       "src_lib_business_profile_location_policy",
       "src_lib_business_profile_location_policy_businessprofilelocationcandidate",
       "src_lib_business_profile_location_policy_businessprofilelocationpurpose",
@@ -7210,7 +7207,7 @@
       "tests_business_profile_location_policy_test",
       "tests_business_profile_location_policy_test_location"
     ],
-    "187": [
+    "185": [
       "src_lib_preview_marketplace_email_link",
       "src_lib_preview_marketplace_email_link_brevo_tracking_suffixes",
       "src_lib_preview_marketplace_email_link_controlledpreviewurl",
@@ -7227,7 +7224,7 @@
       "src_lib_preview_marketplace_email_link_resolvetrackingcandidate",
       "tests_preview_marketplace_email_link_test"
     ],
-    "188": [
+    "186": [
       "src_lib_workspace_quote_offers_db",
       "src_lib_workspace_quote_offers_db_connectionstring",
       "src_lib_workspace_quote_offers_db_dashboardworkspacequoteoffer",
@@ -7244,7 +7241,7 @@
       "src_lib_workspace_quote_offers_db_workspacequoteofferemaildeliverystatus",
       "src_lib_workspace_quote_offers_db_workspacequoteofferemaildeliverystatuses"
     ],
-    "189": [
+    "187": [
       "tests_supervisor_control_plane_v2_test",
       "tests_supervisor_control_plane_v2_test_expectcompatiblepermissions",
       "tests_supervisor_control_plane_v2_test_expectrouterpermissions",
@@ -7261,7 +7258,7 @@
       "tests_supervisor_control_plane_v2_test_workflowjob",
       "tests_supervisor_control_plane_v2_test_workflowrunstep"
     ],
-    "190": [
+    "188": [
       "e2e_tests_marketplace_preview_lifecycle_e2e",
       "e2e_tests_marketplace_preview_lifecycle_e2e_customeremail",
       "e2e_tests_marketplace_preview_lifecycle_e2e_customerphone",
@@ -7277,7 +7274,7 @@
       "e2e_tests_marketplace_preview_lifecycle_e2e_waitforemail",
       "e2e_tests_marketplace_preview_lifecycle_e2e_waitforstate"
     ],
-    "191": [
+    "189": [
       "scripts_supervisor_ci_autofix_candidate",
       "scripts_supervisor_ci_autofix_candidate_fail",
       "scripts_supervisor_ci_autofix_candidate_filebytes",
@@ -7293,7 +7290,7 @@
       "tests_supervisor_ci_autofix_candidate_test_run",
       "tests_supervisor_ci_autofix_candidate_test_workflow"
     ],
-    "192": [
+    "190": [
       "src_app_anslut_foretag_registrera_layout",
       "src_app_anslut_foretag_registrera_layout_metadata",
       "src_app_anslut_foretag_registrera_layout_registrationlayout",
@@ -7309,7 +7306,7 @@
       "tests_sitemap_index_hygiene_test",
       "tests_sitemap_index_hygiene_test_mocks"
     ],
-    "193": [
+    "191": [
       "src_app_api_auth_all_route",
       "src_app_api_auth_all_route_get",
       "src_app_api_auth_all_route_gethandlers",
@@ -7325,7 +7322,7 @@
       "tests_password_reset_rate_limit_test",
       "tests_password_reset_rate_limit_test_mocks"
     ],
-    "194": [
+    "192": [
       "src_app_dashboard_personal_bokningar_page",
       "src_app_dashboard_personal_bokningar_page_assignstaffaction",
       "src_app_dashboard_personal_bokningar_page_dynamic",
@@ -7341,7 +7338,7 @@
       "src_lib_dashboard_staff_bookings_requiremanager",
       "src_lib_dashboard_staff_bookings_staffbookingassignmentrow"
     ],
-    "195": [
+    "193": [
       "src_app_dashboard_personal_page",
       "src_app_dashboard_personal_page_createstaffaction",
       "src_app_dashboard_personal_page_dynamic",
@@ -7357,7 +7354,7 @@
       "src_lib_dashboard_staff_requiremanager",
       "src_lib_dashboard_staff_setdashboardstaffactive"
     ],
-    "196": [
+    "194": [
       "src_components_dashboard_business_calendar",
       "src_components_dashboard_business_calendar_adddays",
       "src_components_dashboard_business_calendar_businesscalendar",
@@ -7373,7 +7370,7 @@
       "src_components_dashboard_business_calendar_statuslabels",
       "src_components_dashboard_business_calendar_viewmode"
     ],
-    "197": [
+    "195": [
       "src_features_email_workspace_quote_offer_email",
       "src_features_email_workspace_quote_offer_email_brevoresponse",
       "src_features_email_workspace_quote_offer_email_buildworkspacequoteofferemail",
@@ -7389,7 +7386,7 @@
       "src_features_email_workspace_quote_offer_email_workspacequoteofferemaildeliveryresult",
       "src_features_email_workspace_quote_offer_email_workspacequoteofferemailinput"
     ],
-    "198": [
+    "196": [
       "src_lib_donis_generated_menu_sprite",
       "src_lib_donis_generated_menu_sprite_chunk_0",
       "src_lib_donis_generated_menu_sprite_chunk_1",
@@ -7405,7 +7402,7 @@
       "src_lib_donis_generated_menu_sprite_donis_generated_menu_sprite",
       "src_lib_donis_generated_menu_sprite_donis_generated_menu_tile_by_image_id"
     ],
-    "199": [
+    "197": [
       "src_lib_preview_marketplace_e2e_preview_marketplace_e2e_auth_cookie",
       "src_lib_preview_marketplace_e2e_preview_marketplace_e2e_header",
       "src_lib_preview_marketplace_e2e_preview_marketplace_e2e_oidc_audience",
@@ -7421,7 +7418,7 @@
       "tests_preview_marketplace_e2e_guard_test_signedtoken",
       "tests_preview_marketplace_e2e_guard_test_signingfixture"
     ],
-    "200": [
+    "198": [
       "tests_proffera_final_gate_wakeup_test",
       "tests_proffera_final_gate_wakeup_test_automergeaireviewshellblock",
       "tests_proffera_final_gate_wakeup_test_automergefixture",
@@ -7437,7 +7434,7 @@
       "tests_proffera_final_gate_wakeup_test_wakeupfixture",
       "tests_proffera_final_gate_wakeup_test_wakeupshellblock"
     ],
-    "201": [
+    "199": [
       "vercel",
       "vercel_crons",
       "vercel_deploymentenabled_main",
@@ -7453,7 +7450,7 @@
       "vercel_git_deploymentenabled",
       "vercel_schema"
     ],
-    "202": [
+    "200": [
       "e2e_package",
       "e2e_package_devdependencies",
       "e2e_package_devdependencies_playwright_test",
@@ -7468,7 +7465,7 @@
       "e2e_package_version",
       "playwright_test"
     ],
-    "203": [
+    "201": [
       "src_app_admin_foretag_page",
       "src_app_admin_foretag_page_dynamic",
       "src_app_admin_foretag_page_firstparam",
@@ -7483,7 +7480,22 @@
       "src_features_company_list_getworkspacecompanyrows",
       "src_features_company_list_workspacecompanyrow"
     ],
-    "204": [
+    "202": [
+      "src_app_api_cron_company_directory_revalidation_route",
+      "src_app_api_cron_company_directory_revalidation_route_dynamic",
+      "src_app_api_cron_company_directory_revalidation_route_failedpolicyevaluation",
+      "src_app_api_cron_company_directory_revalidation_route_get",
+      "src_app_api_cron_company_directory_revalidation_route_invalidatemarketplacecachebesteffort",
+      "src_app_api_cron_company_directory_revalidation_route_invalidatepublicdirectorycachesbesteffort",
+      "src_app_api_cron_company_directory_revalidation_route_maxduration",
+      "tests_company_directory_revalidation_scheduling_test",
+      "tests_company_directory_revalidation_scheduling_test_env_keys",
+      "tests_company_directory_revalidation_scheduling_test_envkey",
+      "tests_company_directory_revalidation_scheduling_test_loadroute",
+      "tests_company_directory_revalidation_scheduling_test_mocks",
+      "tests_company_directory_revalidation_scheduling_test_restoreenv"
+    ],
+    "203": [
       "src_app_dashboard_marknadsplats_page",
       "src_app_dashboard_marknadsplats_page_activatemarketplaceserviceaction",
       "src_app_dashboard_marknadsplats_page_claimhref",
@@ -7498,7 +7510,7 @@
       "src_lib_business_profile_location_owner_establishprereleasesoletraderservicebase",
       "src_lib_company_directory_provider_activation_findproviderprofilebyorganizationnumber"
     ],
-    "205": [
+    "204": [
       "src_app_dashboard_personal_tider_page",
       "src_app_dashboard_personal_tider_page_createscheduleaction",
       "src_app_dashboard_personal_tider_page_createtimeoffaction",
@@ -7513,7 +7525,7 @@
       "src_app_dashboard_personal_tider_page_weekdaysen",
       "src_app_dashboard_personal_tider_page_weekdayssv"
     ],
-    "206": [
+    "205": [
       "src_lib_stripe_getstripepriceid",
       "src_lib_stripe_runtime_config",
       "src_lib_stripe_runtime_config_isresolvedstripetestmode",
@@ -7528,7 +7540,7 @@
       "src_lib_stripe_runtime_config_trimmed",
       "src_lib_stripe_runtime_config_webhooksecret"
     ],
-    "207": [
+    "206": [
       "tests_marketplace_guest_wave_cap_test",
       "tests_marketplace_guest_wave_cap_test_createlegacyinvitationtable",
       "tests_marketplace_guest_wave_cap_test_createlegacysuppressiontable",
@@ -7543,7 +7555,7 @@
       "tests_marketplace_guest_wave_cap_test_transactionalinsert",
       "tests_marketplace_guest_wave_cap_test_waitforpostgres"
     ],
-    "208": [
+    "207": [
       "scripts_ci_scope_plan",
       "scripts_ci_scope_plan_classifyciscope",
       "scripts_ci_scope_plan_executionfor",
@@ -7557,7 +7569,7 @@
       "scripts_ci_scope_plan_planresult",
       "scripts_ci_scope_plan_uniquesorted"
     ],
-    "209": [
+    "208": [
       "scripts_maria_production_booking_preflight",
       "scripts_maria_production_booking_preflight_inspectmariaproductionbookingdatabase",
       "scripts_maria_production_booking_preflight_main",
@@ -7571,21 +7583,7 @@
       "scripts_maria_production_booking_preflight_test_referenceintegrityready",
       "scripts_maria_production_booking_preflight_test_schemaready"
     ],
-    "210": [
-      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test",
-      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_collectelements",
-      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_detail",
-      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_getstatusaction",
-      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_getstatusretryaction",
-      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_nodeprops",
-      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_runtime",
-      "src_app_dashboard_bokningar_id_maria_status_missing_booking_behavior_test_statusform",
-      "src_components_dashboard_maria_reschedule_email_retry_button",
-      "src_components_dashboard_maria_reschedule_email_retry_button_mariarescheduleemailretrybutton",
-      "src_components_dashboard_maria_status_email_retry_button",
-      "src_components_dashboard_maria_status_email_retry_button_mariastatusemailretrybutton"
-    ],
-    "211": [
+    "209": [
       "src_app_logga_in_loginform",
       "src_app_logga_in_loginform_copy",
       "src_app_logga_in_loginform_loginform",
@@ -7599,7 +7597,7 @@
       "src_lib_claim_login_return_resolvesafeclaimloginnext",
       "src_lib_claim_login_return_singlevalue"
     ],
-    "212": [
+    "210": [
       "src_app_admin_audit_page",
       "src_app_admin_audit_page_adminauditpage",
       "src_app_admin_audit_page_formatauditvalue",
@@ -7612,7 +7610,7 @@
       "src_lib_admin_audit_safetext",
       "src_lib_admin_audit_safeuuid"
     ],
-    "213": [
+    "211": [
       "src_app_admin_status_page",
       "src_app_admin_status_page_dynamic",
       "src_app_admin_status_page_page",
@@ -7625,7 +7623,7 @@
       "src_lib_admin_operations_health_toboolean",
       "src_lib_admin_operations_health_tonumber"
     ],
-    "214": [
+    "212": [
       "src_app_api_public_directory_category_image_category_route",
       "src_app_api_public_directory_category_image_category_route_categories",
       "src_app_api_public_directory_category_image_category_route_categorymark",
@@ -7638,7 +7636,7 @@
       "tests_company_directory_category_image_test_collectrenderedtext",
       "tests_company_directory_category_image_test_mocks"
     ],
-    "215": [
+    "213": [
       "src_app_en_for_business_page",
       "src_app_en_for_business_page_englishforbusinesspage",
       "src_app_en_for_business_page_metadata",
@@ -7651,7 +7649,7 @@
       "src_components_marketplace_business_home_copy",
       "src_components_marketplace_business_home_icons"
     ],
-    "216": [
+    "214": [
       "src_lib_dashboard_availability_blocks_maria_production_test",
       "src_lib_dashboard_availability_blocks_maria_production_test_fixture",
       "src_lib_dashboard_availability_blocks_maria_production_test_recurring",
@@ -7664,7 +7662,7 @@
       "src_lib_dashboard_availability_management_getdashboardavailabilityblocks",
       "src_lib_dashboard_availability_management_requiremanageraccess"
     ],
-    "217": [
+    "215": [
       "tests_company_directory_full_revalidation_contract_test",
       "tests_company_directory_full_revalidation_contract_test_candidate",
       "tests_company_directory_full_revalidation_contract_test_configureworker",
@@ -7677,7 +7675,7 @@
       "tests_company_directory_full_revalidation_contract_test_transport",
       "tests_company_directory_full_revalidation_contract_test_workplace"
     ],
-    "218": [
+    "216": [
       "tests_company_directory_full_revalidation_inactive_scb_integration_test",
       "tests_company_directory_full_revalidation_inactive_scb_integration_test_docker",
       "tests_company_directory_full_revalidation_inactive_scb_integration_test_mocks",
@@ -7690,7 +7688,7 @@
       "tests_company_directory_full_revalidation_inactive_scb_integration_test_transport",
       "tests_company_directory_full_revalidation_inactive_scb_integration_test_waitforpostgres"
     ],
-    "219": [
+    "217": [
       "tests_company_directory_full_revalidation_priority_integration_test",
       "tests_company_directory_full_revalidation_priority_integration_test_docker",
       "tests_company_directory_full_revalidation_priority_integration_test_latestcursor",
@@ -7703,7 +7701,7 @@
       "tests_company_directory_full_revalidation_priority_integration_test_transport",
       "tests_company_directory_full_revalidation_priority_integration_test_waitforpostgres"
     ],
-    "220": [
+    "218": [
       "tests_marketplace_guest_runtime_hardening_postgres_test",
       "tests_marketplace_guest_runtime_hardening_postgres_test_applymigrationfile",
       "tests_marketplace_guest_runtime_hardening_postgres_test_docker",
@@ -7716,7 +7714,7 @@
       "tests_marketplace_guest_runtime_hardening_postgres_test_tokenhash",
       "tests_marketplace_guest_runtime_hardening_postgres_test_waitforpostgres"
     ],
-    "221": [
+    "219": [
       "tests_supervisor_review_policy_contract_test",
       "tests_supervisor_review_policy_contract_test_availabilityfilters",
       "tests_supervisor_review_policy_contract_test_block",
@@ -7729,7 +7727,7 @@
       "tests_supervisor_review_policy_contract_test_wakeup",
       "tests_supervisor_review_policy_contract_test_wakeuppolicy"
     ],
-    "222": [
+    "220": [
       "src_app_admin_foretag_directory_oauth_diagnostic_page",
       "src_app_admin_foretag_directory_oauth_diagnostic_page_diagnosticresult",
       "src_app_admin_foretag_directory_oauth_diagnostic_page_dynamic",
@@ -7741,7 +7739,7 @@
       "src_app_admin_foretag_directory_oauth_diagnostic_page_saferesponsedetail",
       "src_app_admin_foretag_directory_oauth_diagnostic_page_safetext"
     ],
-    "223": [
+    "221": [
       "src_app_aktivera_token_actions",
       "src_app_aktivera_token_actions_activateworkspaceaction",
       "src_app_aktivera_token_actions_passwordschema",
@@ -7753,7 +7751,7 @@
       "src_features_company_workspace_invitation_result",
       "src_lib_auth_locale_authredirecthref"
     ],
-    "224": [
+    "222": [
       "src_app_demo_page",
       "src_app_demo_page_demopage",
       "src_app_demo_page_metadata",
@@ -7765,7 +7763,7 @@
       "src_components_marketing_marketing_demo_demostep",
       "src_components_marketing_marketing_demo_marketingdemo"
     ],
-    "225": [
+    "223": [
       "src_app_offert_jobb_token_page",
       "src_app_offert_jobb_token_page_actionfeedback",
       "src_app_offert_jobb_token_page_actionmessage",
@@ -7777,7 +7775,7 @@
       "src_app_offert_jobb_token_page_marketplaceproviderjobpage",
       "src_app_offert_jobb_token_page_metadata"
     ],
-    "226": [
+    "224": [
       "src_components_analytics_analytics_consent_control",
       "src_components_analytics_analytics_consent_control_analyticsconsentbrand",
       "src_components_analytics_analytics_consent_control_analyticsconsentcontrol",
@@ -7789,7 +7787,7 @@
       "src_lib_analytics_posthog_privacy_persistanalyticsconsent",
       "src_lib_analytics_posthog_privacy_persistedanalyticsconsentstate"
     ],
-    "227": [
+    "225": [
       "src_features_quote_request_directory_prefill",
       "src_features_quote_request_directory_prefill_categorymap",
       "src_features_quote_request_directory_prefill_directoryquoteinput",
@@ -7801,7 +7799,7 @@
       "tests_quote_request_directory_prefill_test",
       "tests_quote_request_directory_prefill_test_directorycases"
     ],
-    "228": [
+    "226": [
       "src_lib_company_directory_public_profile_extras",
       "src_lib_company_directory_public_profile_extras_compatibilityerror",
       "src_lib_company_directory_public_profile_extras_empty_extras",
@@ -7813,7 +7811,7 @@
       "src_lib_company_directory_public_profile_extras_publicdirectoryprofileservicearea",
       "src_lib_company_directory_public_profile_extras_text"
     ],
-    "229": [
+    "227": [
       "src_lib_company_directory_scb_provider_scbcompanyregistryenrichment",
       "tests_company_directory_scb_workplace_projection_contract_test",
       "tests_company_directory_scb_workplace_projection_contract_test_docker",
@@ -7825,7 +7823,7 @@
       "tests_company_directory_scb_workplace_projection_contract_test_waitforpostgres",
       "tests_company_directory_scb_workplace_projection_contract_test_workplace"
     ],
-    "230": [
+    "228": [
       "src_lib_quote_request_lifecycle",
       "src_lib_quote_request_lifecycle_quote_request_matching_delivery_statuses",
       "src_lib_quote_request_lifecycle_quoterequestmatchingdeliverystatus",
@@ -7837,7 +7835,7 @@
       "tests_quote_request_matching_lifecycle_test",
       "tests_quote_request_matching_lifecycle_test_mocks"
     ],
-    "231": [
+    "229": [
       "src_lib_workspace_marketplace_history",
       "src_lib_workspace_marketplace_history_compatibilityerror",
       "src_lib_workspace_marketplace_history_getworkspacemarketplacehistory",
@@ -7849,7 +7847,7 @@
       "tests_workspace_marketplace_claim_history_test_querytext",
       "tests_workspace_marketplace_claim_history_test_sqlresponses"
     ],
-    "232": [
+    "230": [
       "tests_business_profile_location_owner_postgres_integration_test",
       "tests_business_profile_location_owner_postgres_integration_test_createpostgressqladapter",
       "tests_business_profile_location_owner_postgres_integration_test_createquerybarrier",
@@ -7861,7 +7859,7 @@
       "tests_business_profile_location_owner_postgres_integration_test_taggedquery",
       "tests_business_profile_location_owner_postgres_integration_test_waitforpostgres"
     ],
-    "233": [
+    "231": [
       "tests_marketplace_guest_final_hardening_postgres_test",
       "tests_marketplace_guest_final_hardening_postgres_test_applymigration",
       "tests_marketplace_guest_final_hardening_postgres_test_baseline",
@@ -7873,7 +7871,7 @@
       "tests_marketplace_guest_final_hardening_postgres_test_migrationfiles",
       "tests_marketplace_guest_final_hardening_postgres_test_waitforpostgres"
     ],
-    "234": [
+    "232": [
       "tests_preview_safe_smoke_workflow_test",
       "tests_preview_safe_smoke_workflow_test_asrecord",
       "tests_preview_safe_smoke_workflow_test_jobs",
@@ -7885,7 +7883,7 @@
       "tests_preview_safe_smoke_workflow_test_workflow",
       "tests_preview_safe_smoke_workflow_test_yamlrecord"
     ],
-    "235": [
+    "233": [
       "src_app_betala_token_page",
       "src_app_betala_token_page_copy",
       "src_app_betala_token_page_dynamic",
@@ -7896,7 +7894,7 @@
       "src_app_betala_token_page_paymenthref",
       "src_app_betala_token_page_publicpaymentpage"
     ],
-    "236": [
+    "234": [
       "src_app_preview_bolagsverket_diagnostic_page",
       "src_app_preview_bolagsverket_diagnostic_page_dynamic",
       "src_app_preview_bolagsverket_diagnostic_page_fullstring",
@@ -7907,7 +7905,7 @@
       "src_app_preview_bolagsverket_diagnostic_page_saferesponsedetail",
       "src_app_preview_bolagsverket_diagnostic_page_safetext"
     ],
-    "237": [
+    "235": [
       "src_features_admin_actions",
       "src_features_admin_actions_updatequoterequeststatus",
       "src_features_admin_quote_request_status",
@@ -7918,7 +7916,7 @@
       "src_features_admin_quote_request_status_quoterequeststatussql",
       "tests_admin_quote_status_audit_test"
     ],
-    "238": [
+    "236": [
       "src_features_email_lead_email_entry",
       "src_features_email_lead_email_entry_brevoresponse",
       "src_features_email_lead_email_entry_buildprimeviewbookingstatusemail",
@@ -7929,7 +7927,7 @@
       "src_features_email_lead_email_entry_sendbookingstatusemail",
       "src_features_email_lead_email_entry_sendbookingstatusemailinput"
     ],
-    "239": [
+    "237": [
       "src_lib_company_directory_provider_activation_providersoletraderprofilecanreleasemarketplace",
       "tests_company_directory_sole_trader_marketplace_release_test",
       "tests_company_directory_sole_trader_marketplace_release_test_blockedsoletraderprofile",
@@ -7940,7 +7938,7 @@
       "tests_company_directory_sole_trader_marketplace_release_test_pendingmanualreview",
       "tests_company_directory_sole_trader_marketplace_release_test_querytext"
     ],
-    "240": [
+    "238": [
       "tests_company_directory_category_policy_revalidation_test",
       "tests_company_directory_category_policy_revalidation_test_candidate",
       "tests_company_directory_category_policy_revalidation_test_candidatestatus",
@@ -7951,7 +7949,7 @@
       "tests_company_directory_category_policy_revalidation_test_sqlcalls",
       "tests_company_directory_category_policy_revalidation_test_sqlresponder"
     ],
-    "241": [
+    "239": [
       "tests_company_directory_full_revalidation_batch_cap_test",
       "tests_company_directory_full_revalidation_batch_cap_test_candidate",
       "tests_company_directory_full_revalidation_batch_cap_test_evaluation",
@@ -7962,7 +7960,7 @@
       "tests_company_directory_public_search_workplace_integration_test_prepareclaimeddisclosure",
       "tests_marketplace_full_loop_postgres_test_insertauthorityraceinvitation"
     ],
-    "242": [
+    "240": [
       "tests_company_directory_marketplace_claim_conversion_test",
       "tests_company_directory_marketplace_claim_conversion_test_baseclaimrow",
       "tests_company_directory_marketplace_claim_conversion_test_mocks",
@@ -7973,7 +7971,7 @@
       "tests_company_directory_marketplace_claim_conversion_test_sqlscenario",
       "tests_company_directory_marketplace_claim_conversion_test_verifiedevidence"
     ],
-    "243": [
+    "241": [
       "tests_company_directory_marketplace_smoke_followup_test",
       "tests_company_directory_marketplace_smoke_followup_test_access",
       "tests_company_directory_marketplace_smoke_followup_test_linkedprofilesql",
@@ -7984,7 +7982,7 @@
       "tests_company_directory_marketplace_smoke_followup_test_renderedtext",
       "tests_company_directory_marketplace_smoke_followup_test_walkreacttree"
     ],
-    "244": [
+    "242": [
       "tests_company_directory_sole_trader_upstream_retry_test",
       "tests_company_directory_sole_trader_upstream_retry_test_activerecord",
       "tests_company_directory_sole_trader_upstream_retry_test_createsqlmock",
@@ -7995,7 +7993,7 @@
       "tests_company_directory_sole_trader_upstream_retry_test_producererror",
       "tests_company_directory_sole_trader_upstream_retry_test_response"
     ],
-    "245": [
+    "243": [
       "tests_marketplace_advertising_dispatch_contract_test",
       "tests_marketplace_advertising_dispatch_contract_test_createsql",
       "tests_marketplace_advertising_dispatch_contract_test_eligiblerow",
@@ -8006,7 +8004,7 @@
       "tests_marketplace_advertising_dispatch_contract_test_mocks",
       "tests_marketplace_advertising_dispatch_contract_test_querytext"
     ],
-    "246": [
+    "244": [
       "e2e_playwright_config",
       "e2e_playwright_config_configdir",
       "e2e_playwright_config_islocal",
@@ -8016,7 +8014,7 @@
       "e2e_playwright_config_productionhosts",
       "e2e_playwright_config_repositoryroot"
     ],
-    "247": [
+    "245": [
       "src_app_admin_foretag_directory_scb_page",
       "src_app_admin_foretag_directory_scb_page_companydirectoryscbadminpage",
       "src_app_admin_foretag_directory_scb_page_dynamic",
@@ -8026,7 +8024,7 @@
       "src_app_admin_foretag_directory_scb_page_resultmessages",
       "src_app_admin_foretag_directory_scb_page_text"
     ],
-    "248": [
+    "246": [
       "src_app_admin_workspaces_workspaceid_page",
       "src_app_admin_workspaces_workspaceid_page_adminworkspaceoverviewpage",
       "src_app_admin_workspaces_workspaceid_page_featureactionform",
@@ -8036,17 +8034,7 @@
       "src_lib_admin_workspace_overview_getadminworkspaceoverview",
       "src_lib_admin_workspace_overview_isuuid"
     ],
-    "249": [
-      "src_app_api_admin_marketplace_guest_invite_test_route",
-      "src_app_api_admin_marketplace_guest_invite_test_route_post",
-      "src_app_api_admin_marketplace_guest_invite_test_route_redirecttotestresult",
-      "src_app_api_admin_marketplace_guest_invite_test_route_sameorigin",
-      "tests_marketplace_guest_test_invite_route_test",
-      "tests_marketplace_guest_test_invite_route_test_mocks",
-      "tests_marketplace_guest_test_invite_route_test_testrequest",
-      "tests_marketplace_guest_test_invite_route_test_teststatus"
-    ],
-    "250": [
+    "247": [
       "src_app_api_integrations_chat_lead_route",
       "src_app_api_integrations_chat_lead_route_chatleadpayload",
       "src_app_api_integrations_chat_lead_route_hasvalidsecret",
@@ -8056,7 +8044,7 @@
       "src_app_api_integrations_chat_lead_route_runtime",
       "src_app_api_integrations_chat_lead_route_text"
     ],
-    "251": [
+    "248": [
       "src_app_fa_offert_page",
       "src_app_fa_offert_page_metadata",
       "src_app_fa_offert_page_queryvalue",
@@ -8066,7 +8054,7 @@
       "src_features_quote_request_quote_request_form_quoterequestform",
       "src_features_quote_request_schema_quoterequestprefill"
     ],
-    "252": [
+    "249": [
       "src_components_analytics_primeview_google_ads_analytics",
       "src_components_analytics_primeview_google_ads_analytics_currentconsent",
       "src_components_analytics_primeview_google_ads_analytics_ensuregoogletagqueue",
@@ -8076,7 +8064,7 @@
       "src_lib_analytics_posthog_privacy_analytics_consent_changed_event",
       "src_lib_analytics_posthog_privacy_analyticsconsentstate"
     ],
-    "253": [
+    "250": [
       "tests_marketplace_guest_opt_out_history_postgres_test",
       "tests_marketplace_guest_opt_out_history_postgres_test_applymigration",
       "tests_marketplace_guest_opt_out_history_postgres_test_baseline",
@@ -8086,7 +8074,7 @@
       "tests_marketplace_guest_opt_out_history_postgres_test_migrationfiles",
       "tests_marketplace_guest_opt_out_history_postgres_test_waitforpostgres"
     ],
-    "254": [
+    "251": [
       "tests_v1_launch_evidence_contract_test",
       "tests_v1_launch_evidence_contract_test_contract",
       "tests_v1_launch_evidence_contract_test_contractpath",
@@ -8096,7 +8084,7 @@
       "tests_v1_launch_evidence_contract_test_v1contract",
       "tests_v1_launch_evidence_contract_test_v1criterion"
     ],
-    "255": [
+    "252": [
       "package_scripts",
       "package_scripts_build",
       "package_scripts_dev",
@@ -8105,7 +8093,7 @@
       "package_scripts_test",
       "package_scripts_typecheck"
     ],
-    "256": [
+    "253": [
       "src_app_admin_foretag_directory_search_preview_review_page",
       "src_app_admin_foretag_directory_search_preview_review_page_directorygeocodingreviewpage",
       "src_app_admin_foretag_directory_search_preview_review_page_dynamic",
@@ -8114,7 +8102,7 @@
       "src_lib_company_directory_geocoding_directory_geocoding_retryable_v2_failures",
       "src_lib_company_directory_geocoding_directory_geocoding_terminal_failure_patterns"
     ],
-    "257": [
+    "254": [
       "src_app_dashboard_marknadsplats_claim_paid_cta",
       "src_app_dashboard_marknadsplats_claim_paid_cta_marketplaceclaimpaidcta",
       "src_lib_marketplace_claim_paid_cta",
@@ -8123,7 +8111,7 @@
       "src_lib_marketplace_claim_paid_cta_normalizemarketplaceclaimpaidctalocale",
       "tests_marketplace_claim_paid_cta_test"
     ],
-    "258": [
+    "255": [
       "src_lib_dashboard_booking_detail_db",
       "src_lib_dashboard_booking_detail_db_connectionstring",
       "src_lib_dashboard_booking_detail_db_getdashboardbookingdetailinstockholm",
@@ -8132,7 +8120,7 @@
       "src_lib_dashboard_booking_detail_db_toworkspacedatetext",
       "src_lib_dashboard_db_dashboardbookingdetail"
     ],
-    "259": [
+    "256": [
       "tests_business_profile_service_base_verification_test",
       "tests_business_profile_service_base_verification_test_createsqlmock",
       "tests_business_profile_service_base_verification_test_mocks",
@@ -8141,7 +8129,7 @@
       "tests_business_profile_service_base_verification_test_querytext",
       "tests_business_profile_service_base_verification_test_servicebaseinput"
     ],
-    "260": [
+    "257": [
       "tests_company_directory_public_cache_mutation_contract_test",
       "tests_company_directory_public_cache_mutation_contract_test_adminclaimsql",
       "tests_company_directory_public_cache_mutation_contract_test_cronrequest",
@@ -8150,7 +8138,7 @@
       "tests_company_directory_public_cache_mutation_contract_test_publicationsql",
       "tests_company_directory_public_cache_mutation_contract_test_publishedrevalidationsql"
     ],
-    "261": [
+    "258": [
       "tests_dashboard_marketplace_service_base_behavior_test",
       "tests_dashboard_marketplace_service_base_behavior_test_activationformaction",
       "tests_dashboard_marketplace_service_base_behavior_test_activationstate",
@@ -8159,7 +8147,7 @@
       "tests_dashboard_marketplace_service_base_behavior_test_renderedtext",
       "tests_dashboard_marketplace_service_base_behavior_test_walk"
     ],
-    "262": [
+    "259": [
       "tests_preview_marketplace_browser_workflow_contract_test",
       "tests_preview_marketplace_browser_workflow_contract_test_permissionsfrom",
       "tests_preview_marketplace_browser_workflow_contract_test_playwrightconfig",
@@ -8168,7 +8156,7 @@
       "tests_preview_marketplace_browser_workflow_contract_test_toplevelpermissions",
       "tests_preview_marketplace_browser_workflow_contract_test_workflow"
     ],
-    "263": [
+    "260": [
       "tests_preview_marketplace_fixture_route_test",
       "tests_preview_marketplace_fixture_route_test_databasekeys",
       "tests_preview_marketplace_fixture_route_test_mocks",
@@ -8177,7 +8165,7 @@
       "tests_preview_marketplace_fixture_route_test_restoredatabaseenv",
       "tests_preview_marketplace_fixture_route_test_suiterunid"
     ],
-    "264": [
+    "261": [
       "tests_supervisor_worker_handoff_large_state_test",
       "tests_supervisor_worker_handoff_large_state_test_dispatchevidence",
       "tests_supervisor_worker_handoff_large_state_test_occurrences",
@@ -8186,7 +8174,7 @@
       "tests_supervisor_worker_handoff_large_state_test_workflowsource",
       "tests_supervisor_worker_handoff_large_state_test_workflowstepscript"
     ],
-    "265": [
+    "262": [
       "e2e_tests_primeview_booking_address_e2e",
       "e2e_tests_primeview_booking_address_e2e_completenativerequirements",
       "e2e_tests_primeview_booking_address_e2e_exerciseaddressvalidation",
@@ -8194,7 +8182,7 @@
       "e2e_tests_primeview_booking_address_e2e_openbooking",
       "e2e_tests_primeview_booking_address_e2e_requestnativesubmit"
     ],
-    "266": [
+    "263": [
       "next_config",
       "next_config_nextconfig",
       "src_lib_security_response_headers",
@@ -8202,7 +8190,7 @@
       "tests_security_response_headers_test",
       "tests_security_response_headers_test_headermap"
     ],
-    "267": [
+    "264": [
       "package",
       "package_engines",
       "package_engines_node",
@@ -8210,7 +8198,15 @@
       "package_private",
       "package_version"
     ],
-    "268": [
+    "265": [
+      "src_app_admin_foretag_claims_sole_trader_page",
+      "src_app_admin_foretag_claims_sole_trader_page_date",
+      "src_app_admin_foretag_claims_sole_trader_page_dynamic",
+      "src_app_admin_foretag_claims_sole_trader_page_soletraderclaimspage",
+      "src_lib_company_directory_sole_trader_admin",
+      "src_lib_company_directory_sole_trader_admin_listpendingsoletraderdirectoryclaims"
+    ],
+    "266": [
       "src_app_preview_admin_setup_page",
       "src_app_preview_admin_setup_page_dynamic",
       "src_app_preview_admin_setup_page_metadata",
@@ -8218,7 +8214,7 @@
       "src_app_preview_admin_setup_previewadminsetupform",
       "src_app_preview_admin_setup_previewadminsetupform_previewadminsetupform"
     ],
-    "269": [
+    "267": [
       "src_features_email_customer_booking_portal_email",
       "src_features_email_customer_booking_portal_email_brevoresponse",
       "src_features_email_customer_booking_portal_email_escapehtml",
@@ -8226,7 +8222,7 @@
       "src_features_email_customer_booking_portal_email_sendcustomerbookingportalemail",
       "src_features_email_customer_booking_portal_email_sendcustomerbookingportalemailinput"
     ],
-    "270": [
+    "268": [
       "tests_company_directory_public_ux_2_test",
       "tests_company_directory_public_ux_2_test_profile",
       "tests_company_directory_public_ux_2_test_results",
@@ -8234,7 +8230,7 @@
       "tests_company_directory_public_ux_2_test_searchpage",
       "tests_company_directory_public_ux_2_test_source"
     ],
-    "271": [
+    "269": [
       "tests_company_directory_sole_trader_partial_source_errors_test",
       "tests_company_directory_sole_trader_partial_source_errors_test_activerecord",
       "tests_company_directory_sole_trader_partial_source_errors_test_createsqlmock",
@@ -8242,7 +8238,7 @@
       "tests_company_directory_sole_trader_partial_source_errors_test_mocks",
       "tests_company_directory_sole_trader_partial_source_errors_test_sourceerror"
     ],
-    "272": [
+    "270": [
       "tests_dashboard_leads_rls_postgres_integration_test",
       "tests_dashboard_leads_rls_postgres_integration_test_applymigration",
       "tests_dashboard_leads_rls_postgres_integration_test_docker",
@@ -8250,7 +8246,7 @@
       "tests_dashboard_leads_rls_postgres_integration_test_runastenant",
       "tests_dashboard_leads_rls_postgres_integration_test_waitforpostgres"
     ],
-    "273": [
+    "271": [
       "tests_maria_fractional_prices_test",
       "tests_maria_fractional_prices_test_mariayear",
       "tests_maria_fractional_prices_test_normalspaces",
@@ -8258,7 +8254,7 @@
       "tests_maria_fractional_prices_test_parseanddisplay",
       "tests_maria_fractional_prices_test_segment"
     ],
-    "274": [
+    "272": [
       "tests_maria_public_host_booking_closed_test",
       "tests_maria_public_host_booking_closed_test_button",
       "tests_maria_public_host_booking_closed_test_html",
@@ -8266,7 +8262,7 @@
       "tests_maria_public_host_booking_closed_test_segment",
       "tests_maria_public_host_booking_closed_test_select"
     ],
-    "275": [
+    "273": [
       "tests_marketplace_guest_final_review_regressions_test",
       "tests_marketplace_guest_final_review_regressions_test_baseline",
       "tests_marketplace_guest_final_review_regressions_test_migration",
@@ -8274,7 +8270,7 @@
       "tests_marketplace_guest_final_review_regressions_test_runtimeeligibility",
       "tests_marketplace_guest_final_review_regressions_test_statusvalidation"
     ],
-    "276": [
+    "274": [
       "tests_preview_marketplace_email_reader_route_test",
       "tests_preview_marketplace_email_reader_route_test_customerrunid",
       "tests_preview_marketplace_email_reader_route_test_emailrequest",
@@ -8282,7 +8278,7 @@
       "tests_preview_marketplace_email_reader_route_test_mocks",
       "tests_preview_marketplace_email_reader_route_test_suiterunid"
     ],
-    "277": [
+    "275": [
       "tests_workspace_service_directory_identity_test",
       "tests_workspace_service_directory_identity_test_migration",
       "tests_workspace_service_directory_identity_test_provideractivation",
@@ -8290,786 +8286,786 @@
       "tests_workspace_service_directory_identity_test_servicesdb",
       "tests_workspace_service_directory_identity_test_source"
     ],
-    "278": [
+    "276": [
       "e2e_tests_preview_marketplace_lifecycle_e2e",
       "e2e_tests_preview_marketplace_lifecycle_e2e_lifecycle",
       "e2e_tests_preview_marketplace_lifecycle_e2e_lifecycleready",
       "e2e_tests_preview_marketplace_lifecycle_e2e_rematch",
       "e2e_tests_preview_marketplace_lifecycle_e2e_rematchready"
     ],
-    "279": [
+    "277": [
       "e2e_tests_public_critical_flows_e2e",
       "e2e_tests_public_critical_flows_e2e_advancequotetolocation",
       "e2e_tests_public_critical_flows_e2e_expectsmartdetails",
       "e2e_tests_public_critical_flows_e2e_fillrequiredsmartdetails",
       "e2e_tests_public_critical_flows_e2e_getcurrentposition"
     ],
-    "280": [
+    "278": [
       "scripts_p22k_run_production_migration_template",
       "scripts_p22k_run_production_migration_template_exittemplateonly",
       "scripts_p22k_run_production_migration_template_migration_files",
       "scripts_p22k_run_production_migration_template_printtemplatesummary",
       "scripts_p22k_run_production_migration_template_rationale_7"
     ],
-    "281": [
+    "279": [
       "src_app_demo_primeview_gallery_navigation",
       "src_app_demo_primeview_gallery_navigation_navigationtarget",
       "src_app_demo_primeview_gallery_navigation_primeviewgallerynavigation",
       "src_app_demo_primeview_layout",
       "src_app_demo_primeview_layout_primeviewlayout"
     ],
-    "282": [
+    "280": [
       "src_features_admin_session",
       "src_features_admin_session_admin_cookie_max_age",
       "src_features_admin_session_admin_cookie_name",
       "src_features_admin_session_hasadminsession",
       "src_features_admin_session_isvalidadmincode"
     ],
-    "283": [
+    "281": [
       "src_lib_restaurant_image_type",
       "src_lib_restaurant_image_type_ascii",
       "src_lib_restaurant_image_type_detectrestaurantimagemime",
       "src_lib_restaurant_image_type_restaurantimagemime",
       "src_lib_restaurant_image_type_test"
     ],
-    "284": [
+    "282": [
       "src_lib_workspace_feature_catalog",
       "src_lib_workspace_feature_catalog_isworkspacefeaturekey",
       "src_lib_workspace_feature_catalog_workspacefeaturecatalog",
       "src_lib_workspace_feature_catalog_workspacefeaturekey",
       "src_lib_workspace_feature_catalog_workspacefeaturekeys"
     ],
-    "285": [
+    "283": [
       "tests_company_directory_projection_repairs_contract_test",
       "tests_company_directory_projection_repairs_contract_test_baseline_migration_paths",
       "tests_company_directory_projection_repairs_contract_test_docker",
       "tests_company_directory_projection_repairs_contract_test_resetschemafromcommittedmigrations",
       "tests_company_directory_projection_repairs_contract_test_waitforpostgres"
     ],
-    "286": [
+    "284": [
       "tests_production_health_dispatch_control_test",
       "tests_production_health_dispatch_control_test_fakehealthmode",
       "tests_production_health_dispatch_control_test_runautomergepostmergefixture",
       "tests_production_health_dispatch_control_test_runbasehealth",
       "tests_production_health_dispatch_control_test_source"
     ],
-    "287": [
+    "285": [
       "tests_release_rollback_plan_test",
       "tests_release_rollback_plan_test_currentsha",
       "tests_release_rollback_plan_test_run",
       "tests_release_rollback_plan_test_script",
       "tests_release_rollback_plan_test_targetsha"
     ],
-    "288": [
+    "286": [
       "e2e_run_marketplace_preview_lifecycle",
       "e2e_run_marketplace_preview_lifecycle_max_playwright_attempts",
       "e2e_run_marketplace_preview_lifecycle_oidc_audience",
       "e2e_run_marketplace_preview_lifecycle_sh__entry"
     ],
-    "289": [
+    "287": [
       "e2e_tests_preview_critical_flows_e2e",
       "e2e_tests_preview_critical_flows_e2e_authconfig",
       "e2e_tests_preview_critical_flows_e2e_authready",
       "e2e_tests_preview_critical_flows_e2e_signin"
     ],
-    "290": [
+    "288": [
       "scripts_release_rollback_plan",
       "scripts_release_rollback_plan_database_change_values",
       "scripts_release_rollback_plan_main",
       "scripts_release_rollback_plan_validaterollbackplan"
     ],
-    "291": [
+    "289": [
       "src_app_anslut_foretag_page",
       "src_app_anslut_foretag_page_benefits",
       "src_app_anslut_foretag_page_joincompanypage",
       "src_app_anslut_foretag_page_metadata"
     ],
-    "292": [
+    "290": [
       "src_app_anslut_foretag_tack_page",
       "src_app_anslut_foretag_tack_page_metadata",
       "src_app_anslut_foretag_tack_page_pageprops",
       "src_app_anslut_foretag_tack_page_thankspage"
     ],
-    "293": [
+    "291": [
       "src_app_api_primeview_reviews_route",
       "src_app_api_primeview_reviews_route_dynamic",
       "src_app_api_primeview_reviews_route_post",
       "src_app_api_primeview_reviews_route_runtime"
     ],
-    "294": [
+    "292": [
       "src_app_demo_donis_trattoria_layout",
       "src_app_demo_donis_trattoria_layout_donistrattoriademolayout",
       "src_app_demo_donis_trattoria_reference_motion",
       "src_app_demo_donis_trattoria_reference_motion_referencemotion"
     ],
-    "295": [
+    "293": [
       "src_app_en_portfolio_page",
       "src_app_en_portfolio_page_englishportfoliopage",
       "src_app_en_portfolio_page_metadata",
       "src_app_en_portfolio_page_projects"
     ],
-    "296": [
+    "294": [
       "src_app_en_portfolio_primeview_page",
       "src_app_en_portfolio_primeview_page_delivered",
       "src_app_en_portfolio_primeview_page_englishprimeviewportfoliopage",
       "src_app_en_portfolio_primeview_page_metadata"
     ],
-    "297": [
+    "295": [
       "src_app_hur_det_fungerar_page",
       "src_app_hur_det_fungerar_page_howitworkspage",
       "src_app_hur_det_fungerar_page_metadata",
       "src_app_hur_det_fungerar_page_steps"
     ],
-    "298": [
+    "296": [
       "src_app_kontakt_page",
       "src_app_kontakt_page_contactpage",
       "src_app_kontakt_page_details",
       "src_app_kontakt_page_metadata"
     ],
-    "299": [
+    "297": [
       "src_app_portfolio_page",
       "src_app_portfolio_page_metadata",
       "src_app_portfolio_page_portfoliopage",
       "src_app_portfolio_page_projects"
     ],
-    "300": [
+    "298": [
       "src_app_portfolio_primeview_page",
       "src_app_portfolio_primeview_page_delivered",
       "src_app_portfolio_primeview_page_metadata",
       "src_app_portfolio_primeview_page_primeviewportfoliopage"
     ],
-    "301": [
+    "299": [
       "src_components_dashboard_dashboard_locale_boundary",
       "src_components_dashboard_dashboard_locale_boundary_dashboardlocaleboundary",
       "src_components_dashboard_dashboard_locale_boundary_translate",
       "src_components_dashboard_dashboard_locale_boundary_translations"
     ],
-    "302": [
+    "300": [
       "tests_ci_scope_plan_test",
       "tests_ci_scope_plan_test_ciscopeplan",
       "tests_ci_scope_plan_test_expectfullexecution",
       "tests_ci_scope_plan_test_plan"
     ],
-    "303": [
+    "301": [
       "tests_marketplace_customer_comparison_migration_test",
       "tests_marketplace_customer_comparison_migration_test_accessmigration",
       "tests_marketplace_customer_comparison_migration_test_accesstabletokencolumns",
       "tests_marketplace_customer_comparison_migration_test_winnerindexmigration"
     ],
-    "304": [
+    "302": [
       "tests_workspace_tenant_join_boundary_test",
       "tests_workspace_tenant_join_boundary_test_count",
       "tests_workspace_tenant_join_boundary_test_dashboardbookingreaders",
       "tests_workspace_tenant_join_boundary_test_source"
     ],
-    "305": [
+    "303": [
       "src_app_anslut_foretag_registrera_page",
       "src_app_anslut_foretag_registrera_page_page",
       "src_app_anslut_foretag_registrera_page_pageprops"
     ],
-    "306": [
+    "304": [
       "src_app_boka_julius_salong_layout",
       "src_app_boka_julius_salong_layout_juliusbookinglayout",
       "src_app_boka_julius_salong_layout_metadata"
     ],
-    "307": [
+    "305": [
       "src_app_dashboard_kalender_layout",
       "src_app_dashboard_kalender_layout_calendarlayout",
       "src_app_dashboard_kalender_layout_metadata"
     ],
-    "308": [
+    "306": [
       "src_app_en_layout",
       "src_app_en_layout_englishlayout",
       "src_app_en_layout_metadata"
     ],
-    "309": [
+    "307": [
       "src_app_og_route",
       "src_app_og_route_get",
       "src_app_og_route_runtime"
     ],
-    "310": [
+    "308": [
       "src_types_roles",
       "src_types_roles_userrole",
       "src_types_roles_userroles"
     ],
-    "311": [
+    "309": [
       "tests_business_profile_location_migration_integration_test",
       "tests_business_profile_location_migration_integration_test_docker",
       "tests_business_profile_location_migration_integration_test_waitforpostgres"
     ],
-    "312": [
+    "310": [
       "tests_company_directory_discovery_source_resolution_test",
       "tests_company_directory_discovery_source_resolution_test_resolvebulkurl",
       "tests_company_directory_discovery_source_resolution_test_workerpath"
     ],
-    "313": [
+    "311": [
       "tests_company_directory_quality_truth_migration_test",
       "tests_company_directory_quality_truth_migration_test_docker",
       "tests_company_directory_quality_truth_migration_test_waitforpostgres"
     ],
-    "314": [
+    "312": [
       "tests_dashboard_workflows_human_ux_contract_test",
       "tests_dashboard_workflows_human_ux_contract_test_between",
       "tests_dashboard_workflows_human_ux_contract_test_source"
     ],
-    "315": [
+    "313": [
       "tests_database_env_guard_test",
       "tests_database_env_guard_test_root",
       "tests_database_env_guard_test_sourcefiles"
     ],
-    "316": [
+    "314": [
       "tests_high_risk_review_outage_fallback_test",
       "tests_high_risk_review_outage_fallback_test_automerge",
       "tests_high_risk_review_outage_fallback_test_workflow"
     ],
-    "317": [
+    "315": [
       "tests_maria_no_otp_completion_test",
       "tests_maria_no_otp_completion_test_completionhelpersource",
       "tests_maria_no_otp_completion_test_html"
     ],
-    "318": [
+    "316": [
       "tests_pg_client_process_id_d",
       "tests_pg_client_process_id_d_client",
       "tests_pg_client_process_id_d_pg"
     ],
-    "319": [
+    "317": [
       "tests_preview_marketplace_browser_e2e_scope_test",
       "tests_preview_marketplace_browser_e2e_scope_test_fixturesource",
       "tests_preview_marketplace_browser_e2e_scope_test_source"
     ],
-    "320": [
+    "318": [
       "tests_preview_marketplace_oidc_retry_test",
       "tests_preview_marketplace_oidc_retry_test_executable",
       "tests_preview_marketplace_oidc_retry_test_scriptpath"
     ],
-    "321": [
+    "319": [
       "e2e_tests_mobile_pwa_auth_language_e2e",
       "e2e_tests_mobile_pwa_auth_language_e2e_queryvalue"
     ],
-    "322": [
+    "320": [
       "e2e_tests_public_nearby_geolocation_e2e",
       "e2e_tests_public_nearby_geolocation_e2e_getcurrentposition"
     ],
-    "323": [
+    "321": [
       "eslint_config",
       "eslint_config_eslintconfig"
     ],
-    "324": [
+    "322": [
       "lucide_react",
       "package_dependencies_lucide_react"
     ],
-    "325": [
+    "323": [
       "next",
       "package_dependencies_next"
     ],
-    "326": [
+    "324": [
       "package_dependencies_pdf_lib",
       "pdf_lib"
     ],
-    "327": [
+    "325": [
       "package_dependencies_react_dom",
       "react_dom"
     ],
-    "328": [
+    "326": [
       "package_dependencies_stripe",
       "stripe"
     ],
-    "329": [
+    "327": [
       "package_devdependencies_typescript",
       "typescript"
     ],
-    "330": [
+    "328": [
       "postcss_config",
       "postcss_config_config"
     ],
-    "331": [
+    "329": [
       "scripts_production_base_health",
       "scripts_production_base_health_sh__entry"
     ],
-    "332": [
+    "330": [
       "scripts_validate_sonarqube_config",
       "scripts_validate_sonarqube_config_fail"
     ],
-    "333": [
+    "331": [
       "src_app_admin_foretag_hantera_page",
       "src_app_admin_foretag_hantera_page_page"
     ],
-    "334": [
+    "332": [
       "src_app_admin_marketplace_layout",
       "src_app_admin_marketplace_layout_marketplaceadminlayout"
     ],
-    "335": [
+    "333": [
       "src_app_boka_julius_salong_manifest_webmanifest_route",
       "src_app_boka_julius_salong_manifest_webmanifest_route_get"
     ],
-    "336": [
+    "334": [
       "src_app_dashboard_ai_assistent_layout",
       "src_app_dashboard_ai_assistent_layout_aiassistantlayout"
     ],
-    "337": [
+    "335": [
       "src_app_dashboard_analys_layout",
       "src_app_dashboard_analys_layout_analyticslayout"
     ],
-    "338": [
+    "336": [
       "src_app_dashboard_installningar_foretagssida_layout",
       "src_app_dashboard_installningar_foretagssida_layout_businesswebsitelayout"
     ],
-    "339": [
+    "337": [
       "src_app_dashboard_installningar_funktioner_layout",
       "src_app_dashboard_installningar_funktioner_layout_featuresettingslayout"
     ],
-    "340": [
+    "338": [
       "src_app_dashboard_installningar_paminnelser_layout",
       "src_app_dashboard_installningar_paminnelser_layout_remindersettingslayout"
     ],
-    "341": [
+    "339": [
       "src_app_dashboard_installningar_utseende_layout",
       "src_app_dashboard_installningar_utseende_layout_appearancelayout"
     ],
-    "342": [
+    "340": [
       "src_app_dashboard_kalender_manifest_webmanifest_route",
       "src_app_dashboard_kalender_manifest_webmanifest_route_get"
     ],
-    "343": [
+    "341": [
       "src_app_dashboard_onboarding_layout",
       "src_app_dashboard_onboarding_layout_onboardinglayout"
     ],
-    "344": [
+    "342": [
       "src_app_dashboard_personal_layout",
       "src_app_dashboard_personal_layout_stafflayout"
     ],
-    "345": [
+    "343": [
       "src_app_dashboard_personal_tider_error",
       "src_app_dashboard_personal_tider_error_errorstate"
     ],
-    "346": [
+    "344": [
       "src_app_dashboard_personal_tider_loading",
       "src_app_dashboard_personal_tider_loading_loading"
     ],
-    "347": [
+    "345": [
       "src_app_dashboard_uppdrag_layout",
       "src_app_dashboard_uppdrag_layout_servicejobslayout"
     ],
-    "348": [
+    "346": [
       "src_app_en_features_page",
       "src_app_en_features_page_featuresaliaspage"
     ],
-    "349": [
+    "347": [
       "src_app_foretag_listad_publicdirectorysearchform",
       "src_app_foretag_listad_publicdirectorysearchform_publicdirectorysearchform"
     ],
-    "350": [
+    "348": [
       "src_app_funktioner_page",
       "src_app_funktioner_page_featuresaliaspage"
     ],
-    "351": [
+    "349": [
       "src_app_manifest",
       "src_app_manifest_manifest"
     ],
-    "352": [
+    "350": [
       "src_lib_company_directory_engine_publication_test",
       "src_lib_company_directory_engine_publication_test_enginesource"
     ],
-    "353": [
+    "351": [
       "src_lib_company_directory_full_revalidation_sql_test",
       "src_lib_company_directory_full_revalidation_sql_test_revalidationsource"
     ],
-    "354": [
+    "352": [
       "tests_admin_audit_contract_test",
       "tests_admin_audit_contract_test_source"
     ],
-    "355": [
+    "353": [
       "tests_admin_workspace_directory_parameter_types_test",
       "tests_admin_workspace_directory_parameter_types_test_source"
     ],
-    "356": [
+    "354": [
       "tests_ai_services_payments_ux_2_test",
       "tests_ai_services_payments_ux_2_test_source"
     ],
-    "357": [
+    "355": [
       "tests_analytics_consent_responsive_ui_test",
       "tests_analytics_consent_responsive_ui_test_source"
     ],
-    "358": [
+    "356": [
       "tests_booking_builder_fixed_appearance_test",
       "tests_booking_builder_fixed_appearance_test_source"
     ],
-    "359": [
+    "357": [
       "tests_booking_builder_public_sections_test",
       "tests_booking_builder_public_sections_test_source"
     ],
-    "360": [
+    "358": [
       "tests_booking_job_lifecycle_sync_test",
       "tests_booking_job_lifecycle_sync_test_source"
     ],
-    "361": [
+    "359": [
       "tests_booking_management_ux_2_test",
       "tests_booking_management_ux_2_test_source"
     ],
-    "362": [
+    "360": [
       "tests_booking_media_guard_test",
       "tests_booking_media_guard_test_source"
     ],
-    "363": [
+    "361": [
       "tests_booking_page_builder_foundation_test",
       "tests_booking_page_builder_foundation_test_source"
     ],
-    "364": [
+    "362": [
       "tests_booking_polish_final_test",
       "tests_booking_polish_final_test_source"
     ],
-    "365": [
+    "363": [
       "tests_booking_slot_memoization_test",
       "tests_booking_slot_memoization_test_source"
     ],
-    "366": [
+    "364": [
       "tests_booking_ux_v2_contract_test",
       "tests_booking_ux_v2_contract_test_source"
     ],
-    "367": [
+    "365": [
       "tests_calendar_staff_ux_2_test",
       "tests_calendar_staff_ux_2_test_source"
     ],
-    "368": [
+    "366": [
       "tests_ci_governance_live_metadata_test",
       "tests_ci_governance_live_metadata_test_ci"
     ],
-    "369": [
+    "367": [
       "tests_company_directory_admin_guard_test",
       "tests_company_directory_admin_guard_test_guardedpages"
     ],
-    "370": [
+    "368": [
       "tests_company_directory_admin_list_contract_test",
       "tests_company_directory_admin_list_contract_test_source"
     ],
-    "371": [
+    "369": [
       "tests_company_directory_automatic_sync_history_contract_test",
       "tests_company_directory_automatic_sync_history_contract_test_source"
     ],
-    "372": [
+    "370": [
       "tests_company_directory_claim_account_email_gate_test",
       "tests_company_directory_claim_account_email_gate_test_source"
     ],
-    "373": [
+    "371": [
       "tests_company_directory_manual_refresh_contract_test",
       "tests_company_directory_manual_refresh_contract_test_source"
     ],
-    "374": [
+    "372": [
       "tests_company_directory_new_company_priority_contract_test",
       "tests_company_directory_new_company_priority_contract_test_source"
     ],
-    "375": [
+    "373": [
       "tests_company_directory_profile_service_sync_contract_test",
       "tests_company_directory_profile_service_sync_contract_test_source"
     ],
-    "376": [
+    "374": [
       "tests_company_directory_public_profile_conversion_contract_test",
       "tests_company_directory_public_profile_conversion_contract_test_source"
     ],
-    "377": [
+    "375": [
       "tests_company_directory_queue_quarantine_contract_test",
       "tests_company_directory_queue_quarantine_contract_test_source"
     ],
-    "378": [
+    "376": [
       "tests_company_directory_ready_auto_publish_contract_test",
       "tests_company_directory_ready_auto_publish_contract_test_source"
     ],
-    "379": [
+    "377": [
       "tests_customer_profile_ux_2_test",
       "tests_customer_profile_ux_2_test_source"
     ],
-    "380": [
+    "378": [
       "tests_dashboard_booking_create_contract_test",
       "tests_dashboard_booking_create_contract_test_code"
     ],
-    "381": [
+    "379": [
       "tests_dashboard_crm_ux_2_test",
       "tests_dashboard_crm_ux_2_test_source"
     ],
-    "382": [
+    "380": [
       "tests_dashboard_human_ux_contract_test",
       "tests_dashboard_human_ux_contract_test_source"
     ],
-    "383": [
+    "381": [
       "tests_dashboard_secondary_human_ux_contract_test",
       "tests_dashboard_secondary_human_ux_contract_test_source"
     ],
-    "384": [
+    "382": [
       "tests_database_migration_hardening_contract_test",
       "tests_database_migration_hardening_contract_test_readmigration"
     ],
-    "385": [
+    "383": [
       "tests_dependency_specs_test",
       "tests_dependency_specs_test_packagemanifest"
     ],
-    "386": [
+    "384": [
       "tests_design_system_foundation_test",
       "tests_design_system_foundation_test_source"
     ],
-    "387": [
+    "385": [
       "tests_dynamic_media_lint_policy_test",
       "tests_dynamic_media_lint_policy_test_source"
     ],
-    "388": [
+    "386": [
       "tests_golden_lifecycle_contract_test",
       "tests_golden_lifecycle_contract_test_source"
     ],
-    "389": [
+    "387": [
       "tests_maria_0077_sms_policy_scope_contract_test",
       "tests_maria_0077_sms_policy_scope_contract_test_file"
     ],
-    "390": [
+    "388": [
       "tests_marketing_demo_contract_test",
       "tests_marketing_demo_contract_test_source"
     ],
-    "391": [
+    "389": [
       "tests_marketing_home_contract_test",
       "tests_marketing_home_contract_test_source"
     ],
-    "392": [
+    "390": [
       "tests_marketing_industries_contract_test",
       "tests_marketing_industries_contract_test_source"
     ],
-    "393": [
+    "391": [
       "tests_marketing_route_aliases_test",
       "tests_marketing_route_aliases_test_source"
     ],
-    "394": [
+    "392": [
       "tests_marketplace_funnel_observability_test",
       "tests_marketplace_funnel_observability_test_source"
     ],
-    "395": [
+    "393": [
       "tests_marketplace_guest_dispatch_claim_migration_test",
       "tests_marketplace_guest_dispatch_claim_migration_test_migration"
     ],
-    "396": [
+    "394": [
       "tests_minimal_public_booking_polish_test",
       "tests_minimal_public_booking_polish_test_source"
     ],
-    "397": [
+    "395": [
       "tests_onboarding_first_booking_readiness_test",
       "tests_onboarding_first_booking_readiness_test_source"
     ],
-    "398": [
+    "396": [
       "tests_preview_marketplace_email_reader_contract_test",
       "tests_preview_marketplace_email_reader_contract_test_source"
     ],
-    "399": [
+    "397": [
       "tests_preview_marketplace_email_reader_url_contract_test",
       "tests_preview_marketplace_email_reader_url_contract_test_routesource"
     ],
-    "400": [
+    "398": [
       "tests_preview_marketplace_fixture_contract_test",
       "tests_preview_marketplace_fixture_contract_test_source"
     ],
-    "401": [
+    "399": [
       "tests_provider_quote_lifecycle_human_ux_contract_test",
       "tests_provider_quote_lifecycle_human_ux_contract_test_source"
     ],
-    "402": [
+    "400": [
       "tests_public_booking_customer_dedupe_test",
       "tests_public_booking_customer_dedupe_test_source"
     ],
-    "403": [
+    "401": [
       "tests_public_booking_first_available_time_test",
       "tests_public_booking_first_available_time_test_source"
     ],
-    "404": [
+    "402": [
       "tests_public_booking_mobile_ux_contract_test",
       "tests_public_booking_mobile_ux_contract_test_source"
     ],
-    "405": [
+    "403": [
       "tests_public_business_analytics_contract_test",
       "tests_public_business_analytics_contract_test_source"
     ],
-    "406": [
+    "404": [
       "tests_public_business_hub_contract_test",
       "tests_public_business_hub_contract_test_source"
     ],
-    "407": [
+    "405": [
       "tests_public_business_polish_contract_test",
       "tests_public_business_polish_contract_test_source"
     ],
-    "408": [
+    "406": [
       "tests_public_business_seo_contract_test",
       "tests_public_business_seo_contract_test_source"
     ],
-    "409": [
+    "407": [
       "tests_public_experience_ux_2_test",
       "tests_public_experience_ux_2_test_source"
     ],
-    "410": [
+    "408": [
       "tests_public_shell_performance_contract_test",
       "tests_public_shell_performance_contract_test_source"
     ],
-    "411": [
+    "409": [
       "tests_quote_request_directory_journey_contract_test",
       "tests_quote_request_directory_journey_contract_test_source"
     ],
-    "412": [
+    "410": [
       "tests_quotes_jobs_ux_2_test",
       "tests_quotes_jobs_ux_2_test_source"
     ],
-    "413": [
+    "411": [
       "tests_remaining_public_experience_human_ux_contract_test",
       "tests_remaining_public_experience_human_ux_contract_test_source"
     ],
-    "414": [
+    "412": [
       "tests_review_page_standalone_polish_test",
       "tests_review_page_standalone_polish_test_source"
     ],
-    "415": [
+    "413": [
       "tests_secondary_workspace_ux_2_test",
       "tests_secondary_workspace_ux_2_test_source"
     ],
-    "416": [
+    "414": [
       "tests_self_service_signup_contract_test",
       "tests_self_service_signup_contract_test_source"
     ],
-    "417": [
+    "415": [
       "tests_service_editor_ux_contract_test",
       "tests_service_editor_ux_contract_test_source"
     ],
-    "418": [
+    "416": [
       "tests_settings_mobile_ux_test",
       "tests_settings_mobile_ux_test_source"
     ],
-    "419": [
+    "417": [
       "tests_vercel_preview_deployment_policy_test",
       "tests_vercel_preview_deployment_policy_test_deploymentenabledforbranch"
     ],
-    "420": [
+    "418": [
       "tests_verified_review_email_contract_test",
       "tests_verified_review_email_contract_test_source"
     ],
-    "421": [
+    "419": [
       "tests_verified_review_production_copy_test",
       "tests_verified_review_production_copy_test_source"
     ],
-    "422": [
+    "420": [
       "tests_workspace_central_feature_runtime_test",
       "tests_workspace_central_feature_runtime_test_source"
     ],
-    "423": [
+    "421": [
       "tests_workspace_industry_service_seeding_test",
       "tests_workspace_industry_service_seeding_test_source"
     ],
-    "424": [
+    "422": [
       "tests_workspace_provisioning_full_access_test",
       "tests_workspace_provisioning_full_access_test_source"
     ],
-    "425": [
+    "423": [
       "tests_workspace_quote_offer_flow_test",
       "tests_workspace_quote_offer_flow_test_source"
     ],
-    "426": [
+    "424": [
       "tests_workspace_rls_pilot_contract_test",
       "tests_workspace_rls_pilot_contract_test_readrepofile"
     ],
-    "427": [
+    "425": [
       "tests_workspace_service_job_lifecycle_test",
       "tests_workspace_service_job_lifecycle_test_source"
     ],
-    "428": [
+    "426": [
       "tests_workspace_setup_ux_2_test",
       "tests_workspace_setup_ux_2_test_source"
     ],
-    "429": [
+    "427": [
       "e2e_tests_maria_cta_computed_contrast_e2e"
     ],
-    "430": [
+    "428": [
       "e2e_tests_maria_no_otp_request_receipt_e2e"
     ],
-    "431": [
+    "429": [
       "e2e_tests_password_reset_client_e2e"
     ],
-    "432": [
+    "430": [
       "e2e_tests_public_critical_flows_e2e_storage_setitem"
     ],
-    "433": [
+    "431": [
       "e2e_tests_public_directory_sodertalje_e2e"
     ],
-    "434": [
+    "432": [
       "e2e_tests_public_marketing_e2e"
     ],
-    "435": [
+    "433": [
       "next_env_d"
     ],
-    "436": [
+    "434": [
       "pg_pg"
     ],
-    "437": [
+    "435": [
       "posthog_js_posthog_js"
     ],
-    "438": [
+    "436": [
       "public_sw"
     ],
-    "439": [
+    "437": [
       "react_react"
     ],
-    "440": [
+    "438": [
       "tests_business_profile_location_foundation_contract_test"
     ],
-    "441": [
+    "439": [
       "tests_company_directory_auto_test_scan_contract_test"
     ],
-    "442": [
+    "440": [
       "tests_company_directory_bolagsverket_swagger_contract_test"
     ],
-    "443": [
+    "441": [
       "tests_company_directory_claim_email_freeze_test"
     ],
-    "444": [
+    "442": [
       "tests_company_directory_claim_lease_contract_test"
     ],
-    "445": [
+    "443": [
       "tests_company_directory_claim_publication_guard_test"
     ],
-    "446": [
+    "444": [
       "tests_company_directory_search_preview_contract_test"
     ],
-    "447": [
+    "445": [
       "tests_company_directory_seed_pilot_contract_test"
     ],
-    "448": [
+    "446": [
       "tests_company_directory_service_location_foundation_contract_test"
     ],
-    "449": [
+    "447": [
       "tests_company_directory_zero_cost_contract_test"
     ],
-    "450": [
+    "448": [
       "tests_donis_demo2_test"
     ],
-    "451": [
+    "449": [
       "tests_marketplace_auto_worker_rollout_config_test"
     ],
-    "452": [
+    "450": [
       "tests_restaurant_admin_bilingual_test"
     ],
-    "453": [
+    "451": [
       "tests_restaurant_admin_site_mirror_test"
     ],
-    "454": [
+    "452": [
       "tests_restaurant_cms_source_of_truth_test"
     ],
-    "455": [
+    "453": [
       "tests_restaurant_review_proof_contract_test"
     ],
-    "456": [
+    "454": [
       "tests_server_only_stub"
     ],
-    "457": [
+    "455": [
       "vitest_config"
     ]
   },
   "cohesion": {
     "0": 0.0358191426893717,
-    "1": 0.036,
-    "2": 0.050397877984084884,
+    "1": 0.04345273047563124,
+    "2": 0.036,
     "3": 0.036329762459245456,
     "4": 0.045531770302412504,
     "5": 0.04245193222920236,
-    "6": 0.051061388410786,
+    "6": 0.051791629027401385,
     "7": 0.058544303797468354,
     "8": 0.05,
     "9": 0.05485232067510549,
@@ -9083,65 +9079,65 @@
     "17": 0.07142857142857142,
     "18": 0.07562136435748282,
     "19": 0.04918032786885246,
-    "20": 0.05536723163841808,
-    "21": 0.14143775569842199,
-    "22": 0.09899749373433583,
-    "23": 0.07142857142857142,
-    "24": 0.06328320802005012,
-    "25": 0.06766917293233082,
-    "26": 0.15,
-    "27": 0.06966618287373004,
-    "28": 0.07315233785822021,
-    "29": 0.08446455505279035,
-    "30": 0.09019607843137255,
-    "31": 0.07294117647058823,
-    "32": 0.07142857142857142,
-    "33": 0.0797872340425532,
-    "34": 0.07535460992907801,
-    "35": 0.08421985815602837,
-    "36": 0.09840425531914894,
-    "37": 0.09219858156028368,
-    "38": 0.10083256244218317,
-    "39": 0.06868686868686869,
-    "40": 0.09393939393939393,
-    "41": 0.05454545454545454,
-    "42": 0.08773784355179703,
-    "43": 0.07928118393234672,
-    "44": 0.08879492600422834,
-    "45": 0.07308970099667775,
-    "46": 0.07751937984496124,
-    "47": 0.08305647840531562,
-    "48": 0.0859465737514518,
-    "49": 0.10336817653890824,
-    "50": 0.08013937282229965,
-    "51": 0.09988385598141696,
+    "20": 0.15028248587570622,
+    "21": 0.05536723163841808,
+    "22": 0.14143775569842199,
+    "23": 0.09899749373433583,
+    "24": 0.07142857142857142,
+    "25": 0.06328320802005012,
+    "26": 0.06766917293233082,
+    "27": 0.12844702467343977,
+    "28": 0.06966618287373004,
+    "29": 0.07315233785822021,
+    "30": 0.08446455505279035,
+    "31": 0.09019607843137255,
+    "32": 0.07294117647058823,
+    "33": 0.07142857142857142,
+    "34": 0.09438775510204081,
+    "35": 0.0797872340425532,
+    "36": 0.07535460992907801,
+    "37": 0.08421985815602837,
+    "38": 0.09840425531914894,
+    "39": 0.09219858156028368,
+    "40": 0.06868686868686869,
+    "41": 0.09393939393939393,
+    "42": 0.05454545454545454,
+    "43": 0.08773784355179703,
+    "44": 0.07928118393234672,
+    "45": 0.08879492600422834,
+    "46": 0.09619450317124736,
+    "47": 0.07308970099667775,
+    "48": 0.07751937984496124,
+    "49": 0.08305647840531562,
+    "50": 0.0859465737514518,
+    "51": 0.10336817653890824,
     "52": 0.08013937282229965,
-    "53": 0.12682926829268293,
-    "54": 0.10853658536585366,
-    "55": 0.11829268292682926,
-    "56": 0.11153846153846154,
-    "57": 0.13205128205128205,
-    "58": 0.08717948717948718,
-    "59": 0.08333333333333333,
-    "60": 0.08717948717948718,
-    "61": 0.08846153846153847,
-    "62": 0.09743589743589744,
-    "63": 0.12010796221322537,
-    "64": 0.08677098150782361,
-    "65": 0.10241820768136557,
-    "66": 0.0960960960960961,
-    "67": 0.07807807807807808,
-    "68": 0.0945945945945946,
-    "69": 0.09309309309309309,
-    "70": 0.10158730158730159,
-    "71": 0.10793650793650794,
-    "72": 0.09523809523809523,
-    "73": 0.10317460317460317,
-    "74": 0.09841269841269841,
-    "75": 0.08412698412698413,
-    "76": 0.11932773109243698,
-    "77": 0.11764705882352941,
-    "78": 0.1746880570409982,
+    "53": 0.08013937282229965,
+    "54": 0.12682926829268293,
+    "55": 0.10853658536585366,
+    "56": 0.11829268292682926,
+    "57": 0.11153846153846154,
+    "58": 0.13205128205128205,
+    "59": 0.08717948717948718,
+    "60": 0.08333333333333333,
+    "61": 0.08717948717948718,
+    "62": 0.08846153846153847,
+    "63": 0.09743589743589744,
+    "64": 0.12010796221322537,
+    "65": 0.09672830725462304,
+    "66": 0.08677098150782361,
+    "67": 0.10241820768136557,
+    "68": 0.0960960960960961,
+    "69": 0.07807807807807808,
+    "70": 0.0945945945945946,
+    "71": 0.09309309309309309,
+    "72": 0.10793650793650794,
+    "73": 0.09523809523809523,
+    "74": 0.10317460317460317,
+    "75": 0.09841269841269841,
+    "76": 0.08412698412698413,
+    "77": 0.11932773109243698,
+    "78": 0.11764705882352941,
     "79": 0.11586452762923351,
     "80": 0.11051693404634581,
     "81": 0.10416666666666667,
@@ -9182,192 +9178,192 @@
     "116": 0.13230769230769232,
     "117": 0.09846153846153846,
     "118": 0.15384615384615385,
-    "119": 0.25,
-    "120": 0.12333333333333334,
-    "121": 0.15666666666666668,
-    "122": 0.17753623188405798,
-    "123": 0.12318840579710146,
-    "124": 0.11594202898550725,
-    "125": 0.14130434782608695,
-    "126": 0.14492753623188406,
-    "127": 0.17028985507246377,
-    "128": 0.12318840579710146,
-    "129": 0.19202898550724637,
-    "130": 0.08695652173913043,
-    "131": 0.16996047430830039,
-    "132": 0.1225296442687747,
-    "133": 0.13438735177865613,
-    "134": 0.13043478260869565,
-    "135": 0.18181818181818182,
-    "136": 0.15151515151515152,
-    "137": 0.1471861471861472,
-    "138": 0.1645021645021645,
-    "139": 0.12554112554112554,
-    "140": 0.15584415584415584,
-    "141": 0.13852813852813853,
-    "142": 0.16017316017316016,
-    "143": 0.09523809523809523,
-    "144": 0.1523809523809524,
-    "145": 0.17142857142857143,
-    "146": 0.23333333333333334,
-    "147": 0.15714285714285714,
-    "148": 0.09523809523809523,
-    "149": 0.1,
-    "150": 0.14761904761904762,
-    "151": 0.3,
-    "152": 0.18421052631578946,
-    "153": 0.1368421052631579,
-    "154": 0.12631578947368421,
+    "119": 0.12333333333333334,
+    "120": 0.15666666666666668,
+    "121": 0.17753623188405798,
+    "122": 0.12318840579710146,
+    "123": 0.11594202898550725,
+    "124": 0.14130434782608695,
+    "125": 0.14492753623188406,
+    "126": 0.17028985507246377,
+    "127": 0.12318840579710146,
+    "128": 0.19202898550724637,
+    "129": 0.08695652173913043,
+    "130": 0.16996047430830039,
+    "131": 0.1225296442687747,
+    "132": 0.13438735177865613,
+    "133": 0.13043478260869565,
+    "134": 0.18181818181818182,
+    "135": 0.15151515151515152,
+    "136": 0.1471861471861472,
+    "137": 0.1645021645021645,
+    "138": 0.12554112554112554,
+    "139": 0.15584415584415584,
+    "140": 0.13852813852813853,
+    "141": 0.16017316017316016,
+    "142": 0.09523809523809523,
+    "143": 0.1523809523809524,
+    "144": 0.17142857142857143,
+    "145": 0.23333333333333334,
+    "146": 0.15714285714285714,
+    "147": 0.09523809523809523,
+    "148": 0.1,
+    "149": 0.14761904761904762,
+    "150": 0.3,
+    "151": 0.18421052631578946,
+    "152": 0.1368421052631579,
+    "153": 0.12631578947368421,
+    "154": 0.17894736842105263,
     "155": 0.17894736842105263,
-    "156": 0.17894736842105263,
-    "157": 0.1368421052631579,
-    "158": 0.17894736842105263,
-    "159": 0.2573099415204678,
-    "160": 0.13450292397660818,
-    "161": 0.15789473684210525,
-    "162": 0.1286549707602339,
-    "163": 0.19298245614035087,
-    "164": 0.19607843137254902,
-    "165": 0.1830065359477124,
-    "166": 0.1895424836601307,
+    "156": 0.1368421052631579,
+    "157": 0.17894736842105263,
+    "158": 0.2573099415204678,
+    "159": 0.13450292397660818,
+    "160": 0.15789473684210525,
+    "161": 0.1286549707602339,
+    "162": 0.19298245614035087,
+    "163": 0.19607843137254902,
+    "164": 0.1830065359477124,
+    "165": 0.1895424836601307,
+    "166": 0.16339869281045752,
     "167": 0.16339869281045752,
-    "168": 0.16339869281045752,
-    "169": 0.21568627450980393,
-    "170": 0.1895424836601307,
+    "168": 0.21568627450980393,
+    "169": 0.1895424836601307,
+    "170": 0.1111111111111111,
     "171": 0.1111111111111111,
-    "172": 0.1111111111111111,
-    "173": 0.16339869281045752,
-    "174": 0.15441176470588236,
-    "175": 0.20588235294117646,
-    "176": 0.23333333333333334,
-    "177": 0.18333333333333332,
-    "178": 0.2,
-    "179": 0.15,
-    "180": 0.2,
-    "181": 0.19166666666666668,
-    "182": 0.2571428571428571,
-    "183": 0.2,
-    "184": 0.18095238095238095,
-    "185": 0.22857142857142856,
-    "186": 0.21904761904761905,
-    "187": 0.2857142857142857,
-    "188": 0.17142857142857143,
-    "189": 0.22857142857142856,
-    "190": 0.2087912087912088,
-    "191": 0.26373626373626374,
-    "192": 0.23076923076923078,
-    "193": 0.24175824175824176,
-    "194": 0.24175824175824176,
-    "195": 0.26373626373626374,
-    "196": 0.2087912087912088,
-    "197": 0.23076923076923078,
-    "198": 0.14285714285714285,
-    "199": 0.15384615384615385,
-    "200": 0.2087912087912088,
-    "201": 0.14285714285714285,
-    "202": 0.15384615384615385,
-    "203": 0.21794871794871795,
+    "172": 0.16339869281045752,
+    "173": 0.15441176470588236,
+    "174": 0.20588235294117646,
+    "175": 0.23333333333333334,
+    "176": 0.18333333333333332,
+    "177": 0.2,
+    "178": 0.15,
+    "179": 0.2,
+    "180": 0.19166666666666668,
+    "181": 0.2571428571428571,
+    "182": 0.2,
+    "183": 0.22857142857142856,
+    "184": 0.21904761904761905,
+    "185": 0.2857142857142857,
+    "186": 0.17142857142857143,
+    "187": 0.22857142857142856,
+    "188": 0.2087912087912088,
+    "189": 0.26373626373626374,
+    "190": 0.23076923076923078,
+    "191": 0.24175824175824176,
+    "192": 0.24175824175824176,
+    "193": 0.26373626373626374,
+    "194": 0.2087912087912088,
+    "195": 0.23076923076923078,
+    "196": 0.14285714285714285,
+    "197": 0.15384615384615385,
+    "198": 0.2087912087912088,
+    "199": 0.14285714285714285,
+    "200": 0.15384615384615385,
+    "201": 0.21794871794871795,
+    "202": 0.20512820512820512,
+    "203": 0.2564102564102564,
     "204": 0.2564102564102564,
-    "205": 0.2564102564102564,
-    "206": 0.41025641025641024,
-    "207": 0.19230769230769232,
-    "208": 0.30303030303030304,
-    "209": 0.22727272727272727,
-    "210": 0.22727272727272727,
-    "211": 0.21212121212121213,
-    "212": 0.32727272727272727,
-    "213": 0.2909090909090909,
-    "214": 0.21818181818181817,
-    "215": 0.21818181818181817,
-    "216": 0.23636363636363636,
-    "217": 0.23636363636363636,
-    "218": 0.21818181818181817,
+    "205": 0.41025641025641024,
+    "206": 0.19230769230769232,
+    "207": 0.30303030303030304,
+    "208": 0.22727272727272727,
+    "209": 0.21212121212121213,
+    "210": 0.32727272727272727,
+    "211": 0.2909090909090909,
+    "212": 0.21818181818181817,
+    "213": 0.21818181818181817,
+    "214": 0.23636363636363636,
+    "215": 0.23636363636363636,
+    "216": 0.21818181818181817,
+    "217": 0.18181818181818182,
+    "218": 0.2,
     "219": 0.18181818181818182,
-    "220": 0.2,
-    "221": 0.18181818181818182,
-    "222": 0.3333333333333333,
-    "223": 0.3111111111111111,
+    "220": 0.3333333333333333,
+    "221": 0.3111111111111111,
+    "222": 0.24444444444444444,
+    "223": 0.26666666666666666,
     "224": 0.24444444444444444,
-    "225": 0.26666666666666666,
-    "226": 0.24444444444444444,
-    "227": 0.3333333333333333,
-    "228": 0.26666666666666666,
-    "229": 0.2222222222222222,
-    "230": 0.24444444444444444,
-    "231": 0.28888888888888886,
+    "225": 0.3333333333333333,
+    "226": 0.26666666666666666,
+    "227": 0.2222222222222222,
+    "228": 0.24444444444444444,
+    "229": 0.28888888888888886,
+    "230": 0.2222222222222222,
+    "231": 0.2,
     "232": 0.2222222222222222,
-    "233": 0.2,
-    "234": 0.2222222222222222,
-    "235": 0.3333333333333333,
-    "236": 0.3888888888888889,
-    "237": 0.4444444444444444,
-    "238": 0.3611111111111111,
-    "239": 0.2777777777777778,
-    "240": 0.25,
-    "241": 0.25,
-    "242": 0.3333333333333333,
+    "233": 0.3333333333333333,
+    "234": 0.3888888888888889,
+    "235": 0.4444444444444444,
+    "236": 0.3611111111111111,
+    "237": 0.2777777777777778,
+    "238": 0.25,
+    "239": 0.25,
+    "240": 0.3333333333333333,
+    "241": 0.3055555555555556,
+    "242": 0.3055555555555556,
     "243": 0.3055555555555556,
-    "244": 0.3055555555555556,
-    "245": 0.3055555555555556,
-    "246": 0.25,
-    "247": 0.35714285714285715,
-    "248": 0.35714285714285715,
-    "249": 0.35714285714285715,
-    "250": 0.39285714285714285,
-    "251": 0.32142857142857145,
-    "252": 0.32142857142857145,
-    "253": 0.25,
-    "254": 0.25,
-    "255": 0.2857142857142857,
+    "244": 0.25,
+    "245": 0.35714285714285715,
+    "246": 0.35714285714285715,
+    "247": 0.39285714285714285,
+    "248": 0.32142857142857145,
+    "249": 0.32142857142857145,
+    "250": 0.25,
+    "251": 0.25,
+    "252": 0.2857142857142857,
+    "253": 0.3333333333333333,
+    "254": 0.5714285714285714,
+    "255": 0.42857142857142855,
     "256": 0.3333333333333333,
-    "257": 0.5714285714285714,
-    "258": 0.42857142857142855,
-    "259": 0.3333333333333333,
+    "257": 0.2857142857142857,
+    "258": 0.47619047619047616,
+    "259": 0.38095238095238093,
     "260": 0.2857142857142857,
-    "261": 0.47619047619047616,
-    "262": 0.38095238095238093,
-    "263": 0.2857142857142857,
-    "264": 0.42857142857142855,
+    "261": 0.42857142857142855,
+    "262": 0.5333333333333333,
+    "263": 0.4666666666666667,
+    "264": 0.3333333333333333,
     "265": 0.5333333333333333,
-    "266": 0.4666666666666667,
-    "267": 0.3333333333333333,
-    "268": 0.4,
-    "269": 0.4666666666666667,
+    "266": 0.4,
+    "267": 0.4666666666666667,
+    "268": 0.3333333333333333,
+    "269": 0.4,
     "270": 0.3333333333333333,
     "271": 0.4,
-    "272": 0.3333333333333333,
-    "273": 0.4,
-    "274": 0.4,
+    "272": 0.4,
+    "273": 0.3333333333333333,
+    "274": 0.3333333333333333,
     "275": 0.3333333333333333,
-    "276": 0.3333333333333333,
-    "277": 0.3333333333333333,
+    "276": 0.4,
+    "277": 0.5,
     "278": 0.4,
     "279": 0.5,
     "280": 0.4,
-    "281": 0.5,
+    "281": 0.6,
     "282": 0.4,
-    "283": 0.6,
-    "284": 0.4,
+    "283": 0.4,
+    "284": 0.5,
     "285": 0.4,
     "286": 0.5,
-    "287": 0.4,
-    "288": 0.5,
+    "287": 0.5,
+    "288": 0.6666666666666666,
     "289": 0.5,
-    "290": 0.6666666666666666,
+    "290": 0.5,
     "291": 0.5,
-    "292": 0.5,
+    "292": 0.6666666666666666,
     "293": 0.5,
-    "294": 0.6666666666666666,
+    "294": 0.5,
     "295": 0.5,
     "296": 0.5,
     "297": 0.5,
     "298": 0.5,
-    "299": 0.5,
+    "299": 0.6666666666666666,
     "300": 0.5,
-    "301": 0.6666666666666666,
+    "301": 0.5,
     "302": 0.5,
-    "303": 0.5,
-    "304": 0.5,
+    "303": 0.6666666666666666,
+    "304": 0.6666666666666666,
     "305": 0.6666666666666666,
     "306": 0.6666666666666666,
     "307": 0.6666666666666666,
@@ -9382,8 +9378,8 @@
     "316": 0.6666666666666666,
     "317": 0.6666666666666666,
     "318": 0.6666666666666666,
-    "319": 0.6666666666666666,
-    "320": 0.6666666666666666,
+    "319": 1.0,
+    "320": 1.0,
     "321": 1.0,
     "322": 1.0,
     "323": 1.0,
@@ -9518,9 +9514,7 @@
     "452": 1.0,
     "453": 1.0,
     "454": 1.0,
-    "455": 1.0,
-    "456": 1.0,
-    "457": 1.0
+    "455": 1.0
   },
   "gods": [
     {
@@ -9598,6 +9592,17 @@
       "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
     },
     {
+      "source": "readAll()",
+      "target": "readTrustedMemories()",
+      "source_files": [
+        "tests/supervisor-failure-memory.test.ts",
+        "scripts/supervisor-failure-memory.mjs"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities; peripheral node `readAll()` unexpectedly reaches hub `readTrustedMemories()`"
+    },
+    {
       "source": "renderResult()",
       "target": "PublicDirectoryResults()",
       "source_files": [
@@ -9618,17 +9623,6 @@
       "confidence": "EXTRACTED",
       "relation": "calls",
       "why": "connects across different repos/directories; bridges separate communities; peripheral node `currentClaim()` unexpectedly reaches hub `parseClaimEmailEvidence()`"
-    },
-    {
-      "source": "inputHarness()",
-      "target": "parseRestaurantPrice()",
-      "source_files": [
-        "tests/restaurant-price-busy.test.ts",
-        "src/lib/restaurant-price.ts"
-      ],
-      "confidence": "INFERRED",
-      "relation": "indirect_call",
-      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `inputHarness()` unexpectedly reaches hub `parseRestaurantPrice()`"
     }
   ],
   "tokens": {
